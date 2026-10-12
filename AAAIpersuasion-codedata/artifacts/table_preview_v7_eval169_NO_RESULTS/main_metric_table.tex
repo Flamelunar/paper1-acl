@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Main persuasion metrics on 169 held-out scenarios with one full interaction rollout.}
+\label{tab:main_metric_groups}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Backbone & Method & \multicolumn{3}{c}{Qwen3-14B} & \multicolumn{3}{c}{GPT6-Luna} & Persuader \\
+ & & Success (\%) & Win vs. ref. (\%) & Avg. round & Success (\%) & Win vs. ref. (\%) & Avg. round & tokens/dialogue \\
+\midrule
+Qwen2.5-7B & Zero-shot & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Qwen2.5-7B & MA2P & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Qwen2.5-7B & SFT & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Qwen2.5-7B & GRPO-only & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Qwen2.5-7B & SFT + GRPO & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Qwen2.5-7B & PMM (Ours) & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Llama-3.1-8B & Zero-shot & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Llama-3.1-8B & MA2P & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Llama-3.1-8B & SFT & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Llama-3.1-8B & GRPO-only & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Llama-3.1-8B & SFT + GRPO & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Llama-3.1-8B & PMM (Ours) & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Gemma-2-9B (base) & Zero-shot & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Gemma-2-9B (base) & MA2P & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Gemma-2-9B (base) & SFT & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Gemma-2-9B (base) & GRPO-only & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Gemma-2-9B (base) & SFT + GRPO & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+Gemma-2-9B (base) & PMM (Ours) & -- & -- & -- & -- (deferred) & -- (deferred) & -- (deferred) & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip {\footnotesize Qwen3-14B columns are evaluated. GPT6-Luna is deferred. Win vs. reference uses two comparison orders; each tie = 0.5; average the two order credits. Avg. round uses successful dialogues only. Persuader tokens sum output tokens for all Persuader replies per complete dialogue.}
+\end{table*}

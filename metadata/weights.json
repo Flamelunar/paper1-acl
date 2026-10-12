@@ -852,44 +852,55 @@
         {
           "name": "README.md",
           "size": 5241,
-          "mtime_ns": 1791144451228056505
+          "mtime_ns": 1791144451228056505,
+          "sha256": "61d6a0853d3bd36bad2ebc3eee5381e494b68c7f05c0a78a361c3c0c7e80b74a"
         },
         {
           "name": "adapter_config.json",
           "size": 1115,
-          "mtime_ns": 1791144455773002092
+          "mtime_ns": 1791144455773002092,
+          "sha256": "bee08743e3f7475b1005435bc763d19f88d2341e72dfc3cea93f32d2a4001cd1"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 323014168,
-          "mtime_ns": 1791144455022011083
+          "mtime_ns": 1791144455022011083,
+          "sha256": "d1f8f9dbcd609474f7175003e110050b8077ad943d05df1650f597e1fed8e50e"
         },
         {
           "name": "chat_template.jinja",
           "size": 2507,
-          "mtime_ns": 1791144459039962979
+          "mtime_ns": 1791144459039962979,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
         },
         {
           "name": "run_config.json",
           "size": 463,
-          "mtime_ns": 1791144418992428184
+          "mtime_ns": 1791144418992428184,
+          "sha256": "972d06702eff345fe11f139cd578f1c9cbdb827098487347b38fbe1f03c719e9"
         },
         {
           "name": "tokenizer.json",
           "size": 11421892,
-          "mtime_ns": 1791144460277948158
+          "mtime_ns": 1791144460277948158,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
         },
         {
           "name": "tokenizer_config.json",
           "size": 692,
-          "mtime_ns": 1791144459650955664
+          "mtime_ns": 1791144459650955664,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
         },
         {
           "name": "training_contract.json",
           "size": 956,
-          "mtime_ns": 1791144417958438409
+          "mtime_ns": 1791144417958438409,
+          "sha256": "6ad8c44f91a60332e671c4fb249266c1687d8902f71087ea80ab5b24552bb168"
         }
-      ]
+      ],
+      "asset": "ctompersu-qwen25-sft_grpo.tar.gz",
+      "asset_size": 68750769,
+      "asset_sha256": "4ed1edcd62fc631eda2d82efde320df639aab2e45f9c7369e804444618623245"
     },
     {
       "name": "strategy-v4-qwen25",
@@ -901,49 +912,61 @@
         {
           "name": "README.md",
           "size": 5224,
-          "mtime_ns": 1791320073085484242
+          "mtime_ns": 1791320073085484242,
+          "sha256": "5aee676a18a87f5ecf2e825677505a2d0f399049f783bdab3329f73e1f524fc3"
         },
         {
           "name": "adapter_config.json",
           "size": 1113,
-          "mtime_ns": 1791320077702428235
+          "mtime_ns": 1791320077702428235,
+          "sha256": "7448bb144f55136d3d8fb732ee35d1d6a1fd786d7f11d1342957433dedcbf5b1"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 323014168,
-          "mtime_ns": 1791320076807439092
+          "mtime_ns": 1791320076807439092,
+          "sha256": "2ccae14ca151abc921f4ad42bb67b5e8474c2d468609c05e02ec3b4f9343d168"
         },
         {
           "name": "chat_template.jinja",
           "size": 2507,
-          "mtime_ns": 1791320078619417111
+          "mtime_ns": 1791320078619417111,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
         },
         {
           "name": "run_config.json",
           "size": 782,
-          "mtime_ns": 1791311958731771085
+          "mtime_ns": 1791311958731771085,
+          "sha256": "6c9af7699a4f34d44501c36218c565cb4da6d42da0c38afb0b0123a48766513c"
         },
         {
           "name": "tokenizer.json",
           "size": 11421892,
-          "mtime_ns": 1791320079720403755
+          "mtime_ns": 1791320079720403755,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
         },
         {
           "name": "tokenizer_config.json",
           "size": 692,
-          "mtime_ns": 1791320079006412416
+          "mtime_ns": 1791320079006412416,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28823,
-          "mtime_ns": 1791320080205397872
+          "mtime_ns": 1791320080205397872,
+          "sha256": "f4b65e15a9411a250b29ada1ca406beec922b670a742b71a7b8efe96ea444a5a"
         },
         {
           "name": "training_contract.json",
           "size": 1525,
-          "mtime_ns": 1791311958012779726
+          "mtime_ns": 1791311958012779726,
+          "sha256": "8731e1698831ce4eaac71ddb51a5a7d6a0509337290b79d75c7c8a72879efb75"
         }
-      ]
+      ],
+      "asset": "strategy-v4-qwen25.tar.gz",
+      "asset_size": 300545605,
+      "asset_sha256": "25719755732b12f5d0e0d101d60783202cb5ec271ae59ca2622215b3d0830388"
     },
     {
       "name": "ctompersu-llama31-strategy",
@@ -955,49 +978,61 @@
         {
           "name": "README.md",
           "size": 5238,
-          "mtime_ns": 1791014737473152389
+          "mtime_ns": 1791014737473152389,
+          "sha256": "dd0ad3edefa6c69f3023951ad0f85065346661461d3c65d9755108c5e2b2a104"
         },
         {
           "name": "adapter_config.json",
           "size": 1120,
-          "mtime_ns": 1791014741712103429
+          "mtime_ns": 1791014741712103429,
+          "sha256": "2e045fe6ed4bd9264908197b79b26fea996689575edebc2758852cc3c8ff90d0"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791014741225109053
+          "mtime_ns": 1791014741225109053,
+          "sha256": "54dc22e642b121d68e4019f44bab729d82c5d0d73ab7aeaeaa5d6749aad22cf8"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791014742317096441
+          "mtime_ns": 1791014742317096441,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "run_config.json",
           "size": 618,
-          "mtime_ns": 1791004773737988381
+          "mtime_ns": 1791004773737988381,
+          "sha256": "648b67a2fb35cb7b69b17617d8ed651ee7e58979ed71a9c7d0b943bbda91de76"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791014742984088737
+          "mtime_ns": 1791014742984088737,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791014742609093068
+          "mtime_ns": 1791014742609093068,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28752,
-          "mtime_ns": 1791014743014088390
+          "mtime_ns": 1791014743014088390,
+          "sha256": "05cef81fa1f8dc70fc563ccb9918009c9cc1a805945d35b3571ea082fa8bf8ef"
         },
         {
           "name": "training_contract.json",
           "size": 1298,
-          "mtime_ns": 1791004773080996155
+          "mtime_ns": 1791004773080996155,
+          "sha256": "ca11d47024ad8788bc76fe06fd2e09a0f02ed75e26846968d64db16784b0d280"
         }
-      ]
+      ],
+      "asset": "ctompersu-llama31-strategy.tar.gz",
+      "asset_size": 312988438,
+      "asset_sha256": "28662a4e81c5c28e231ebaa24ada75e006c9040d3b031f356bcfc8c1f5d77c58"
     },
     {
       "name": "ctompersu-llama31-transition",
@@ -1009,49 +1044,61 @@
         {
           "name": "README.md",
           "size": 5238,
-          "mtime_ns": 1791026047923685482
+          "mtime_ns": 1791026047923685482,
+          "sha256": "dd0ad3edefa6c69f3023951ad0f85065346661461d3c65d9755108c5e2b2a104"
         },
         {
           "name": "adapter_config.json",
           "size": 1120,
-          "mtime_ns": 1791026052868627713
+          "mtime_ns": 1791026052868627713,
+          "sha256": "795181b10b5e8903eeb5a38b378acfff3835613d6760fbd53d6d9e3f85b73bf9"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791026051863639453
+          "mtime_ns": 1791026051863639453,
+          "sha256": "2fa76e065cbf3025ccbd3da016aaefdb781e0e9f650cf558d80dcfe1e0ef2482"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791026054161612690
+          "mtime_ns": 1791026054161612690,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "run_config.json",
           "size": 628,
-          "mtime_ns": 1791014999115150545
+          "mtime_ns": 1791014999115150545,
+          "sha256": "eb815451fbb943751d8377af39a56dd1d9e0ca17e9dd09a6a4ef0a91cfef2fae"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791026055457597796
+          "mtime_ns": 1791026055457597796,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791026054530608449
+          "mtime_ns": 1791026054530608449,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28277,
-          "mtime_ns": 1791026055930592360
+          "mtime_ns": 1791026055930592360,
+          "sha256": "d1d73150bddbb5aeb632000e084a7ce02828e37e5497a3ef6aadb6009e554ac3"
         },
         {
           "name": "training_contract.json",
           "size": 1310,
-          "mtime_ns": 1791014998085162459
+          "mtime_ns": 1791014998085162459,
+          "sha256": "0e4c93c168ac4f4360055dcc646150f115597b4cf4668287b9a42a5aaa5542a1"
         }
-      ]
+      ],
+      "asset": "ctompersu-llama31-transition.tar.gz",
+      "asset_size": 313204919,
+      "asset_sha256": "11255390b6b0d83ec2cb5c345c933558dbbb1e7ffe39105b11bb86fb14f5dbd4"
     },
     {
       "name": "ctompersu-llama31-structured",
@@ -1063,49 +1110,61 @@
         {
           "name": "README.md",
           "size": 5238,
-          "mtime_ns": 1791039474388079229
+          "mtime_ns": 1791039474388079229,
+          "sha256": "dd0ad3edefa6c69f3023951ad0f85065346661461d3c65d9755108c5e2b2a104"
         },
         {
           "name": "adapter_config.json",
           "size": 1120,
-          "mtime_ns": 1791039486274942787
+          "mtime_ns": 1791039486274942787,
+          "sha256": "2d13e5c405cb38460edbeb8c59504f8a113b3bbe225d6bdf450e1bb4e6fe2afe"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791039485463952096
+          "mtime_ns": 1791039485463952096,
+          "sha256": "106d23ce6814d68a5b16eff8d25b721bc11bc30d1143d62e1474e69c5ae7dc08"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791039487246931630
+          "mtime_ns": 1791039487246931630,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "run_config.json",
           "size": 631,
-          "mtime_ns": 1791026308311695641
+          "mtime_ns": 1791026308311695641,
+          "sha256": "46a8d66fe1ce69b54f8432d198cb417818cb380fa2988276e6cdbab82b8891ec"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791039488840913333
+          "mtime_ns": 1791039488840913333,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791039487838924835
+          "mtime_ns": 1791039487838924835,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28472,
-          "mtime_ns": 1791039489742902980
+          "mtime_ns": 1791039489742902980,
+          "sha256": "5dbd60041f659d87b3851e96e637f1853f3764e9b0df543142c31061394563eb"
         },
         {
           "name": "training_contract.json",
           "size": 1379,
-          "mtime_ns": 1791026307476705288
+          "mtime_ns": 1791026307476705288,
+          "sha256": "285da4f09b05a1a746ba571b1005a0768b8cc6e1e09c0673a79582e166c83b4e"
         }
-      ]
+      ],
+      "asset": "ctompersu-llama31-structured.tar.gz",
+      "asset_size": 313208098,
+      "asset_sha256": "b25f37fb6308cdcc403d9187d3f8b5af35c662ecfe0268c52e04f9d56482025d"
     },
     {
       "name": "ctompersu-llama31-compact",
@@ -1117,54 +1176,67 @@
         {
           "name": "README.md",
           "size": 2007,
-          "mtime_ns": 1791110529122598806
+          "mtime_ns": 1791110529122598806,
+          "sha256": "041f7800abd0484a71547069a8887fe3f5996d21573ad0ef6d934b191230bb1b"
         },
         {
           "name": "adapter_config.json",
           "size": 1116,
-          "mtime_ns": 1791110539225482956
+          "mtime_ns": 1791110539225482956,
+          "sha256": "36e16a9b8a91d1f80ada159c67dd579eda793e309f4d26c2a675bc2688cc65b8"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791110538444491912
+          "mtime_ns": 1791110538444491912,
+          "sha256": "ec79d03c3ac25e8dc9409df3ec6717b5299a725f91013d6be29295abc57662de"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791110553207322626
+          "mtime_ns": 1791110553207322626,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "reward_log.jsonl",
           "size": 477344,
-          "mtime_ns": 1791110477419188436
+          "mtime_ns": 1791110477419188436,
+          "sha256": "6b25c2e2aae36ca12d2c5eb61466d8d4f321f0f97525f60752375a8a08476b0a"
         },
         {
           "name": "run_config.json",
           "size": 639,
-          "mtime_ns": 1791105381690071608
+          "mtime_ns": 1791105381690071608,
+          "sha256": "1f36c4b505a4b646228efebad7c8dd7bf1f64c2c639e5fb9180b007b89afb1f4"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791110555007301986
+          "mtime_ns": 1791110555007301986,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791110553901314668
+          "mtime_ns": 1791110553901314668,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "trainer_metrics.json",
           "size": 82827,
-          "mtime_ns": 1791110555509296230
+          "mtime_ns": 1791110555509296230,
+          "sha256": "10165d643df57d94b07dd6a8cf58eeb23c826cc6384136407978c7e92dabb6c8"
         },
         {
           "name": "training_contract.json",
           "size": 1485,
-          "mtime_ns": 1791105380771082046
+          "mtime_ns": 1791105380771082046,
+          "sha256": "f3128e5fa8e3edf760c5583eff2d04140355fc23f8881c719c757492baddf389"
         }
-      ]
+      ],
+      "asset": "ctompersu-llama31-compact.tar.gz",
+      "asset_size": 312584467,
+      "asset_sha256": "91af550800dffde49669a78584feb6c1e5f0a5bb7d424ab33ea823f1a54a042b"
     },
     {
       "name": "ctompersu-llama31-grpo_only",
@@ -1176,44 +1248,55 @@
         {
           "name": "README.md",
           "size": 5251,
-          "mtime_ns": 1791144977825840697
+          "mtime_ns": 1791144977825840697,
+          "sha256": "47b7e8488d7675c864717d44e227b1b4a3b762bbd143c3a043810276ee0821ff"
         },
         {
           "name": "adapter_config.json",
           "size": 1120,
-          "mtime_ns": 1791144982342786580
+          "mtime_ns": 1791144982342786580,
+          "sha256": "45cd83a85c3a0593b5076dc52cc1eccce15a6c26efc2473e939afeb2f910662f"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791144981768793382
+          "mtime_ns": 1791144981768793382,
+          "sha256": "4c63c057f79070a31383a9ca7c4959cdc9542b191e5e1ae9d9550899d43ff4b3"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791144985114753732
+          "mtime_ns": 1791144985114753732,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "run_config.json",
           "size": 472,
-          "mtime_ns": 1791144686209302328
+          "mtime_ns": 1791144686209302328,
+          "sha256": "6931f52f34ced19752e2e425374bab5945661115354ac5a45c11779c22cd5d9d"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791144986382738706
+          "mtime_ns": 1791144986382738706,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791144985512749016
+          "mtime_ns": 1791144985512749016,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "training_contract.json",
           "size": 913,
-          "mtime_ns": 1791144685605309356
+          "mtime_ns": 1791144685605309356,
+          "sha256": "05d57718545ddf56aba7f813d97f3b8bfb8551d1bd23133405f42173a8419e3f"
         }
-      ]
+      ],
+      "asset": "ctompersu-llama31-grpo_only.tar.gz",
+      "asset_size": 75952605,
+      "asset_sha256": "1f913f3f8e0a86ee770304746c1f529776d034cee8bc90e15b4d917058b92bf2"
     },
     {
       "name": "ctompersu-llama31-sft_grpo",
@@ -1225,44 +1308,55 @@
         {
           "name": "README.md",
           "size": 5243,
-          "mtime_ns": 1791145336934518983
+          "mtime_ns": 1791145336934518983,
+          "sha256": "da01fc718bcf8a425a6bdb09f8fe7edb4e1b4e269d0845bc688786d4a7d76ecb"
         },
         {
           "name": "adapter_config.json",
           "size": 1116,
-          "mtime_ns": 1791145341397465650
+          "mtime_ns": 1791145341397465650,
+          "sha256": "b524dee626bb3749e5f76ff55c58236f1f503fe2cc7517e70a1febb8f9bc5a4a"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791145340819472557
+          "mtime_ns": 1791145340819472557,
+          "sha256": "4c63c057f79070a31383a9ca7c4959cdc9542b191e5e1ae9d9550899d43ff4b3"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791145344148432775
+          "mtime_ns": 1791145344148432775,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "run_config.json",
           "size": 466,
-          "mtime_ns": 1791145230028798835
+          "mtime_ns": 1791145230028798835,
+          "sha256": "7d18d57c83f9025747484c2460689b0bf0552dc7aebb27a20bf6c6bf16c2eaf0"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791145345536416188
+          "mtime_ns": 1791145345536416188,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791145344856424314
+          "mtime_ns": 1791145344856424314,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "training_contract.json",
           "size": 960,
-          "mtime_ns": 1791145229992799266
+          "mtime_ns": 1791145229992799266,
+          "sha256": "2cc8a83cef9aa78e3814ee8fda4a6ac26fa81c9c87d57ac2c30a053034ffc206"
         }
-      ]
+      ],
+      "asset": "ctompersu-llama31-sft_grpo.tar.gz",
+      "asset_size": 75952541,
+      "asset_sha256": "4622bf2a15e1309b34ebdeab02ebef32f727f641c8b7fb59b5e5c1a6bf2686fc"
     },
     {
       "name": "strategy-v4-llama31",
@@ -1274,49 +1368,61 @@
         {
           "name": "README.md",
           "size": 5238,
-          "mtime_ns": 1791326497225494992
+          "mtime_ns": 1791326497225494992,
+          "sha256": "dd0ad3edefa6c69f3023951ad0f85065346661461d3c65d9755108c5e2b2a104"
         },
         {
           "name": "adapter_config.json",
           "size": 1120,
-          "mtime_ns": 1791326501402444735
+          "mtime_ns": 1791326501402444735,
+          "sha256": "d47cab38963ba0d488c29dae1ebe678d440c59dff6d19d3f31ffa35af03459e7"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 335604696,
-          "mtime_ns": 1791326501028449235
+          "mtime_ns": 1791326501028449235,
+          "sha256": "b07e4615d596799e531aee6f90c5737389a52784b9c98f7c11719ecf9ffcbdee"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791326501446444206
+          "mtime_ns": 1791326501446444206,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "run_config.json",
           "size": 938,
-          "mtime_ns": 1791323819261981104
+          "mtime_ns": 1791323819261981104,
+          "sha256": "ad0b3b9c5d70443110dcd06dd6a0776808f55a131ad357b091f8b7650e8022dc"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791326501792440043
+          "mtime_ns": 1791326501792440043,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 352,
-          "mtime_ns": 1791326501464443989
+          "mtime_ns": 1791326501464443989,
+          "sha256": "b67f43d859deb5bda4f0d247a875476338aca0ef92cff4c3b1d2be3265cb59ac"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28851,
-          "mtime_ns": 1791326501848439369
+          "mtime_ns": 1791326501848439369,
+          "sha256": "06262fce9460594211959466b50a1e511b2ed5531bc02511490385e8a9264ba2"
         },
         {
           "name": "training_contract.json",
           "size": 1688,
-          "mtime_ns": 1791323818742987392
+          "mtime_ns": 1791323818742987392,
+          "sha256": "cb8206cb23f59e6d6e2dc6654e92e41fd6503bab248320f453dd18a47a1c4133"
         }
-      ]
+      ],
+      "asset": "strategy-v4-llama31.tar.gz",
+      "asset_size": 312906389,
+      "asset_sha256": "d8f2934566e6c1e0e7c906447d1a67266437f2b4da671085efd09b52a60ef431"
     },
     {
       "name": "ctompersu-gemma2-strategy",
@@ -1328,44 +1434,55 @@
         {
           "name": "README.md",
           "size": 5206,
-          "mtime_ns": 1791056710543998820
+          "mtime_ns": 1791056710543998820,
+          "sha256": "dcb42e573a74a8d04d1673ac30a45a9f2aab290525c0c9bcfe7769fdebaa176d"
         },
         {
           "name": "adapter_config.json",
           "size": 1104,
-          "mtime_ns": 1791056721212873512
+          "mtime_ns": 1791056721212873512,
+          "sha256": "6d07bc5fb242dfdcefc3143a3f64fe1fd4e084dfc7d98a940ea3de478dc9eb64"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791056720398883072
+          "mtime_ns": 1791056720398883072,
+          "sha256": "6a9ad7fd63000d8dd8559ff711efcd290395e5cd5635446d8df38631d7033a67"
         },
         {
           "name": "run_config.json",
           "size": 600,
-          "mtime_ns": 1791039884690253097
+          "mtime_ns": 1791039884690253097,
+          "sha256": "0f2ae99241e93716ee14593cc49353f8ffdd202ca2668cc4f44254e43139900b"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791056724272837572
+          "mtime_ns": 1791056724272837572,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791056722652856599
+          "mtime_ns": 1791056722652856599,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28773,
-          "mtime_ns": 1791056724625833426
+          "mtime_ns": 1791056724625833426,
+          "sha256": "b1b521d9ea6d3ba29f4ee05010ed051b4b2d291ce40695273b3c93d75d0435cc"
         },
         {
           "name": "training_contract.json",
           "size": 1264,
-          "mtime_ns": 1791039883717264569
+          "mtime_ns": 1791039883717264569,
+          "sha256": "d0bdfc1ecbf60aaeac663eeab410614cc957bab21d746aae88bbf1af55911fd5"
         }
-      ]
+      ],
+      "asset": "ctompersu-gemma2-strategy.tar.gz",
+      "asset_size": 405128409,
+      "asset_sha256": "dd92eecefb6c939fa038806d306d242df17707cca7b4cf7b6b8c4c6c7308e7b0"
     },
     {
       "name": "ctompersu-gemma2-transition",
@@ -1377,44 +1494,55 @@
         {
           "name": "README.md",
           "size": 5206,
-          "mtime_ns": 1791074241580044076
+          "mtime_ns": 1791074241580044076,
+          "sha256": "dcb42e573a74a8d04d1673ac30a45a9f2aab290525c0c9bcfe7769fdebaa176d"
         },
         {
           "name": "adapter_config.json",
           "size": 1104,
-          "mtime_ns": 1791074261518805665
+          "mtime_ns": 1791074261518805665,
+          "sha256": "3fb84857dc58fed85197f74deb129f7a48287d79972fea970d2d1b9d6d739ba9"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791074260290820348
+          "mtime_ns": 1791074260290820348,
+          "sha256": "4c5134d7db1239299476ac45e086197be3487c6524da571ea56801930937238f"
         },
         {
           "name": "run_config.json",
           "size": 610,
-          "mtime_ns": 1791057360652313759
+          "mtime_ns": 1791057360652313759,
+          "sha256": "8ae6ad7caa45e20923c5831478ceac867dfee9b27159b6f0f3fd6ec46693eeb2"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791074264542769507
+          "mtime_ns": 1791074264542769507,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791074262516793731
+          "mtime_ns": 1791074262516793731,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28280,
-          "mtime_ns": 1791074265047763468
+          "mtime_ns": 1791074265047763468,
+          "sha256": "816b0e8c52d6ed1822e4c626904e0362b241757edf16a91e4cf0f88ce1e98e0c"
         },
         {
           "name": "training_contract.json",
           "size": 1276,
-          "mtime_ns": 1791057359772324325
+          "mtime_ns": 1791057359772324325,
+          "sha256": "4ec0114033d0c70bbf011695f6313ae39a31b186754ed9371eb004223e4ad370"
         }
-      ]
+      ],
+      "asset": "ctompersu-gemma2-transition.tar.gz",
+      "asset_size": 404971852,
+      "asset_sha256": "ed50250e2eff7df78737d0dd6e96f4277b1404113177a3361fc9812e55eb9d52"
     },
     {
       "name": "ctompersu-gemma2-structured",
@@ -1426,44 +1554,55 @@
         {
           "name": "README.md",
           "size": 5206,
-          "mtime_ns": 1791094628626951723
+          "mtime_ns": 1791094628626951723,
+          "sha256": "dcb42e573a74a8d04d1673ac30a45a9f2aab290525c0c9bcfe7769fdebaa176d"
         },
         {
           "name": "adapter_config.json",
           "size": 1104,
-          "mtime_ns": 1791094643529775732
+          "mtime_ns": 1791094643529775732,
+          "sha256": "49db8ff697ed5abc7371d4878cc624fcfa745f1041d0cf866975373b5d4abf0b"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791094642756784861
+          "mtime_ns": 1791094642756784861,
+          "sha256": "800ec52a915d8e7cd8e7fd5027c675a49ebb0e375181bec904736e66c1256707"
         },
         {
           "name": "run_config.json",
           "size": 613,
-          "mtime_ns": 1791074913746123937
+          "mtime_ns": 1791074913746123937,
+          "sha256": "1da4b830a2030d77576816fe1494129d86e72dafa4fa1bea7a12932f72a2007b"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791094646599739479
+          "mtime_ns": 1791094646599739479,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791094644547763711
+          "mtime_ns": 1791094644547763711,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28442,
-          "mtime_ns": 1791094647122733302
+          "mtime_ns": 1791094647122733302,
+          "sha256": "53a9c6203b40832764ba1d4553250ffc00c2f78bc1034edf7c77c2d27373b11c"
         },
         {
           "name": "training_contract.json",
           "size": 1345,
-          "mtime_ns": 1791074913006132777
+          "mtime_ns": 1791074913006132777,
+          "sha256": "7f186782eea05f69524fe1c29d410b6af9df8bc668ad4e9368fd028e6774d658"
         }
-      ]
+      ],
+      "asset": "ctompersu-gemma2-structured.tar.gz",
+      "asset_size": 405309455,
+      "asset_sha256": "74a2d0fd892fbc29178cda10fcae654dc44daec57e4748be1e88dcbaa1a8219f"
     },
     {
       "name": "ctompersu-gemma2-compact",
@@ -1475,49 +1614,61 @@
         {
           "name": "README.md",
           "size": 2005,
-          "mtime_ns": 1791120790498563712
+          "mtime_ns": 1791120790498563712,
+          "sha256": "f284ffa9fdf2f004834e6a56bfdb9c3189a326853a5c9c51925dd61dccb4d476"
         },
         {
           "name": "adapter_config.json",
           "size": 1115,
-          "mtime_ns": 1791120801904424527
+          "mtime_ns": 1791120801904424527,
+          "sha256": "963a2a4a706742bc624b45c2dc67e91bfc538d1797ba4c8c7195991130bbc62e"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791120801052434915
+          "mtime_ns": 1791120801052434915,
+          "sha256": "405e544cf35f94d660456ac3d59c8faa46e7d61c4eb27caf4ca63375a4bc1ccb"
         },
         {
           "name": "reward_log.jsonl",
           "size": 476896,
-          "mtime_ns": 1791120729715305451
+          "mtime_ns": 1791120729715305451,
+          "sha256": "836a883a7bc9b9b2a0ed990dc8716e0c5ee8014caeee49e2975b07e82bbbd55d"
         },
         {
           "name": "run_config.json",
           "size": 636,
-          "mtime_ns": 1791113170794496406
+          "mtime_ns": 1791113170794496406,
+          "sha256": "f552ccb81baf79e4e4aaa181abafaf2a7392d1dc86345710d882365eb18f3ca4"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791120819169214020
+          "mtime_ns": 1791120819169214020,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791120817499234382
+          "mtime_ns": 1791120817499234382,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "trainer_metrics.json",
           "size": 82796,
-          "mtime_ns": 1791120819808206229
+          "mtime_ns": 1791120819808206229,
+          "sha256": "50cc498d0eaf469e8b346ce5e6333935bfb097bf3f53edbf4989461404421a3c"
         },
         {
           "name": "training_contract.json",
           "size": 1481,
-          "mtime_ns": 1791113170645498157
+          "mtime_ns": 1791113170645498157,
+          "sha256": "a63f12d4880c8e2d267ce98b4df6e26ae8ebbb8fdc22d8a9e5d321e9632d69eb"
         }
-      ]
+      ],
+      "asset": "ctompersu-gemma2-compact.tar.gz",
+      "asset_size": 404708132,
+      "asset_sha256": "4fe047750bb5699419e96056384528b191eb1328cf99dea0a0eb1198a9a11d15"
     },
     {
       "name": "ctompersu-gemma2-grpo_only",
@@ -1529,39 +1680,49 @@
         {
           "name": "README.md",
           "size": 5219,
-          "mtime_ns": 1791145801407877207
+          "mtime_ns": 1791145801407877207,
+          "sha256": "6bc7c378a0d14fdaf663087f9994a840f46ff01ad54381592feafb170297acd3"
         },
         {
           "name": "adapter_config.json",
           "size": 1104,
-          "mtime_ns": 1791145807146807850
+          "mtime_ns": 1791145807146807850,
+          "sha256": "7e3c576e643975e7b85e5b670d008ffac924bbe0010f4577b9698dc776a29ab7"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791145806370817228
+          "mtime_ns": 1791145806370817228,
+          "sha256": "ff3c4dc17f27b165ecf4aa3b53c7ed21764cfc65b16ea0539177beabc06aae50"
         },
         {
           "name": "run_config.json",
           "size": 454,
-          "mtime_ns": 1791145591058423632
+          "mtime_ns": 1791145591058423632,
+          "sha256": "630811923b556d3466e4530903ca0d637ebd3d3816a251de7e7bdc42dac63b71"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791145810800763690
+          "mtime_ns": 1791145810800763690,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791145809711776851
+          "mtime_ns": 1791145809711776851,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "training_contract.json",
           "size": 879,
-          "mtime_ns": 1791145590483430572
+          "mtime_ns": 1791145590483430572,
+          "sha256": "2bb3ebc9ae353d325bed857376ff8155383d81344d23d3cc1690b5a40c89a103"
         }
-      ]
+      ],
+      "asset": "ctompersu-gemma2-grpo_only.tar.gz",
+      "asset_size": 95437811,
+      "asset_sha256": "7de5234c06599595351e0b4c6f1a15f8abbff65480d0fdcea65aac32dcdf556f"
     },
     {
       "name": "ctompersu-gemma2-sft_grpo",
@@ -1573,39 +1734,49 @@
         {
           "name": "README.md",
           "size": 5241,
-          "mtime_ns": 1791146129280990915
+          "mtime_ns": 1791146129280990915,
+          "sha256": "bdb9f35c689b251071f19234db222c923a836676659f38356904ccea380e24a5"
         },
         {
           "name": "adapter_config.json",
           "size": 1115,
-          "mtime_ns": 1791146134832924182
+          "mtime_ns": 1791146134832924182,
+          "sha256": "d239aa5ac6c9b0da9848c4e73f31bf577d99a2902a6960fcdba287764c24117c"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791146134136932548
+          "mtime_ns": 1791146134136932548,
+          "sha256": "ff3c4dc17f27b165ecf4aa3b53c7ed21764cfc65b16ea0539177beabc06aae50"
         },
         {
           "name": "run_config.json",
           "size": 463,
-          "mtime_ns": 1791146099115333436
+          "mtime_ns": 1791146099115333436,
+          "sha256": "959ff10c48a2e29fad55b0b7c8c008fa54ff3e6698c44dbcb8c4b47ec8886383"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791146139028873748
+          "mtime_ns": 1791146139028873748,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791146137813888352
+          "mtime_ns": 1791146137813888352,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "training_contract.json",
           "size": 956,
-          "mtime_ns": 1791146098368341655
+          "mtime_ns": 1791146098368341655,
+          "sha256": "7825265b58b85767960308d1a25bd73a0673c861e98fb1f88b9385648ee410dd"
         }
-      ]
+      ],
+      "asset": "ctompersu-gemma2-sft_grpo.tar.gz",
+      "asset_size": 95437864,
+      "asset_sha256": "4ff90cbce8ec2860483f27856e2d472be1a2bd520ba2359e99477d70e10d0154"
     },
     {
       "name": "strategy-v4-gemma2",
@@ -1617,44 +1788,55 @@
         {
           "name": "README.md",
           "size": 5206,
-          "mtime_ns": 1791330373851803778
+          "mtime_ns": 1791330373851803778,
+          "sha256": "dcb42e573a74a8d04d1673ac30a45a9f2aab290525c0c9bcfe7769fdebaa176d"
         },
         {
           "name": "adapter_config.json",
           "size": 1104,
-          "mtime_ns": 1791330378566748352
+          "mtime_ns": 1791330378566748352,
+          "sha256": "c5b609085a6e7eeead91773783d069713c148fcb73c4099e339e565d6135f22a"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 432223744,
-          "mtime_ns": 1791330378162753101
+          "mtime_ns": 1791330378162753101,
+          "sha256": "286e901957eb94e0bad911c23c7a02ae651d861f1285bbd67c9092fe163ce226"
         },
         {
           "name": "run_config.json",
           "size": 942,
-          "mtime_ns": 1791323819136982619
+          "mtime_ns": 1791323819136982619,
+          "sha256": "ceead967106d4e8078c7d2f4e02600e932c602b2fc14e882356b71295214e78e"
         },
         {
           "name": "tokenizer.json",
           "size": 34362872,
-          "mtime_ns": 1791330379345739195
+          "mtime_ns": 1791330379345739195,
+          "sha256": "487cee8724215dcd2dde8888539e8b1bf844ceb5dbbe27f7845abda69eeb060f"
         },
         {
           "name": "tokenizer_config.json",
           "size": 516,
-          "mtime_ns": 1791330378637747518
+          "mtime_ns": 1791330378637747518,
+          "sha256": "72fa042775bf2f16182acbccf1f4562734476c6ab121ab370e38242153141e97"
         },
         {
           "name": "trainer_metrics.json",
           "size": 28888,
-          "mtime_ns": 1791330380044730978
+          "mtime_ns": 1791330380044730978,
+          "sha256": "c98164f24e0148311a6ed6e4a3abe89d8ee3d532b049d8b9ccc6c46848c41e71"
         },
         {
           "name": "training_contract.json",
           "size": 1676,
-          "mtime_ns": 1791323818552989693
+          "mtime_ns": 1791323818552989693,
+          "sha256": "fb3b782bc9a7f98670de6527a7bd702413c909508317420ef97a9f2917bbcfbf"
         }
-      ]
+      ],
+      "asset": "strategy-v4-gemma2.tar.gz",
+      "asset_size": 405090979,
+      "asset_sha256": "7a0554e046b1211fd525896f3a49e517c211f5416fa64b734b01ccfa83937b78"
     },
     {
       "name": "shared-persuadee",
@@ -1666,112 +1848,139 @@
         {
           "name": "README.md",
           "size": 5206,
-          "mtime_ns": 1790932034077278625
+          "mtime_ns": 1790932034077278625,
+          "sha256": "58ae99a633f2734f7f81c2779cd18c31162c6668b6aa862defb4a05ed878abbe"
         },
         {
           "name": "adapter_config.json",
           "size": 1105,
-          "mtime_ns": 1790932032239299991
+          "mtime_ns": 1790932032239299991,
+          "sha256": "a9dee5ea8b22364cceb41e724b7fc4b4e010a953bfeae7ea2277e54854a44e38"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 116425880,
-          "mtime_ns": 1790862811000000000
+          "mtime_ns": 1790862811000000000,
+          "sha256": "8bc1f79c6d0f85be2fcff4678c21e884e761faeedac2ab3e6bccecdd56c91b34"
         },
         {
           "name": "chat_template.jinja",
           "size": 7756,
-          "mtime_ns": 1790862812000000000
+          "mtime_ns": 1790862812000000000,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
         },
         {
           "name": "tokenizer.json",
           "size": 19989325,
-          "mtime_ns": 1790862812000000000
+          "mtime_ns": 1790862812000000000,
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
         },
         {
           "name": "tokenizer_config.json",
           "size": 1123,
-          "mtime_ns": 1790862812000000000
+          "mtime_ns": 1790862812000000000,
+          "sha256": "bee8eba30f0eb4af73c0fe2cd06d0f89b657d7819941c438157ec42f7c80ea87"
         }
-      ]
+      ],
+      "asset": "shared-persuadee.tar.gz",
+      "asset_size": 111798730,
+      "asset_sha256": "5b7c849306a6c11159690460fe65105cb074a89352ce68c0c22200342134c3ec"
     },
     {
       "name": "latentratt-qwen25-sft",
       "source": "/app/hzj/liujianjian/qwen2.5-7b-latentRATT-all-59868/sft/adapter",
-      "target": "weights/latentratt/qwen25/sft",
+      "target": "weights/latentratt/qwen25/sft/adapter",
       "category": "baseline",
       "original_base": "/data1/liujianjian/model/Qwen2.5-7B-Instruct",
       "files": [
         {
           "name": "README.md",
           "size": 5242,
-          "mtime_ns": 1790862933000000000
+          "mtime_ns": 1790862933000000000,
+          "sha256": "02b83339948fedbec8f4430bd4f2a2343e358ed5c606072db5e588aaad4cefc4"
         },
         {
           "name": "adapter_config.json",
           "size": 1123,
-          "mtime_ns": 1790862933000000000
+          "mtime_ns": 1790862933000000000,
+          "sha256": "b5cc2b48b482582e9e025d8b55124e04396573e1095af4cbbafb703278a7dc3f"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 161533192,
-          "mtime_ns": 1790862934000000000
+          "mtime_ns": 1790862934000000000,
+          "sha256": "90dfde5fc3013a865c0bfcf6866e9c22cd10ad09293515d4372727c3694a55c2"
         },
         {
           "name": "chat_template.jinja",
           "size": 2507,
-          "mtime_ns": 1790862934000000000
+          "mtime_ns": 1790862934000000000,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
         },
         {
           "name": "tokenizer.json",
           "size": 11421892,
-          "mtime_ns": 1790862935000000000
+          "mtime_ns": 1790862935000000000,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
         },
         {
           "name": "tokenizer_config.json",
           "size": 693,
-          "mtime_ns": 1790862935000000000
+          "mtime_ns": 1790862935000000000,
+          "sha256": "2e3bd3cb5055f7a903a54e7062b2fd14d21b70f4174c3ffcd9fc81ec50a25631"
         }
-      ]
+      ],
+      "asset": "latentratt-qwen25-sft.tar.gz",
+      "asset_size": 151852132,
+      "asset_sha256": "b90e8f53a3d76f1526fe15736f9debd4b3a739fd3f6895f550092ea52dd2b31c"
     },
     {
       "name": "latentratt-qwen25-rl",
       "source": "/app/hzj/liujianjian/qwen2.5-7b-latentRATT-all-59868/rl/adapter",
-      "target": "weights/latentratt/qwen25/rl",
+      "target": "weights/latentratt/qwen25/rl/adapter",
       "category": "baseline",
       "original_base": "/data1/liujianjian/model/Qwen2.5-7B-Instruct",
       "files": [
         {
           "name": "README.md",
           "size": 5242,
-          "mtime_ns": 1790862924000000000
+          "mtime_ns": 1790862924000000000,
+          "sha256": "02b83339948fedbec8f4430bd4f2a2343e358ed5c606072db5e588aaad4cefc4"
         },
         {
           "name": "adapter_config.json",
           "size": 1123,
-          "mtime_ns": 1790862924000000000
+          "mtime_ns": 1790862924000000000,
+          "sha256": "44f526406a895786ab99dec4edada4d1fbafa88da4c5391a110f12ec94ae3014"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 161533192,
-          "mtime_ns": 1790862925000000000
+          "mtime_ns": 1790862925000000000,
+          "sha256": "90dfde5fc3013a865c0bfcf6866e9c22cd10ad09293515d4372727c3694a55c2"
         },
         {
           "name": "chat_template.jinja",
           "size": 2507,
-          "mtime_ns": 1790862926000000000
+          "mtime_ns": 1790862926000000000,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
         },
         {
           "name": "tokenizer.json",
           "size": 11421892,
-          "mtime_ns": 1790862926000000000
+          "mtime_ns": 1790862926000000000,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
         },
         {
           "name": "tokenizer_config.json",
           "size": 693,
-          "mtime_ns": 1790862926000000000
+          "mtime_ns": 1790862926000000000,
+          "sha256": "2e3bd3cb5055f7a903a54e7062b2fd14d21b70f4174c3ffcd9fc81ec50a25631"
         }
-      ]
+      ],
+      "asset": "latentratt-qwen25-rl.tar.gz",
+      "asset_size": 151852116,
+      "asset_sha256": "7409b29bcbf070b43d61c5fd72da91c3d857cf57655c68647f864180d57c864e"
     },
     {
       "name": "meta_llama31-baseline2_dialogue_sft",
@@ -1783,44 +1992,55 @@
         {
           "name": "README.md",
           "size": 1493,
-          "mtime_ns": 1790972395727382350
+          "mtime_ns": 1790972395727382350,
+          "sha256": "b659bf19f59dd3df608d3ce97b2ed4f15ea8112639e3c2ea56fee582c6084267"
         },
         {
           "name": "adapter_config.json",
           "size": 1121,
-          "mtime_ns": 1790972398642347932
+          "mtime_ns": 1790972398642347932,
+          "sha256": "488190126a1b43785e434e894016acd91483f0560b423e0760150e6e1826a147"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 167832240,
-          "mtime_ns": 1790972397896356740
+          "mtime_ns": 1790972397896356740,
+          "sha256": "70541d64c2ee7370c81f1f9d18e4532cb98c42ff3252625e255c0ab2c304da33"
         },
         {
           "name": "chat_template.jinja",
           "size": 863,
-          "mtime_ns": 1790972401858309960
+          "mtime_ns": 1790972401858309960,
+          "sha256": "9dce981e2954cf77d4d0ad2dbacf8006a5fda34a0bdf4923075a933d08b69470"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1790972403151294694
+          "mtime_ns": 1790972403151294694,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 353,
-          "mtime_ns": 1790972402361304021
+          "mtime_ns": 1790972402361304021,
+          "sha256": "502d3a27e52540463d85a947099459fb0f8aea88dd1cf9889368576de89dd668"
         },
         {
           "name": "train_metrics.json",
           "size": 303,
-          "mtime_ns": 1790972403672288542
+          "mtime_ns": 1790972403672288542,
+          "sha256": "7b6f517dda9c582cbc795ae9a620afd16c8dfc95e37eeb80c147e38e98434e54"
         },
         {
           "name": "training_metadata_audit.json",
           "size": 3996,
-          "mtime_ns": 1791069170399425120
+          "mtime_ns": 1791069170399425120,
+          "sha256": "d7eb99353869b93c8eafb49889afad627524cd851051094611c112609be5ab90"
         }
-      ]
+      ],
+      "asset": "meta_llama31-baseline2_dialogue_sft.tar.gz",
+      "asset_size": 157979908,
+      "asset_sha256": "99236843eb3de196a3e1ed2a5a252f404ae442b202b4a5279c4b9e7ea6bd478c"
     },
     {
       "name": "meta_llama31-baseline3_isr_sft",
@@ -1832,44 +2052,55 @@
         {
           "name": "README.md",
           "size": 1483,
-          "mtime_ns": 1791023405148604457
+          "mtime_ns": 1791023405148604457,
+          "sha256": "770cc178894339c803c06f1c71ba4e42a3fa0db9db44dd0ab6b5a8d437cc8f62"
         },
         {
           "name": "adapter_config.json",
           "size": 1121,
-          "mtime_ns": 1791023407749573174
+          "mtime_ns": 1791023407749573174,
+          "sha256": "2364875739b92d1253a93866ca303e13a7191c9f9ca8ba196238228911309384"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 167832240,
-          "mtime_ns": 1791023407287578729
+          "mtime_ns": 1791023407287578729,
+          "sha256": "24ef5b8397692d7674bd0dcaa6a23441b144c27689fd49a7d6486520352a9df0"
         },
         {
           "name": "chat_template.jinja",
           "size": 863,
-          "mtime_ns": 1791023408973558456
+          "mtime_ns": 1791023408973558456,
+          "sha256": "9dce981e2954cf77d4d0ad2dbacf8006a5fda34a0bdf4923075a933d08b69470"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791023409319554295
+          "mtime_ns": 1791023409319554295,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 353,
-          "mtime_ns": 1791023408989558263
+          "mtime_ns": 1791023408989558263,
+          "sha256": "502d3a27e52540463d85a947099459fb0f8aea88dd1cf9889368576de89dd668"
         },
         {
           "name": "train_metrics.json",
           "size": 303,
-          "mtime_ns": 1791023409359553814
+          "mtime_ns": 1791023409359553814,
+          "sha256": "2dfc441c6f67b6cd951db2e1f5cbe6f847f57d8bfa42945e4190172762181548"
         },
         {
           "name": "training_metadata_audit.json",
           "size": 3961,
-          "mtime_ns": 1791069171797408171
+          "mtime_ns": 1791069171797408171,
+          "sha256": "9c89bc6dd5b742575ca1feac7bf82b9ad610575bd8d2a6286527189bf3741ec4"
         }
-      ]
+      ],
+      "asset": "meta_llama31-baseline3_isr_sft.tar.gz",
+      "asset_size": 157991632,
+      "asset_sha256": "ba9dbbb69242c46a740d00991d615d690700cda2bfe8d040beb9b843f5a7446c"
     },
     {
       "name": "meta_llama31-baseline3_simdpo",
@@ -1881,49 +2112,61 @@
         {
           "name": "README.md",
           "size": 2407,
-          "mtime_ns": 1791164911488624961
+          "mtime_ns": 1791164911488624961,
+          "sha256": "7444bbf0bad2f96b582fbf74c82c59c49cacfb8f62858d9e7ca76f5b00d368f6"
         },
         {
           "name": "adapter_config.json",
           "size": 1121,
-          "mtime_ns": 1791164913330603101
+          "mtime_ns": 1791164913330603101,
+          "sha256": "eb960a6a97b381b1a6a15957a4f68ef514aae75e7542de1e6a6e33ac3c9a26ec"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 167832240,
-          "mtime_ns": 1791164913173604964
+          "mtime_ns": 1791164913173604964,
+          "sha256": "c8c0892c3cbf7fac6b65dde60b168613223be6b8336f9a986477aaec22803b48"
         },
         {
           "name": "chat_template.jinja",
           "size": 863,
-          "mtime_ns": 1791164917146557814
+          "mtime_ns": 1791164917146557814,
+          "sha256": "9dce981e2954cf77d4d0ad2dbacf8006a5fda34a0bdf4923075a933d08b69470"
         },
         {
           "name": "run_config.json",
           "size": 1810,
-          "mtime_ns": 1791161151455616493
+          "mtime_ns": 1791161151455616493,
+          "sha256": "8f26aa04872eabe94ade53ab84910e7ceb2c598b462a1a4debd75060cdfc3a77"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791164918512541603
+          "mtime_ns": 1791164918512541603,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 353,
-          "mtime_ns": 1791164917739550777
+          "mtime_ns": 1791164917739550777,
+          "sha256": "502d3a27e52540463d85a947099459fb0f8aea88dd1cf9889368576de89dd668"
         },
         {
           "name": "train_metrics.json",
           "size": 619,
-          "mtime_ns": 1791164919059535112
+          "mtime_ns": 1791164919059535112,
+          "sha256": "610c364d2058c427706bfc80592a560c18efd3be5382855129eab653d0bd7976"
         },
         {
           "name": "training_provenance.json",
           "size": 2992,
-          "mtime_ns": 1791161151474616268
+          "mtime_ns": 1791161151474616268,
+          "sha256": "8753ef377db68364319485f0d86e1f0a5d984fdef222ea1891c35d854a9dcabf"
         }
-      ]
+      ],
+      "asset": "meta_llama31-baseline3_simdpo.tar.gz",
+      "asset_size": 157990962,
+      "asset_sha256": "7fd6c4ffcda99299b88e58a0a1b5a580b4c88fadd0b42c97820e6a465007e468"
     },
     {
       "name": "deepseek_r1_qwen14b-baseline2_dialogue_sft",
@@ -1935,44 +2178,55 @@
         {
           "name": "README.md",
           "size": 1497,
-          "mtime_ns": 1790989231537316464
+          "mtime_ns": 1790989231537316464,
+          "sha256": "e1d1abc946f83171180ea3f31ca041cc2c348fede12c4a3ead8669d1d73190a6"
         },
         {
           "name": "adapter_config.json",
           "size": 1123,
-          "mtime_ns": 1790989235517269830
+          "mtime_ns": 1790989235517269830,
+          "sha256": "ef6deb3ab29186ffe68b474f75c436b2bcc1a2ec48d6e238d71c14d5a7d469a4"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 275341720,
-          "mtime_ns": 1790989234877277329
+          "mtime_ns": 1790989234877277329,
+          "sha256": "cb3e203e7712a71a4ccd8c28742ba0d5fdebf9b6983bc015722d946e1053df4b"
         },
         {
           "name": "chat_template.jinja",
           "size": 455,
-          "mtime_ns": 1790989238262237667
+          "mtime_ns": 1790989238262237667,
+          "sha256": "8e2da34d44c3c9d86b26b28221b080efa1109aad60db4579e685c51990cdde37"
         },
         {
           "name": "tokenizer.json",
           "size": 11421907,
-          "mtime_ns": 1790989239247226126
+          "mtime_ns": 1790989239247226126,
+          "sha256": "f624f8136bc57382156e7595e8ea404a66fbce12e3181b933ec2459bda3a71be"
         },
         {
           "name": "tokenizer_config.json",
           "size": 420,
-          "mtime_ns": 1790989238741232055
+          "mtime_ns": 1790989238741232055,
+          "sha256": "7ba6e036ddf4e7c34649c617fdda41b92a0885b45d5b314120a707e185f5b41d"
         },
         {
           "name": "train_metrics.json",
           "size": 303,
-          "mtime_ns": 1790989239602221966
+          "mtime_ns": 1790989239602221966,
+          "sha256": "2ece0a30a0e5941654e85e4be4a1ac153aec887414e8ed0499eaad9ae7a36cf6"
         },
         {
           "name": "training_metadata_audit.json",
           "size": 4042,
-          "mtime_ns": 1791069172866395210
+          "mtime_ns": 1791069172866395210,
+          "sha256": "f5ffc5c788f443da53a28dddcbcdf8aa9b655e29e6938f6b43117788b5d54353"
         }
-      ]
+      ],
+      "asset": "deepseek_r1_qwen14b-baseline2_dialogue_sft.tar.gz",
+      "asset_size": 257154307,
+      "asset_sha256": "6a2aa44bd7116723a7cc5d3e8a33f8cb41d73b9910ba75332aa02ecb4a720f90"
     },
     {
       "name": "deepseek_r1_qwen14b-baseline3_isr_sft",
@@ -1984,44 +2238,55 @@
         {
           "name": "README.md",
           "size": 1487,
-          "mtime_ns": 1791085882057201329
+          "mtime_ns": 1791085882057201329,
+          "sha256": "be4c06a5f89eb2ffe10303c529e17eecca83ebbc70df46dea20edebd0c3ba6e9"
         },
         {
           "name": "adapter_config.json",
           "size": 1123,
-          "mtime_ns": 1791085893756061217
+          "mtime_ns": 1791085893756061217,
+          "sha256": "d5c4da6edd315db25d285fd24e1a83ced567e4c51ec15fe8f84c4b76b154527e"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 275341720,
-          "mtime_ns": 1791085892962070726
+          "mtime_ns": 1791085892962070726,
+          "sha256": "7c768c005dbf81f8e9b04c443299fb5c9e510b9fb2cd61c105eea5788c82dbc1"
         },
         {
           "name": "chat_template.jinja",
           "size": 455,
-          "mtime_ns": 1791085897214019802
+          "mtime_ns": 1791085897214019802,
+          "sha256": "8e2da34d44c3c9d86b26b28221b080efa1109aad60db4579e685c51990cdde37"
         },
         {
           "name": "tokenizer.json",
           "size": 11421907,
-          "mtime_ns": 1791085898760001287
+          "mtime_ns": 1791085898760001287,
+          "sha256": "f624f8136bc57382156e7595e8ea404a66fbce12e3181b933ec2459bda3a71be"
         },
         {
           "name": "tokenizer_config.json",
           "size": 420,
-          "mtime_ns": 1791085897888011730
+          "mtime_ns": 1791085897888011730,
+          "sha256": "7ba6e036ddf4e7c34649c617fdda41b92a0885b45d5b314120a707e185f5b41d"
         },
         {
           "name": "train_metrics.json",
           "size": 303,
-          "mtime_ns": 1791085899286994975
+          "mtime_ns": 1791085899286994975,
+          "sha256": "64ffaac494bbf1b43b8ca869597565e31ee25b38ec116a872e2e50294a8380f4"
         },
         {
           "name": "training_metadata_audit.json",
           "size": 3779,
-          "mtime_ns": 1791069174134379837
+          "mtime_ns": 1791069174134379837,
+          "sha256": "a8869c4268efeb29e2328b342c8cbb995ee7b8f9debf66533b30a1328df26762"
         }
-      ]
+      ],
+      "asset": "deepseek_r1_qwen14b-baseline3_isr_sft.tar.gz",
+      "asset_size": 257179706,
+      "asset_sha256": "964e60964302b9c2c3d8976e99349d304da799a9001766c5c5234f36fa03c515"
     },
     {
       "name": "deepseek_r1_qwen14b-baseline3_simdpo",
@@ -2033,130 +2298,183 @@
         {
           "name": "README.md",
           "size": 2411,
-          "mtime_ns": 1791180700334903144
+          "mtime_ns": 1791180700334903144,
+          "sha256": "fe228e73ddde6c79bc042ec2b11f3178eb09700b7e34843707261dafaf4b800d"
         },
         {
           "name": "adapter_config.json",
           "size": 1123,
-          "mtime_ns": 1791180704300855968
+          "mtime_ns": 1791180704300855968,
+          "sha256": "b9c2219a794dd6db71ee203c56aca525b5d8b0e3ff553c8c14ecb3f931c2ca27"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 275341720,
-          "mtime_ns": 1791180703673863426
+          "mtime_ns": 1791180703673863426,
+          "sha256": "74278c75316c15d6ce6cc0a6ae6fc76f56a81695da91e3ac7d9bddae264a8e1d"
         },
         {
           "name": "chat_template.jinja",
           "size": 455,
-          "mtime_ns": 1791180710805778592
+          "mtime_ns": 1791180710805778592,
+          "sha256": "8e2da34d44c3c9d86b26b28221b080efa1109aad60db4579e685c51990cdde37"
         },
         {
           "name": "run_config.json",
           "size": 1840,
-          "mtime_ns": 1791177482222164403
+          "mtime_ns": 1791177482222164403,
+          "sha256": "935dd8d598de6267923dce7001bcb6d5fa3385c1e107ba7164ec799f4d219952"
         },
         {
           "name": "tokenizer.json",
           "size": 11421907,
-          "mtime_ns": 1791180712007764294
+          "mtime_ns": 1791180712007764294,
+          "sha256": "f624f8136bc57382156e7595e8ea404a66fbce12e3181b933ec2459bda3a71be"
         },
         {
           "name": "tokenizer_config.json",
           "size": 420,
-          "mtime_ns": 1791180711414771348
+          "mtime_ns": 1791180711414771348,
+          "sha256": "7ba6e036ddf4e7c34649c617fdda41b92a0885b45d5b314120a707e185f5b41d"
         },
         {
           "name": "train_metrics.json",
           "size": 616,
-          "mtime_ns": 1791180712402759596
+          "mtime_ns": 1791180712402759596,
+          "sha256": "045da3bb2b342facc156b480b6ffacee709eacf9e10fc7d053d1a726f27df411"
         },
         {
           "name": "training_provenance.json",
           "size": 3045,
-          "mtime_ns": 1791177482281163680
+          "mtime_ns": 1791177482281163680,
+          "sha256": "bf5198eb2249fee170e6caca6df7d3e524bde2c57145171fe6c68747dc1d1aa5"
         }
-      ]
+      ],
+      "asset": "deepseek_r1_qwen14b-baseline3_simdpo.tar.gz",
+      "asset_size": 257180299,
+      "asset_sha256": "98325142194189a5ef0a20177eee1aeb35d59632ae293d3462d2c9d2d12b1f6c"
     },
     {
       "name": "latentratt-llama31-sft",
       "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline5_latentratt/sft/adapter",
-      "target": "weights/latentratt/llama31/sft",
+      "target": "weights/latentratt/llama31/sft/adapter",
       "category": "baseline",
       "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
       "files": [
         {
           "name": "README.md",
           "size": 5238,
-          "mtime_ns": 1791426717248185464
+          "mtime_ns": 1791426717248185464,
+          "sha256": "dd0ad3edefa6c69f3023951ad0f85065346661461d3c65d9755108c5e2b2a104"
         },
         {
           "name": "adapter_config.json",
           "size": 1121,
-          "mtime_ns": 1791426721786130692
+          "mtime_ns": 1791426721786130692,
+          "sha256": "d8d58f49af010bab5abe6a50d60e4f48acb4b19d6f64174c349fd77d90b6ab87"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 167832240,
-          "mtime_ns": 1791426721613132780
+          "mtime_ns": 1791426721613132780,
+          "sha256": "08cf4b96b3dd51bf08ac380c6cd05b4988cdbfe9d4614bfc8cac58cb7d899d03"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791426721808130426
+          "mtime_ns": 1791426721808130426,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791426722374123595
+          "mtime_ns": 1791426722374123595,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 324,
-          "mtime_ns": 1791426721822130257
+          "mtime_ns": 1791426721822130257,
+          "sha256": "06cf8bb52c93bb82c7f8e416646cb1e01fe48e5df5ce509377637b9eca0037f5"
         }
-      ]
+      ],
+      "asset": "latentratt-llama31-sft.tar.gz",
+      "asset_size": 158132840,
+      "asset_sha256": "263441bf8baaae194a1751c7bff2c9174c1c25019f1e37e48fe5b22b172d1b43"
     },
     {
       "name": "latentratt-llama31-rl",
       "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline5_latentratt/rl_fp32_accum16_lr1e7_20261008/adapter",
-      "target": "weights/latentratt/llama31/rl",
+      "target": "weights/latentratt/llama31/rl/adapter",
       "category": "baseline",
       "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
       "files": [
         {
           "name": "README.md",
           "size": 5238,
-          "mtime_ns": 1791535744605737945
+          "mtime_ns": 1791535744605737945,
+          "sha256": "dd0ad3edefa6c69f3023951ad0f85065346661461d3c65d9755108c5e2b2a104"
         },
         {
           "name": "adapter_config.json",
           "size": 1121,
-          "mtime_ns": 1791535747464704589
+          "mtime_ns": 1791535747464704589,
+          "sha256": "b092ace5a763360bf7d1f868551030b449882bbbd817a79c32932f2bc265a3fb"
         },
         {
           "name": "adapter_model.safetensors",
           "size": 167832240,
-          "mtime_ns": 1791535746852711729
+          "mtime_ns": 1791535746852711729,
+          "sha256": "08cf4b96b3dd51bf08ac380c6cd05b4988cdbfe9d4614bfc8cac58cb7d899d03"
         },
         {
           "name": "chat_template.jinja",
           "size": 4614,
-          "mtime_ns": 1791535748081697391
+          "mtime_ns": 1791535748081697391,
+          "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
         },
         {
           "name": "tokenizer.json",
           "size": 17209920,
-          "mtime_ns": 1791535749578679926
+          "mtime_ns": 1791535749578679926,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
         },
         {
           "name": "tokenizer_config.json",
           "size": 324,
-          "mtime_ns": 1791535748799689014
+          "mtime_ns": 1791535748799689014,
+          "sha256": "06cf8bb52c93bb82c7f8e416646cb1e01fe48e5df5ce509377637b9eca0037f5"
         }
-      ]
+      ],
+      "asset": "latentratt-llama31-rl.tar.gz",
+      "asset_size": 158132839,
+      "asset_sha256": "9b07b00ddcc70ed15cb5bf59e5038fe92c997cd93571e30455b0b6b494e9a6d0"
     }
   ],
   "incomplete_excluded": [
     "DeepSeek LatentRATT: only intermediate SFT checkpoints, no final RL adapter"
-  ]
+  ],
+  "identical_lora_tensors": [
+    [
+      "ctompersu-qwen25-grpo_only",
+      "ctompersu-qwen25-sft_grpo"
+    ],
+    [
+      "ctompersu-llama31-grpo_only",
+      "ctompersu-llama31-sft_grpo"
+    ],
+    [
+      "ctompersu-gemma2-grpo_only",
+      "ctompersu-gemma2-sft_grpo"
+    ],
+    [
+      "latentratt-qwen25-sft",
+      "latentratt-qwen25-rl"
+    ],
+    [
+      "latentratt-llama31-sft",
+      "latentratt-llama31-rl"
+    ]
+  ],
+  "identical_lora_note": "Identical adapter tensors do not imply identical full models: base dependencies and custom attention may differ. Preserve original training records."
 }

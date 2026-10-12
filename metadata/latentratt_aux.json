@@ -1,0 +1,82 @@
+[
+  {
+    "name": "latentratt-qwen25-sft-attention",
+    "source": "/app/hzj/liujianjian/qwen2.5-7b-latentRATT-all-59868/sft",
+    "target": "weights/latentratt/qwen25/sft",
+    "asset": "latentratt-qwen25-sft-attention.tar.gz",
+    "asset_size": 59988676,
+    "asset_sha256": "1887a2dd893b24018569cc800083ebc916490ea45b260916b32caa28570a8ef4",
+    "files": [
+      {
+        "name": "attention.pt",
+        "size": 77094364,
+        "sha256": "67bcb82aca8710c567ce47b93b3cb013d4bd100e7cc336703cb8036501821404"
+      },
+      {
+        "name": "run_config.json",
+        "size": 1125,
+        "sha256": "97893c8cc05e414c9a5eea1a02ca5c056bf23c7f3a37cc1fbc8d7eba57bb656f"
+      }
+    ]
+  },
+  {
+    "name": "latentratt-qwen25-rl-attention",
+    "source": "/app/hzj/liujianjian/qwen2.5-7b-latentRATT-all-59868/rl",
+    "target": "weights/latentratt/qwen25/rl",
+    "asset": "latentratt-qwen25-rl-attention.tar.gz",
+    "asset_size": 59760327,
+    "asset_sha256": "50cc3b57a5f80b3138d277813938a39b3a782d66f6bd3194f90e68c617baf125",
+    "files": [
+      {
+        "name": "attention.pt",
+        "size": 77094364,
+        "sha256": "5bca62046580c2e9e51c8ef6944444923ab56c809e0f329cc16b9c17fd2f2848"
+      },
+      {
+        "name": "run_config.json",
+        "size": 1187,
+        "sha256": "79f7eeb41293fe194513e8223570495cd964ab4599c9dc3f8649b2fb7b1f7cfb"
+      }
+    ]
+  },
+  {
+    "name": "latentratt-llama31-sft-attention",
+    "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline5_latentratt/sft",
+    "target": "weights/latentratt/llama31/sft",
+    "asset": "latentratt-llama31-sft-attention.tar.gz",
+    "asset_size": 78500899,
+    "asset_sha256": "6e088655a81e21bd4383fef88cf3295bb099f1ba9771b4be05903e5976f67e78",
+    "files": [
+      {
+        "name": "attention.pt",
+        "size": 100690396,
+        "sha256": "c5d4d81465138db5c34e38a12398d75014b8857653833afbdf1b8922db931500"
+      },
+      {
+        "name": "run_config.json",
+        "size": 1915,
+        "sha256": "e82bf7b708bd7feb258866d5440d34084c304a5ad2eb2d597245d7871c505e0b"
+      }
+    ]
+  },
+  {
+    "name": "latentratt-llama31-rl-attention",
+    "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline5_latentratt/rl_fp32_accum16_lr1e7_20261008",
+    "target": "weights/latentratt/llama31/rl",
+    "asset": "latentratt-llama31-rl-attention.tar.gz",
+    "asset_size": 185544779,
+    "asset_sha256": "f3e9eb5c7fb53358292f4448a812c38c8f6ea3d62f9018781127cc2f72863f8d",
+    "files": [
+      {
+        "name": "attention.pt",
+        "size": 201378268,
+        "sha256": "fdecc23b2aab7f8a685aedd5b66ed481b1515de31ba157e3fc097a6cab75373d"
+      },
+      {
+        "name": "run_config.json",
+        "size": 2014,
+        "sha256": "8ecb7fb3063e20a1a9efb4b152701edf204fa38eda97d155a74b836294e3af25"
+      }
+    ]
+  }
+]

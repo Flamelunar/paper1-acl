@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Persuasion success and dialogue quality judged by Qwen3-14B. Quality scores are on a 1--10 scale and are shown only for cells with all expected ratings.}
+\label{tab:qwen3_14b_main_scores}
+\begin{tabular}{llcccc}
+\toprule
+Backbone & Method & Success (\%) [95\% CI] & Persuasiveness & Coherence & Helpfulness \\
+\midrule
+Qwen2.5-7B & Zero-shot & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & MA2P & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & SFT & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & GRPO-only & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & SFT + GRPO & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & PMM (Ours) & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+\addlinespace[2pt]
+Llama-3.1-8B & Zero-shot & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & MA2P & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & SFT & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & GRPO-only & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & SFT + GRPO & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & PMM (Ours) & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+\addlinespace[2pt]
+Gemma-2-9B (base) & Zero-shot & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & MA2P & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & SFT & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & GRPO-only & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & SFT + GRPO & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+ & PMM (Ours) & \textemdash{\scriptsize (169 missing)} & \textemdash & \textemdash & \textemdash \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\par\smallskip {\footnotesize Zero-shot is evaluated separately for each backbone. Missing outcomes or ratings are shown as a dash.}
+\par\smallskip {\footnotesize Model reuse: Qwen3-14B supplies planning progress scores, online outcome checks and offline evaluation. Cross-model judging is deferred.}
+\end{table*}

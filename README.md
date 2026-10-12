@@ -24,6 +24,8 @@ python3 tools/download_assets.py
 
 下载工具需要 Python ≥3.12 和 GitHub CLI，核对压缩包 SHA-256、每个恢复文件的 SHA-256，并恢复原相对路径。仓库为私有，需要登录有访问权限的账号。
 
+LatentRATT 的自定义 `attention.pt` 与 final adapter 一并发布；选择任一 LatentRATT adapter 时下载工具同时恢复对应的 attention 权重。不能只加载普通 LoRA 来替代完整方法。
+
 只下载最新两套 PMM 及其共同依赖和 baselines：
 
 ```bash
@@ -77,3 +79,7 @@ python3 daily_judge.py --config experiment.local.json --actor qwen25 --method pm
 上传副本已移除旧代码备份、历史重试目录、训练中间 checkpoints、optimizer 状态、build/cache 和重复 merged 模型。保留独立方法、初始化依赖、最终 adapter 和必要训练证据。远端原目录仍被正在运行的评估引用，本次未永久删除远端文件。具体清单见 `metadata/cleanup.json`。
 
 历史文档、论文和审稿材料属于原项目记录，不应当作最新实验状态。没有为未完成训练或评估补造结果。
+
+## 验证
+
+最新 Daily 协议与 Judge 的 9 项测试通过，Python 语法编译通过。旧 `AAAIpersuasion-codedata` 源码的 60 项检查中，53 项通过，4 项失败、3 项报错；涉及导入、表格配置、协议预期和调度器断言，详情保留在 `metadata/legacy_tests.log`。本次整理没有改写这些科学实验代码，也没有重新训练模型。Release 包逐文件校验，上传后核对 GitHub 的 asset SHA-256。

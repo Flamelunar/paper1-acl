@@ -1,0 +1,80 @@
+E...............F.EE.F..........F.......F...................
+======================================================================
+ERROR: tests.test_baseline_audit (unittest.loader._FailedTest.tests.test_baseline_audit)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_baseline_audit
+Traceback (most recent call last):
+  File "/app/hzj/anaconda3/envs/ljj/lib/python3.11/unittest/loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/hzj/anaconda3/envs/ljj/lib/python3.11/unittest/loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_baseline_audit.py", line 16, in <module>
+    from judge_dialogues import compare_with_reference, comparative_prompt, replay_one, run_replay
+ImportError: cannot import name 'comparative_prompt' from 'judge_dialogues' (/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/judge_dialogues.py)
+
+
+======================================================================
+ERROR: test_compact_paper_table_uses_gpt6_metrics_when_enabled (tests.test_revision_contracts.RevisionContracts.test_compact_paper_table_uses_gpt6_metrics_when_enabled)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_revision_contracts.py", line 279, in test_compact_paper_table_uses_gpt6_metrics_when_enabled
+    write_paper_tables({"main_table": rows}, plan, output)
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/aggregate_experiments.py", line 263, in write_paper_tables
+    METHODS = tuple(plan["configuration"]["methods"])
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'methods'
+
+======================================================================
+ERROR: test_compact_table_hides_partial_cell_metrics (tests.test_revision_contracts.RevisionContracts.test_compact_table_hides_partial_cell_metrics)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_revision_contracts.py", line 315, in test_compact_table_hides_partial_cell_metrics
+    write_paper_tables({"main_table": [row]}, plan, output)
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/aggregate_experiments.py", line 263, in write_paper_tables
+    METHODS = tuple(plan["configuration"]["methods"])
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'methods'
+
+======================================================================
+FAIL: test_actual_environment_receives_only_exact_selected_action (tests.test_revision_contracts.RevisionContracts.test_actual_environment_receives_only_exact_selected_action)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_revision_contracts.py", line 156, in test_actual_environment_receives_only_exact_selected_action
+    self.assertEqual(record["status"], "completed")
+AssertionError: 'excluded' != 'completed'
+- excluded
++ completed
+
+
+======================================================================
+FAIL: test_dialogue_reply_tokens_exclude_rejected_persuader_retries (tests.test_revision_contracts.RevisionContracts.test_dialogue_reply_tokens_exclude_rejected_persuader_retries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_revision_contracts.py", line 179, in test_dialogue_reply_tokens_exclude_rejected_persuader_retries
+    self.assertEqual(record["status"], "completed")
+AssertionError: 'excluded' != 'completed'
+- excluded
++ completed
+
+
+======================================================================
+FAIL: test_strategy_baselines_share_structured_data_one_grpo_epoch_and_fixed_budget (tests.test_revision_contracts.RevisionContracts.test_strategy_baselines_share_structured_data_one_grpo_epoch_and_fixed_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_revision_contracts.py", line 333, in test_strategy_baselines_share_structured_data_one_grpo_epoch_and_fixed_budget
+    self.assertTrue(any("structured_strategy_train.jsonl" in arg for arg in argv))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_shares_a_quiet_card_only_with_extra_memory_headroom (tests.test_train_parallel_supervisor.ParallelSupervisorTests.test_shares_a_quiet_card_only_with_extra_memory_headroom)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/tests/test_train_parallel_supervisor.py", line 19, in test_shares_a_quiet_card_only_with_extra_memory_headroom
+    self.assertEqual(choose_gpu(self.snapshot, {0: 1, 1: 1, 4: 1}), 1)
+AssertionError: None != 1
+
+----------------------------------------------------------------------
+Ran 60 tests in 5.454s
+
+FAILED (failures=4, errors=3)

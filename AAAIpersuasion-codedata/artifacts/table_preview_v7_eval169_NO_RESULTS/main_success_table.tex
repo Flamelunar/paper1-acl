@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Strict persuasion success under the Qwen3-14B judge. Each method is evaluated on 169 scenarios with one full interaction rollout. Brackets show scenario-paired bootstrap 95\% intervals.}
+\label{tab:qwen3_14b_main_success}
+\begin{tabular}{lcccccc}
+\toprule
+World-model backbone & Zero-shot & SFT & MA2P & GRPO-only & SFT + GRPO & PMM (Ours) \\
+\midrule
+Qwen2.5-7B & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} \\
+Llama-3.1-8B & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} \\
+Gemma-2-9B (base) & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} & \textemdash{\scriptsize (169 missing)} \\
+\bottomrule
+\end{tabular}
+\par\smallskip {\footnotesize Zero-shot is evaluated separately for each backbone. Bold marks the highest score within each backbone, including ties. A dash means the cell has unknown or missing episodes.}
+\par\smallskip {\footnotesize Model reuse: Qwen3-14B supplies planning progress scores, online outcome checks and offline evaluation. Cross-model judging is deferred.}
+\end{table*}

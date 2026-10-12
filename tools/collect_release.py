@@ -37,12 +37,12 @@ for backbone in ['qwen25','llama31','gemma2']:
     add('strategy-v4-'+backbone,paper/target,target,'latest_strategy_baseline')
 add('shared-persuadee',base/'Qwen3.5-9B-persuadee/adapter','weights/shared_persuadee','shared')
 for mode in ['sft','rl']:
-    add('latentratt-qwen25-'+mode,base/('qwen2.5-7b-latentRATT-all-59868/'+mode+'/adapter'),'weights/latentratt/qwen25/'+mode,'baseline')
+    add('latentratt-qwen25-'+mode,base/('qwen2.5-7b-latentRATT-all-59868/'+mode+'/adapter'),'weights/latentratt/qwen25/'+mode+'/adapter','baseline')
 for backbone in ['meta_llama31','deepseek_r1_qwen14b']:
     for mode in ['baseline2_dialogue_sft','baseline3_isr_sft','baseline3_simdpo']:
         add(backbone+'-'+mode,base/('persuader_atapter_save/'+backbone+'/'+mode),'weights/persuader_baselines/'+backbone+'/'+mode,'baseline')
 for mode,sub in [('sft','sft/adapter'),('rl','rl_fp32_accum16_lr1e7_20261008/adapter')]:
-    add('latentratt-llama31-'+mode,base/('persuader_atapter_save/meta_llama31/baseline5_latentratt/'+sub),'weights/latentratt/llama31/'+mode,'baseline')
+    add('latentratt-llama31-'+mode,base/('persuader_atapter_save/meta_llama31/baseline5_latentratt/'+sub),'weights/latentratt/llama31/'+mode+'/adapter','baseline')
 print(json.dumps(items))
 '''
 

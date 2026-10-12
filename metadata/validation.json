@@ -1,0 +1,19 @@
+{
+  "daily_protocol_and_judge": {
+    "tests": 9,
+    "passed": 9
+  },
+  "python_compileall": "passed",
+  "legacy_source_suite": {
+    "tests": 60,
+    "passed": 53,
+    "failures": 4,
+    "errors": 3,
+    "log": "metadata/legacy_tests.log",
+    "scope": "existing remote source; failures predate snapshot organization"
+  },
+  "gpu_inference": "Not rerun; existing remote evaluations remain active",
+  "local_inference_config_smoke": "passed",
+  "daily_merge_dependency_dry_run": "passed",
+  "download_checksum_smoke": "passed: daily-warm-start release archive"
+}

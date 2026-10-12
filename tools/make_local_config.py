@@ -14,7 +14,7 @@ def main():
     p.add_argument('--output', type=Path, default=DAILY / 'experiment.local.json')
     a = p.parse_args()
     config = json.loads((DAILY / 'experiment.json').read_text())
-    config.update(root=str(DAILY), data=str(DAILY / 'data'), output=str(DAILY / 'results/local-'+a.pmm),
+    config.update(root=str(DAILY), data=str(DAILY / 'data'), output=str(DAILY / 'results' / ('local-'+a.pmm)),
                   python='python3', warm_start_adapter=str(ROOT / 'weights/daily_warm_start'),
                   base_world_model=str(a.model_root.resolve() / 'Qwen2.5-7B-Instruct'),
                   persuadee=str(a.persuadee.resolve()), judge=str(a.model_root.resolve() / 'Qwen3-14B'))

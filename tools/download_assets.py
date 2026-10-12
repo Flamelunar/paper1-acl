@@ -32,15 +32,14 @@ def main():
     p.add_argument('--verify-only', action='store_true')
     a = p.parse_args()
     manifest = json.loads((ROOT / 'metadata/weights.json').read_text())
-    items = manifest['adapters']
+    items = manifest['adapters'] + json.loads((ROOT / 'metadata/data_assets.json').read_text())
     if a.only:
         names = {x['name'] for x in items}
         unknown = set(a.only) - names
         if unknown:
             p.error('Unknown adapters: '+', '.join(sorted(unknown)))
-        items = [x for x in items if x['name'] in a.only]
-    else:
-        items = items + json.loads((ROOT / 'metadata/data_assets.json').read_text())
+        requested = set(a.only) | {name+'-attention' for name in a.only if name.startswith('latentratt-')}
+        items = [x for x in items if x['name'] in requested]
     a.cache.mkdir(parents=True, exist_ok=True)
     for item in items:
         asset = a.cache / item['asset']

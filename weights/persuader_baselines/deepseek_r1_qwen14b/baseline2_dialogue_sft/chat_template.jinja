@@ -1,0 +1,10 @@
+{%- for message in messages -%}
+{%- if message['role'] == 'system' -%}
+{{ bos_token }}{{ message['content'] }}
+{%- elif message['role'] == 'user' -%}
+{{ '<｜User｜>' + message['content'] }}
+{%- elif message['role'] == 'assistant' -%}
+{{ '<｜Assistant｜>' }}{% generation %}{{ message['content'] }}{% endgeneration %}{{ '<｜end▁of▁sentence｜>' }}
+{%- endif -%}
+{%- endfor -%}
+{%- if add_generation_prompt -%}{{ '<｜Assistant｜>' }}{%- endif -%}

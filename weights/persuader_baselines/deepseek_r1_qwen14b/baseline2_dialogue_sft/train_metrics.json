@@ -1,0 +1,11 @@
+{
+  "train_runtime": 42655.7609,
+  "train_samples_per_second": 1.404,
+  "train_steps_per_second": 0.088,
+  "total_flos": 2.2362132429260083e+18,
+  "train_loss": 0.9177209754668093,
+  "entropy": 0.8734041920730046,
+  "num_tokens": 26507455.0,
+  "mean_token_accuracy": 0.725300765463284,
+  "epoch": 1.0
+}
