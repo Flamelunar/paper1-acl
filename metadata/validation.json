@@ -15,5 +15,7 @@
   "gpu_inference": "Not rerun; existing remote evaluations remain active",
   "local_inference_config_smoke": "passed",
   "daily_merge_dependency_dry_run": "passed",
-  "download_checksum_smoke": "passed: daily-warm-start release archive"
+  "download_checksum_smoke": "passed: daily-warm-start release archive",
+  "full_latentratt_adapter_and_attention_restore": "passed: restored in a temporary directory and verified every file SHA-256",
+  "source_stability": "all 39 adapter source snapshots unchanged in size and mtime during collection"
 }
