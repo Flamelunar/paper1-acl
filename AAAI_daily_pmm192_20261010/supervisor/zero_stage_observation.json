@@ -1,0 +1,29 @@
+{
+  "time": 1791578123.4265985,
+  "jobs": {
+    "pmm": {
+      "pid": 1918721,
+      "status": "running",
+      "live": true,
+      "step": 173,
+      "budget": 0,
+      "last_reward_budget": 0
+    },
+    "grpo_only": {
+      "pid": 1801094,
+      "status": "completed",
+      "live": false,
+      "step": 256,
+      "budget": 512,
+      "last_reward_budget": 512
+    },
+    "sft_grpo": {
+      "pid": 2077444,
+      "status": "running",
+      "live": true,
+      "step": 10,
+      "budget": 512,
+      "last_reward_budget": 512
+    }
+  }
+}

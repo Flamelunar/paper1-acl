@@ -1,0 +1,15 @@
+{
+  "processed": 16,
+  "valid": 16,
+  "failure_counts": {},
+  "first_batch_seconds": 1145.5925436019897,
+  "component_batch_seconds": {
+    "wm": 318.982424329035,
+    "scorer": 335.7627241134178
+  },
+  "mean_component_output_tokens": {
+    "wm": 28.95,
+    "scorer": 39.3375
+  },
+  "scope": "generation timing and protocol integrity only; no scores"
+}

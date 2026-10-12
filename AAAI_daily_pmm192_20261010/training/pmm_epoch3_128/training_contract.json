@@ -1,0 +1,27 @@
+{
+  "task": "daily_pmm",
+  "mode": "pmm",
+  "dataset": "DailyPersuasion",
+  "init_model": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+  "init_mode": "sft",
+  "epochs": 3,
+  "scenarios": 1000,
+  "rows": 2000,
+  "num_generations": 4,
+  "precision": "bf16",
+  "reward": "reply_consistency+format+budget",
+  "KL_beta": 0.04,
+  "progressive_compression": true,
+  "analysis_budgets": [
+    512,
+    256,
+    128
+  ],
+  "curriculum": "per_epoch",
+  "output_analysis_budget": 128,
+  "reply_allowance": 192,
+  "optimism_reward": false,
+  "train_file_sha256": "ff82b0a4b2e4761b4182a20657de6cb9ce33dc9c619d62dbfc546cb9da454d60",
+  "seed": 20261010,
+  "epoch_note": "TRL repeats each prompt G times; global optimizer steps and actual prompt exposures audited in log"
+}

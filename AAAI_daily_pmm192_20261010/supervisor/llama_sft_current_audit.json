@@ -1,0 +1,9 @@
+{
+  "observed_at": 1791687341.1032724,
+  "processed": 32,
+  "unique_scenarios": 32,
+  "statuses": {
+    "completed": 30,
+    "excluded": 2
+  }
+}

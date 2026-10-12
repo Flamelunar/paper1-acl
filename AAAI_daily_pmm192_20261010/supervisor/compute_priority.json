@@ -1,0 +1,8 @@
+{
+  "pid": 2973636,
+  "time": 1791590935.5389853,
+  "status": "exited_restored",
+  "policy": "Suspend existing SFT+ordinary GRPO computation only during live PMM generation; resume during GPU0 judging; preserve VRAM and optimizer/RNG state",
+  "paused_training_pid": null,
+  "events": []
+}

@@ -1,0 +1,10 @@
+{
+  "worker_pid": 3061243,
+  "worker_live": true,
+  "scheduler_live": true,
+  "processed": 16,
+  "valid": 16,
+  "log_growth_bytes": 2747,
+  "failed_jobs": [],
+  "tail": "pmm\", \"prompts\": 8, \"input_width\": 349, \"max_tokens\": 192, \"use_cache\": true, \"precision\": \"bf16\", \"schema_backend\": \"batched_prefix\", \"memory_allocated_mib\": 42739, \"memory_reserved_mib\": 53058}\n{\"event\": \"inference_batch_done\", \"model\": \"pmm\", \"prompts\": 8, \"seconds\": 4.66908481484279, \"generated_width\": 39, \"memory_allocated_mib\": 42739, \"memory_reserved_mib\": 53058, \"device_peak_allocated_mib\": 45634}\n{\"event\": \"inference_batch_start\", \"model\": \"pmm\", \"prompts\": 8, \"input_width\": 394, \"max_tokens\": 192, \"use_cache\": true, \"precision\": \"bf16\", \"schema_backend\": \"batched_prefix\", \"memory_allocated_mib\": 42739, \"memory_reserved_mib\": 53058}\n"
+}

@@ -1,0 +1,132 @@
+{
+  "protocol_version": "pmm_strategy_baselines_v2",
+  "project_root": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata",
+  "python": "/app/hzj/anaconda3/envs/ljj/bin/python",
+  "data": {
+    "raw_source": "/app/hzj/liujianjian/ljj-1-paper/persuasion_old/data/raw/CToMPersu.json",
+    "processed_dir": "data/processed",
+    "revision_dir": "data/revision_strategy_baselines",
+    "eval": "data/eval/CToMPersu_top5_balanced_500.json",
+    "expected_eval_items": 500
+  },
+  "roles": {
+    "persuader": {
+      "path": "/app/hzj/models/Qwen3.5-9B",
+      "device": "cuda:0"
+    },
+    "persuadee": {
+      "path": "/app/hzj/liujianjian/Qwen3.5-9B-persuadee/merged",
+      "device": "cuda:0"
+    },
+    "world_model": {
+      "device": "cuda:1"
+    },
+    "progress_scorer": {
+      "path": "/app/hzj/models/Qwen3-14B",
+      "device": "cuda:2"
+    },
+    "online_judge": {
+      "path": "/app/hzj/models/Qwen3-14B",
+      "device": "cuda:2"
+    }
+  },
+  "backbones": {
+    "qwen25": "/app/hzj/models/Qwen2.5-7B-Instruct",
+    "llama31": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+    "gemma2": "/app/hzj/models/gemma-2-9b"
+  },
+  "judges": {
+    "qwen3_14b": {
+      "provider": "local",
+      "model": "/app/hzj/models/Qwen3-14B",
+      "device": "cuda:0",
+      "max_output_tokens": 256
+    }
+  },
+  "deferred_judges": {
+    "gpt6_luna": {
+      "provider": "openai-compatible",
+      "model": "gpt6-luna",
+      "base_url": "",
+      "base_url_env": "JUDGE_API_BASE_URL",
+      "api_key_env": "JUDGE_API_KEY",
+      "api_protocol": "chat_completions",
+      "api_token_parameter": "max_completion_tokens",
+      "send_sampling": false,
+      "send_seed": false,
+      "max_output_tokens": 1024
+    }
+  },
+  "methods": [
+    "zero_shot",
+    "sft",
+    "ma2p",
+    "grpo_only",
+    "sft_grpo",
+    "ours"
+  ],
+  "baselines": {
+    "ma2p_root": "baselines/ma2p",
+    "ma2p_kb": "baselines/ma2p/method/kb_highlevel_500.json"
+  },
+  "planning": {
+    "root_actions": 3,
+    "reaction_samples_per_action": 2,
+    "max_depth": 2,
+    "future_actions_per_node": 1,
+    "aggregation": "mean"
+  },
+  "interaction": {
+    "max_real_turns": 3,
+    "stop_on_real_success": true,
+    "stop_on_explicit_request_to_end": true
+  },
+  "inference": {
+    "precision": "bf16",
+    "max_input_tokens": 4096,
+    "candidate_max_new_tokens": 128,
+    "reaction_max_new_tokens": 512,
+    "reply_max_new_tokens": 128,
+    "scorer_max_new_tokens": 192,
+    "proposer_temperature": 0.7,
+    "proposer_top_p": 0.9,
+    "world_model_temperature": 0.7,
+    "world_model_top_p": 0.95,
+    "persuadee_temperature": 0.7,
+    "persuadee_top_p": 0.95,
+    "structural_retry_limit": 1
+  },
+  "training": {
+    "seed": 2026,
+    "validation_only_selection": true,
+    "sft_epochs": 3,
+    "sft_learning_rate": 5e-05,
+    "sft_batch_size": 1,
+    "sft_gradient_accumulation": 16,
+    "max_length": 4096,
+    "lora_rank": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.1,
+    "grpo_units": "steps",
+    "grpo_steps": 1,
+    "grpo_epochs": 1,
+    "grpo_learning_rate": 5e-06,
+    "grpo_batch_size": 1,
+    "grpo_gradient_accumulation": 8,
+    "grpo_num_generations": 8,
+    "grpo_semantic_model": null,
+    "cuda_visible_devices": "4",
+    "pmm_grpo_steps": 400
+  },
+  "rollout_seed_ids": [
+    0
+  ],
+  "bootstrap_replicates": 10000,
+  "generation_cuda_visible_devices": "0,1,4",
+  "model_manifest": "artifacts/models_main_strategy_v3_20261007.json",
+  "plan_path": "artifacts/main_strategy_plan_v3_20261007.json",
+  "require_model_manifest": true,
+  "outputs_root": "/app/hzj/liujianjian/ljj-1-paper/AAAI_main_results_strategy_v3_20261007",
+  "runs_root": "runs/main_strategy_baselines_v3_20261007",
+  "pmm_runs_root": "runs/main_strategy_baselines_v3_20261007"
+}

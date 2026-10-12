@@ -1,0 +1,12 @@
+{
+  "reason": "bare assistant role header leaked future turns into public speech",
+  "archive": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/results/archive/role_boundary_v1_1791592214",
+  "stopped_jobs": [
+    "generate-llama31-pmm"
+  ],
+  "old_controller": 2685143,
+  "all_training_weights_preserved": true,
+  "new_protocol": "role_boundary_v2",
+  "rerun": "all cells fresh under common corrected protocol; no parse retries",
+  "new_controller": 3061177
+}

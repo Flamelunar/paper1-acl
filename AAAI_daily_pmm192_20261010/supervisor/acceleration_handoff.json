@@ -1,0 +1,10 @@
+{
+  "status": "activated",
+  "time": 1791586746.6089158,
+  "preserved_records": 112,
+  "old_worker": 2220188,
+  "new_controller": 2685143,
+  "guard": 2288162,
+  "seed_resume": "absolute dataset offset",
+  "backend": "batched_prefix actor+WM; original scorer+persuadee; BF16 unchanged"
+}

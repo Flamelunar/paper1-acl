@@ -1,0 +1,9 @@
+MA2P explicit mental-state planning, first round.
+Background: {}
+Persuasion goal: {}
+
+Use the supplied uncertain mental-state inference and shared meta-strategy to plan
+ONE concrete next-turn strategy. Ground it in observed information, preserve the
+exact goal, and do not invent facts or produce the final Persuader utterance.
+Return one complete JSON object only, with nonempty strings:
+{"strategy":{"key direction":"...","recommended_action":"..."}}

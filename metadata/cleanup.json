@@ -1,0 +1,33 @@
+{
+  "removed_export_files": [
+    "AAAI_daily_pmm192_20261010/supervisor/status.before_artifact_recovery_1791784363.json",
+    "AAAIpersuasion-codedata/aggregate_experiments.py.pre_output_token_fix_20261006",
+    "AAAIpersuasion-codedata/aggregate_experiments.py.pre_reply_token_metric_fix_20261006_1406",
+    "AAAIpersuasion-codedata/configs/main_experiment_strategy_v4_20261007.before_eval249_20261007.json",
+    "AAAIpersuasion-codedata/configs/main_experiment_strategy_v4_20261007.before_grpo_one_epoch_20261007.json",
+    "AAAIpersuasion-codedata/evaluation/modern_pipeline.py.before_continue_episode_failures_20261007",
+    "AAAIpersuasion-codedata/evaluation/modern_pipeline.py.before_eval249_20261007",
+    "AAAIpersuasion-codedata/paper_table_figures.py.pre_output_token_fix_20261006",
+    "AAAIpersuasion-codedata/run_main_experiment.py.before_eval249_20261007",
+    "AAAIpersuasion-codedata/scripts/main_supervisor.py.before_eval249_20261007",
+    "AAAIpersuasion-codedata/scripts/main_supervisor.py.before_eval249_countfix_20261007",
+    "AAAIpersuasion-codedata/scripts/preflight.py.before_eval249_20261007",
+    "AAAIpersuasion-codedata/scripts/resume_main_after_early_three_repeats.py.pre_three_repeat_fix_20261006",
+    "AAAIpersuasion-codedata/scripts/train_parallel_supervisor.py.pre_parallel_cap5_20261006_1421",
+    "AAAIpersuasion-codedata/tests/test_baseline_audit.py.before_continue_episode_failures_20261007",
+    "AAAIpersuasion-codedata/tests/test_revision_contracts.py.pre_output_token_fix_20261006",
+    "AAAIpersuasion-codedata/tests/test_revision_contracts.py.pre_reply_token_metric_fix_20261006_1406",
+    "acceleration_validation/audit_finished_priority_cell.before_zero_denominator.py",
+    "acceleration_validation/finalize_priority_tables.before_terminal_coverage.py",
+    "acceleration_validation/priority_backfill_supervisor.before_terminal_coverage.py"
+  ],
+  "excluded": [
+    "old experiment retries",
+    "optimizer states",
+    "intermediate checkpoints",
+    "duplicate merged models",
+    "binary build caches",
+    "superseded generation archives"
+  ],
+  "remote_originals": "Untouched: active evaluation references remote paths; cleanup applies to upload snapshot."
+}

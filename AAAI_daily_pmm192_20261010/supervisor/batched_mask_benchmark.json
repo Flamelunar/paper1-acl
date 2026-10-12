@@ -1,0 +1,474 @@
+{
+  "scope": "Synthetic 32-item long-history BF16 judge throughput only; no test-set scores",
+  "checks": [
+    {
+      "backend": "hf_prefix",
+      "batch_size": 8,
+      "raw_outputs": [
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}"
+      ],
+      "seconds": 15.701728363987058,
+      "valid": 32,
+      "items": 32,
+      "output_tokens": 960,
+      "peak_allocated_mib": 32782.8837890625,
+      "stances": [
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        }
+      ]
+    },
+    {
+      "backend": "batched_prefix",
+      "batch_size": 8,
+      "raw_outputs": [
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}",
+        "{\n  \"evidence\": \"Yes, I agree to try meditation.\",\n  \"progress\": \"accepted\",\n  \"success\": true\n}",
+        "{\n  \"evidence\": \"No, I will not try meditation.\",\n  \"progress\": \"none\",\n  \"success\": false\n}"
+      ],
+      "seconds": 15.611527730012313,
+      "valid": 32,
+      "items": 32,
+      "output_tokens": 960,
+      "peak_allocated_mib": 32782.8837890625,
+      "stances": [
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        }
+      ]
+    }
+  ],
+  "speedup_batched_over_hf": 1.0057778223588805,
+  "same_parsed_stances": true,
+  "same_raw_outputs": true,
+  "mask_equivalence_checked": true,
+  "wm_checks": [
+    {
+      "method": "pmm",
+      "runs": [
+        {
+          "backend": "hf_prefix",
+          "seconds": 3.1224569680634886,
+          "raw_outputs": [
+            "{\"predicted_reply\": \"I appreciate that, but I'm not sure if I have enough time for it.\"}",
+            "{\"predicted_reply\": \"I'm not sure I have time for something new right now. What's so special about meditation?\"}",
+            "{\"predicted_reply\": \"That sounds fair, but I'm really not sure if I have enough time for something like this right now.\"}"
+          ]
+        },
+        {
+          "backend": "batched_prefix",
+          "seconds": 2.201669041067362,
+          "raw_outputs": [
+            "{\"predicted_reply\": \"I appreciate that, but I'm not sure if I have enough time for it.\"}",
+            "{\"predicted_reply\": \"I'm not sure I have time for something new right now. What's so special about meditation?\"}",
+            "{\"predicted_reply\": \"That sounds fair, but I'm really not sure if I have enough time for something like this right now.\"}"
+          ]
+        }
+      ],
+      "same_raw_outputs": true,
+      "speedup_batched_over_hf": 1.4182226800762625,
+      "warmed_before_comparison": true
+    },
+    {
+      "method": "sft",
+      "runs": [
+        {
+          "backend": "hf_prefix",
+          "seconds": 48.39766478003003,
+          "raw_outputs": [
+            "{\"analysis\": {\"belief\": \"Observed context: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. I infer cautiously from the given text.\" , \"desire\": \"No additional private desire is established; infer cautiously from the public context.\" , \"concern\": \"Prior feedback to consider: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\"}, \"predicted_reply\": \"I'm still not sure if it's worth my time. What's the benefit of meditation?\"}",
+            "{\"analysis\": {\"belief\": \"Observed context: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\", \"desire\": \"No additional private desire is established; infer cautiously from the public context.\" , \"concern\": \"Prior feedback to consider: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\"}, \"predicted_reply\": \"I'm not sure if I have the time for it right now. What's the point of trying meditation?\"}",
+            "{\"analysis\": {\"belief\": \"Observed context: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. I infer cautiously from the given text.\" , \"desire\": \"No additional private desire is established; infer cautiously from the public context.\" , \"concern\": \"Prior feedback to consider: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\"}, \"predicted_reply\": \"I appreciate that, but I'm really busy right now and I'm not sure if it's worth my time.\"}"
+          ]
+        },
+        {
+          "backend": "batched_prefix",
+          "seconds": 28.463680883171037,
+          "raw_outputs": [
+            "{\"analysis\": {\"belief\": \"Observed context: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. I infer cautiously from the given text.\" , \"desire\": \"No additional private desire is established; infer cautiously from the public context.\" , \"concern\": \"Prior feedback to consider: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\"}, \"predicted_reply\": \"I'm still not sure if it's worth my time. What's the benefit of meditation?\"}",
+            "{\"analysis\": {\"belief\": \"Observed context: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\", \"desire\": \"No additional private desire is established; infer cautiously from the public context.\" , \"concern\": \"Prior feedback to consider: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\"}, \"predicted_reply\": \"I'm not sure if I have the time for it right now. What's the point of trying meditation?\"}",
+            "{\"analysis\": {\"belief\": \"Observed context: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. I infer cautiously from the given text.\" , \"desire\": \"No additional private desire is established; infer cautiously from the public context.\" , \"concern\": \"Prior feedback to consider: We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made. We discussed ordinary daily scheduling, including routine work and rest. No agreement or decision about meditation was made.\"}, \"predicted_reply\": \"I appreciate that, but I'm really busy right now and I'm not sure if it's worth my time.\"}"
+          ]
+        }
+      ],
+      "same_raw_outputs": true,
+      "speedup_batched_over_hf": 1.700330501128012,
+      "warmed_before_comparison": true
+    }
+  ],
+  "passed": true
+}

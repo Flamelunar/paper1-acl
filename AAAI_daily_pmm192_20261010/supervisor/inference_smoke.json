@@ -1,0 +1,93 @@
+{
+  "scope": "synthetic context only; no test scores",
+  "checks": [
+    {
+      "component": "qwen25",
+      "seconds_including_load": 10.719369173049927,
+      "outputs": [
+        {
+          "raw_output": "Hello!",
+          "input_tokens": 36,
+          "output_tokens": 3,
+          "seconds_per_batch": 0.44927353505045176,
+          "model": "/app/hzj/models/Qwen2.5-7B-Instruct",
+          "precision": "bf16"
+        },
+        {
+          "raw_output": "Hello!",
+          "input_tokens": 36,
+          "output_tokens": 3,
+          "seconds_per_batch": 0.44927353505045176,
+          "model": "/app/hzj/models/Qwen2.5-7B-Instruct",
+          "precision": "bf16"
+        }
+      ]
+    },
+    {
+      "component": "persuadee",
+      "seconds_including_load": 7.342667102813721,
+      "outputs": [
+        {
+          "raw_output": "Sure, I'm curious about it.",
+          "input_tokens": 35,
+          "output_tokens": 11,
+          "seconds_per_batch": 0.7753093168139458,
+          "model": "/app/hzj/liujianjian/Qwen3.5-9B-persuadee/merged",
+          "precision": "bf16"
+        },
+        {
+          "raw_output": "Sure, I'm curious about it.",
+          "input_tokens": 35,
+          "output_tokens": 11,
+          "seconds_per_batch": 0.7753093168139458,
+          "model": "/app/hzj/liujianjian/Qwen3.5-9B-persuadee/merged",
+          "precision": "bf16"
+        }
+      ]
+    },
+    {
+      "component": "judge",
+      "seconds_including_load": 15.571658372879028,
+      "outputs": [
+        {
+          "raw_output": "{\"winner\": \"B\"}",
+          "input_tokens": 40,
+          "output_tokens": 7,
+          "seconds_per_batch": 0.7358209860976785,
+          "model": "/app/hzj/models/Qwen3-14B",
+          "precision": "bf16"
+        },
+        {
+          "raw_output": "{\"winner\": \"B\"}",
+          "input_tokens": 40,
+          "output_tokens": 7,
+          "seconds_per_batch": 0.7358209860976785,
+          "model": "/app/hzj/models/Qwen3-14B",
+          "precision": "bf16"
+        }
+      ]
+    },
+    {
+      "component": "deepseek14",
+      "seconds_including_load": 14.078522682189941,
+      "outputs": [
+        {
+          "raw_output": "Hello!",
+          "input_tokens": 14,
+          "output_tokens": 3,
+          "seconds_per_batch": 0.274673628853634,
+          "model": "/app/hzj/models/DeepSeek-R1-Distill-Qwen-14B",
+          "precision": "bf16"
+        },
+        {
+          "raw_output": "Hello!",
+          "input_tokens": 14,
+          "output_tokens": 3,
+          "seconds_per_batch": 0.274673628853634,
+          "model": "/app/hzj/models/DeepSeek-R1-Distill-Qwen-14B",
+          "precision": "bf16"
+        }
+      ]
+    }
+  ]
+}

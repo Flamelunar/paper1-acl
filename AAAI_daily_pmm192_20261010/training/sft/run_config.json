@@ -1,0 +1,22 @@
+{
+  "model": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/warm_start",
+  "task": "structured_wm",
+  "train_file": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/data/sft.jsonl",
+  "validation_file": null,
+  "output_dir": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/sft",
+  "merged_output": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+  "max_length": 4096,
+  "epochs": 1.0,
+  "max_steps": -1,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "learning_rate": 5e-05,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "precision": "bf16",
+  "save_steps": 64,
+  "seed": 20261010,
+  "resume_from_checkpoint": null,
+  "skip_merge": false
+}

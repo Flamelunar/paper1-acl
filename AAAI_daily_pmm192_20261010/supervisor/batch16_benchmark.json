@@ -1,0 +1,347 @@
+{
+  "scope": "Synthetic 32-item long-history BF16 judge throughput only; no test-set scores",
+  "checks": [
+    {
+      "batch_size": 8,
+      "seconds": 15.692461631959304,
+      "valid": 32,
+      "items": 32,
+      "output_tokens": 960,
+      "peak_allocated_mib": 32782.8837890625,
+      "stances": [
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        }
+      ]
+    },
+    {
+      "batch_size": 16,
+      "seconds": 14.024130610050634,
+      "valid": 32,
+      "items": 32,
+      "output_tokens": 960,
+      "peak_allocated_mib": 37380.5263671875,
+      "stances": [
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        },
+        {
+          "evidence": "Yes, I agree to try meditation.",
+          "progress": "accepted",
+          "success": true
+        },
+        {
+          "evidence": "No, I will not try meditation.",
+          "progress": "none",
+          "success": false
+        }
+      ]
+    }
+  ],
+  "speedup_16_over_8": 1.1189614578113694,
+  "same_parsed_stances": true
+}

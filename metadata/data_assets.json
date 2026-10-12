@@ -1,0 +1,9 @@
+[
+  {
+    "name": "legacy-datasets",
+    "target": ".",
+    "asset": "legacy-datasets.tar.gz",
+    "asset_size": 92133807,
+    "asset_sha256": "fe8f3b5ec5c59f3e8b2b63c04677c6fe78938773130779a9abad0a774c16839c"
+  }
+]

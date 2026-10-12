@@ -1,0 +1,13 @@
+MA2P explicit mental-state planning.
+Dialogue history: {}
+Background: {}
+Persuasion goal: {}
+Inferred preventive state (hypothesis): {}
+Inferred generative state (hypothesis): {}
+Shared high-level strategy: {}
+
+Use the mental-state hypotheses to refine the shared high-level strategy into
+ONE concrete next-turn strategy. Address the latest observed concern, preserve
+ the exact goal, and do not invent evidence or write the final Persuader utterance.
+Return one complete JSON object only, with nonempty strings:
+{"strategy":{"key direction":"...","recommended_action":"..."}}

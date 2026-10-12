@@ -1,0 +1,341 @@
+{
+  "previous_scheduler_pid": 3061177,
+  "previous_scheduler_argv": [
+    "/app/hzj/anaconda3/envs/ljj/bin/python",
+    "/app/hzj/liujianjian/ljj-1-paper/acceleration_validation/daily_priority_supervisor.py",
+    "--config",
+    "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json"
+  ],
+  "workers": {
+    "generate-llama31-sft": {
+      "pid": 2157032,
+      "argv": [
+        "/app/hzj/anaconda3/envs/ljj/bin/python",
+        "daily_generate.py",
+        "--config",
+        "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+        "--actor",
+        "llama31",
+        "--method",
+        "sft"
+      ],
+      "gpus": "0,1",
+      "status": "running",
+      "started": 1791640162.5475268
+    }
+  },
+  "before_status": {
+    "status": "ablations",
+    "pid": 3061177,
+    "started": 1791574008.4096868,
+    "jobs": {
+      "grpo_only": {
+        "pid": 1801094,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "train_daily_grpo.py",
+          "--mode",
+          "grpo_only",
+          "--init-model",
+          "/app/hzj/models/Qwen2.5-7B-Instruct",
+          "--train-file",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/data/rl.jsonl",
+          "--output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/grpo_only",
+          "--merged-output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/grpo_only",
+          "--generations",
+          "4"
+        ],
+        "gpus": "1",
+        "status": "completed",
+        "started": 1791574008.5879965,
+        "returncode": null,
+        "finished": 1791577968.5945988
+      },
+      "warm_start": {
+        "pid": 1801378,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "prepare_warm_start.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791574011.2644885,
+        "returncode": 0,
+        "finished": 1791574270.3214457
+      },
+      "sft": {
+        "pid": 1819620,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "train_sft.py",
+          "--model",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/warm_start",
+          "--task",
+          "structured_wm",
+          "--train-file",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/data/sft.jsonl",
+          "--output-dir",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/sft",
+          "--merged-output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+          "--max-length",
+          "4096",
+          "--epochs",
+          "1",
+          "--batch-size",
+          "2",
+          "--grad-accum",
+          "8",
+          "--learning-rate",
+          "5e-5",
+          "--lora-rank",
+          "16",
+          "--lora-alpha",
+          "32",
+          "--lora-dropout",
+          "0",
+          "--precision",
+          "bf16",
+          "--save-steps",
+          "64",
+          "--seed",
+          "20261010"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791574282.2736118,
+        "returncode": null,
+        "finished": 1791575693.9488583
+      },
+      "pmm": {
+        "pid": 1918721,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "train_daily_grpo.py",
+          "--mode",
+          "pmm",
+          "--init-model",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+          "--train-file",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/data/rl.jsonl",
+          "--output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/pmm",
+          "--merged-output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/pmm",
+          "--generations",
+          "4"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791575679.9035804,
+        "returncode": 0,
+        "finished": 1791578936.0801563
+      },
+      "sft_grpo": {
+        "pid": 2077444,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "train_daily_grpo.py",
+          "--mode",
+          "sft_grpo",
+          "--init-model",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+          "--train-file",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/data/rl.jsonl",
+          "--output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/sft_grpo",
+          "--merged-output",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft_grpo",
+          "--generations",
+          "4"
+        ],
+        "gpus": "1",
+        "status": "completed",
+        "started": 1791577968.7899086,
+        "returncode": null,
+        "finished": 1791591208.2464948
+      },
+      "generate-qwen25-pmm": {
+        "pid": 3061243,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_generate.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "qwen25",
+          "--method",
+          "pmm"
+        ],
+        "gpus": "0,1",
+        "status": "completed",
+        "started": 1791592220.2860847,
+        "returncode": 0,
+        "finished": 1791600405.6580992
+      },
+      "judge-qwen25-pmm": {
+        "pid": 3623197,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_judge.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "qwen25",
+          "--method",
+          "pmm"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791600405.791759,
+        "returncode": 0,
+        "finished": 1791601236.0989537
+      },
+      "generate-llama31-pmm": {
+        "pid": 3679516,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_generate.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "llama31",
+          "--method",
+          "pmm"
+        ],
+        "gpus": "0,1",
+        "status": "completed",
+        "started": 1791601236.1781404,
+        "returncode": 0,
+        "finished": 1791609056.7429247
+      },
+      "judge-llama31-pmm": {
+        "pid": 23821,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_judge.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "llama31",
+          "--method",
+          "pmm"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791609056.8857057,
+        "returncode": 0,
+        "finished": 1791609890.0889804
+      },
+      "generate-deepseek14-pmm": {
+        "pid": 81256,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_generate.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "deepseek14",
+          "--method",
+          "pmm"
+        ],
+        "gpus": "0,1",
+        "status": "completed",
+        "started": 1791609890.1848102,
+        "returncode": 0,
+        "finished": 1791620347.4364345
+      },
+      "judge-deepseek14-pmm": {
+        "pid": 799130,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_judge.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "deepseek14",
+          "--method",
+          "pmm"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791620347.6185987,
+        "returncode": 0,
+        "finished": 1791621134.4042525
+      },
+      "generate-qwen25-sft": {
+        "pid": 853023,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_generate.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "qwen25",
+          "--method",
+          "sft"
+        ],
+        "gpus": "0,1",
+        "status": "completed",
+        "started": 1791621134.7609656,
+        "returncode": 0,
+        "finished": 1791639388.829547
+      },
+      "judge-qwen25-sft": {
+        "pid": 2103793,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_judge.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "qwen25",
+          "--method",
+          "sft"
+        ],
+        "gpus": "0",
+        "status": "completed",
+        "started": 1791639388.9403872,
+        "returncode": 0,
+        "finished": 1791640162.1813145
+      },
+      "generate-llama31-sft": {
+        "pid": 2157032,
+        "argv": [
+          "/app/hzj/anaconda3/envs/ljj/bin/python",
+          "daily_generate.py",
+          "--config",
+          "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+          "--actor",
+          "llama31",
+          "--method",
+          "sft"
+        ],
+        "gpus": "0,1",
+        "status": "running",
+        "started": 1791640162.5475268
+      }
+    },
+    "config": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/experiment.json",
+    "updated": 1791641778.7672887,
+    "previous_scheduler_pid": 2685143,
+    "priority": "PMM training and all three PMM192 main cells before ablation generation",
+    "primary_completed": 3,
+    "failed_jobs": []
+  },
+  "reason": "User requested two complete-epoch PMM trainings on GPUs0/1",
+  "time": 1791641789.227227,
+  "retained_results": {
+    "generate-llama31-sft": {
+      "processed": 16,
+      "valid": 15
+    }
+  },
+  "retrain_scheduler_pid": 2268777,
+  "old_workers_released": true,
+  "disk_free_gib": 1391.6767578125
+}

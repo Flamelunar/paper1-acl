@@ -1,0 +1,16 @@
+{
+  "processed": 192,
+  "expected": 192,
+  "valid": 125,
+  "excluded": 67,
+  "complete": true,
+  "success_percent": 13.6,
+  "win1_percent": 58.4,
+  "win_full_percent": 13.200000000000001,
+  "successful_mean_turns": 3.823529411764706,
+  "mean_turns_failures5": 4.84,
+  "persuader_tokens": 907.608,
+  "wm_tokens": 2794.128,
+  "win1_swap_conflict_percent": 20.8,
+  "win_full_swap_conflict_percent": 23.200000000000003
+}

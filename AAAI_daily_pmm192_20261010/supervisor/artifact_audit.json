@@ -1,0 +1,45 @@
+{
+  "time": 1791581795.2661653,
+  "code_sha256": {
+    "daily_data.py": "ae6e00dfdc7ce04db3caa54bf7437531df03bc33e2e1e67ed5644cd2a0606ba1",
+    "daily_generate.py": "93e37f31a32c4ab769cbc23708c1e73a6e90898ba2cf599fa421dbcfcda9997f",
+    "daily_judge.py": "ad5ecb31be1ed0e3b82b585d57ac004a59f1f2e00b32b515999463b3400cb12c",
+    "daily_models.py": "f01784c93d1db1d3d713665688610459ebe77609cda10f20299fc068ea1e44ea",
+    "daily_protocol.py": "5a9cd42032476ef878903fa1b4f2f69dd480ace079a321987ecc72d9b4badf48",
+    "train_daily_grpo.py": "e8e8a36badc2b9da40e0bf969a8f7b9f71fdd577ffc2cf25298adbd0c3e5f4eb",
+    "train_sft.py": "7703e76c48d81bce20f0cdaf36cc02528a2a9d12c074cb9e1ccdf70f28009126",
+    "merge_adapter.py": "3acea97a8396f2b675b0f317729ef170e270b14767652709dc860a96576a9fa6",
+    "utils/prediction_rewards.py": "e3f1e4a88d247a997e82f23c4f04e55ee0b40339760557633cc6885391e51f3b",
+    "paper2_protocol/protocol.py": "5c885402aaa016219651ec6205fd5ef9a2d4814424977e60e263bd9fac6c090b",
+    "paper2_protocol/win_rules.json": "dbec25f89a4f31575cc502f23f2ceaebb6f252d1f0c186b9f20136af7b335bfb"
+  },
+  "models": {
+    "sft": {
+      "dtypes": [
+        "BF16"
+      ],
+      "shards": 9,
+      "tensors": 339,
+      "global_step": 250,
+      "task": "structured_wm"
+    },
+    "grpo_only": {
+      "dtypes": [
+        "BF16"
+      ],
+      "shards": 9,
+      "tensors": 339,
+      "global_step": 256,
+      "task": "daily_standard_grpo"
+    },
+    "pmm": {
+      "dtypes": [
+        "BF16"
+      ],
+      "shards": 9,
+      "tensors": 339,
+      "global_step": 256,
+      "task": "daily_pmm"
+    }
+  }
+}

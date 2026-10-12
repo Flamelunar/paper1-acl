@@ -1,0 +1,25 @@
+{
+  "time": 1791578948.143905,
+  "phase": "PMM_main_tests",
+  "jobs": {
+    "pmm": {
+      "pid": 1918721,
+      "status": "completed",
+      "live": false,
+      "step": 256
+    },
+    "sft_grpo": {
+      "pid": 2077444,
+      "status": "running",
+      "live": true,
+      "step": 69
+    },
+    "generate-qwen25-pmm": {
+      "pid": 2145003,
+      "status": "running",
+      "live": true,
+      "step": null
+    }
+  },
+  "qwen_pmm_generated": 0
+}

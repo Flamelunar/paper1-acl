@@ -1,0 +1,63 @@
+% Insert this fragment immediately after the Metrics paragraph in Experiments.
+% Required bibliography keys: zhangbertscore, aynetdinov2024semscore.
+
+\paragraph{Stance-aware semantic alignment.}
+For each test dialogue $i$, we first use a judge to extract the concrete
+outcome $\hat{y}_i$ reached in the final persuadee response and compare it
+with the gold generative target $y_i$. The judge also assigns a target
+fulfillment label $c_i \in \{\textsc{success},\textsc{partial\_accept},
+\textsc{hesitant},\textsc{rejected}\}$. We use the following weights to
+distinguish a completed persuasion outcome from mere consideration or
+rejection:
+\begin{equation}
+    w(c_i)=
+    \begin{cases}
+        1, & c_i=\textsc{success},\\
+        \frac{2}{3}, & c_i=\textsc{partial\_accept},\\
+        \frac{1}{3}, & c_i=\textsc{hesitant},\\
+        0, & c_i=\textsc{rejected}.
+    \end{cases}
+    \label{eq:stance-weight}
+\end{equation}
+Let $\mathcal{V}$ be the instances with valid outcome extraction and stance
+classification. Thus, both semantic metrics preserve the original per-instance
+similarity score while discounting outcomes that do not fulfill the target.
+
+\textbf{BERTScore$_{\mathrm{F1}}$.}
+BERTScore-F1 captures contextual token-level semantic alignment
+\citep{zhangbertscore}. For each instance, we compute the original
+BERTScore precision and recall by greedily matching contextual token
+embeddings in the extracted outcome and the reference target. The final score
+directly combines the original F1 with the stance weight:
+\begin{equation}
+    \operatorname{BERTScore}^{\mathrm{SA}}_{\mathrm{F1}}
+    = \frac{1}{|\mathcal{V}|}\sum_{i\in\mathcal{V}} w(c_i)
+    \frac{2P_iR_i}{P_i+R_i},\quad
+    \begin{aligned}
+        P_i &= \frac{1}{|\hat{y}_i|}\sum_{u\in\hat{y}_i}
+        \max_{v\in y_i}\cos\!\left(\mathbf{h}_u,\mathbf{h}_v\right),\\
+        R_i &= \frac{1}{|y_i|}\sum_{v\in y_i}
+        \max_{u\in\hat{y}_i}\cos\!\left(\mathbf{h}_u,\mathbf{h}_v\right).
+    \end{aligned}
+    \label{eq:stance-aware-bertscore}
+\end{equation}
+The weighted score is high only when the final achieved outcome is both
+contextually close to the target and judged to represent substantive target
+fulfillment.
+
+\textbf{SemScore.}
+SemScore evaluates sentence-level semantic similarity
+\citep{aynetdinov2024semscore}. Let $\mathbf{e}(\cdot)$ denote the
+sentence embedding. Its final score directly combines the original cosine
+similarity with the same stance weight:
+\begin{equation}
+    \operatorname{SemScore}^{\mathrm{SA}}
+    = \frac{1}{|\mathcal{V}|}\sum_{i\in\mathcal{V}} w(c_i)
+    \frac{\mathbf{e}(\hat{y}_i)^{\top}\mathbf{e}(y_i)}
+    {\left\lVert\mathbf{e}(\hat{y}_i)\right\rVert_2
+     \left\lVert\mathbf{e}(y_i)\right\rVert_2} .
+    \label{eq:stance-aware-semscore}
+\end{equation}
+This measure captures sentence-level target consistency while ensuring that a
+semantically similar but uncommitted or rejected response receives a reduced
+final score.

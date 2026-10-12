@@ -1,0 +1,2162 @@
+{
+  "snapshot": "2026-10-12",
+  "release": "weights-20261012",
+  "adapters": [
+    {
+      "name": "daily-sft",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/sft",
+      "target": "AAAI_daily_pmm192_20261010/training/sft",
+      "category": "latest_daily",
+      "original_base": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/warm_start",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5308,
+          "mtime_ns": 1791575054713526491,
+          "sha256": "fb84aa14a0f13dc67a3e3ba90eb4fda95b85968c73717720bcb41314b4d0299e"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1155,
+          "mtime_ns": 1791575057787491261,
+          "sha256": "49b69aee4d47230a1d58065d9e9aa47d53392370bad0676040f72e2c833654ad"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1791575056724503443,
+          "sha256": "a5dc42a84886ee8ac5499266943f627b852aa429c7f35ea403c69b3ad0466a78"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791575058891478608,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "run_config.json",
+          "size": 732,
+          "mtime_ns": 1791573897164757019,
+          "sha256": "7e2e16bcd256afbdf7f3e042fec94fdeec34893c5b4ffb537130611c74e8eaf2"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791575060246463079,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791575059401472763,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 4709,
+          "mtime_ns": 1791575060948455034,
+          "sha256": "a2056d33a0f76f3f7b07e16c2c5f1e13e1e2418ba1bdfe52c46260c83ac389e6"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1454,
+          "mtime_ns": 1791573896214767860,
+          "sha256": "f0a0e426cdde786ac502166e4912d42024473805fe22b31bfd52690e6662618e"
+        }
+      ],
+      "asset": "daily-sft.tar.gz",
+      "asset_size": 150888079,
+      "asset_sha256": "2028da70a291d7039d2e22e6d7d0a0b743da355384f78a1ccd1321be7437092a"
+    },
+    {
+      "name": "daily-grpo_only",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/grpo_only",
+      "target": "AAAI_daily_pmm192_20261010/training/grpo_only",
+      "category": "latest_daily",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 1989,
+          "mtime_ns": 1791577306214735716,
+          "sha256": "4247c12818448262f14efd1ecfc7a7acdaecc575231872581e647f35c288be3c"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1791577309004703481,
+          "sha256": "5f07e28b986b5c1414b4b8ae9970ddb55b9afa6e38e10dcdbe19b867add8b3e0"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1791577308225712481,
+          "sha256": "5fb66e491f67b0a72188a9dcccc431062ae989bfbc05a345f10bf605456d28fb"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791577315028633881,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "prompt_exposures.jsonl",
+          "size": 109714,
+          "mtime_ns": 1791577281688019098,
+          "sha256": "a398be60130dfb0c11a49b4b529d4131394d6a5ed8cba1d53bd299b6d855b9d1"
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 89498,
+          "mtime_ns": 1791577291021911254,
+          "sha256": "7074e28fe98bb8f414273d9e33b2fcfa8e7bf5849eaab0a9fbd5be120a6a41c8"
+        },
+        {
+          "name": "steps.jsonl",
+          "size": 26138,
+          "mtime_ns": 1791577293851878557,
+          "sha256": "d92c6acf045509fa4cb30dafbc8bb087dfe6706a134b3699cf6221af9eb495ae"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791577316485617047,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791577315793625042,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 273659,
+          "mtime_ns": 1791577316850612829,
+          "sha256": "cd06346d885f997b033c5b9e74903b5ef437ea9c31451abe1ec139a9615dcea7"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 714,
+          "mtime_ns": 1791573622055928545,
+          "sha256": "452657c8b0878ad532a350419dd45f9ae66eb7e28030179d2340a993bcfcd206"
+        }
+      ],
+      "asset": "daily-grpo_only.tar.gz",
+      "asset_size": 151257855,
+      "asset_sha256": "e134bc4dbcd688a162c40afdec725adde6ca4d571642b6f81b151f65f00740c6"
+    },
+    {
+      "name": "daily-sft_grpo",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/sft_grpo",
+      "target": "AAAI_daily_pmm192_20261010/training/sft_grpo",
+      "category": "latest_daily",
+      "original_base": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2057,
+          "mtime_ns": 1791590566150461748,
+          "sha256": "bbda9f3fe7afffb2a8b145d915cbd18479e3bcd1247b31a3030170162508edb2"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1148,
+          "mtime_ns": 1791590569168426865,
+          "sha256": "7d2f2447b639d6f5343c7e195f0b72511db09cb822ef89f70086910b62b99cc9"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1791590568500434586,
+          "sha256": "f8db9fd0f2218d0644f6f13d76ab727a1a4ae7ab8320db50dd48330f03b0eacd"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791590575312355851,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "prompt_exposures.jsonl",
+          "size": 109714,
+          "mtime_ns": 1791590537519792676,
+          "sha256": "a398be60130dfb0c11a49b4b529d4131394d6a5ed8cba1d53bd299b6d855b9d1"
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 89490,
+          "mtime_ns": 1791590547485677485,
+          "sha256": "f2073959b1ef936092fb1e0866d15c24171fe5681393bcb052b37373500c9745"
+        },
+        {
+          "name": "steps.jsonl",
+          "size": 26151,
+          "mtime_ns": 1791590550367644174,
+          "sha256": "4a855c42d3444e21f53a4d6fa9a38088ffd558a7dda5de4080988034590ac30f"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791590576630340617,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791590576017347702,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 259817,
+          "mtime_ns": 1791590577031335982,
+          "sha256": "d2766240766b2999fc3883c5f4850ed6546a417face8ec5fbc65dbde40c5414f"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 747,
+          "mtime_ns": 1791577576594612690,
+          "sha256": "3a90051fcc375266983fd3944e3cf8c4ba7cabb92e855ef5dc1ea3eb31386ae4"
+        }
+      ],
+      "asset": "daily-sft_grpo.tar.gz",
+      "asset_size": 114137191,
+      "asset_sha256": "fe52ffadedb3e7aee547876aecf62571cbfad7ec85039418d494b9b91b1caa52"
+    },
+    {
+      "name": "daily-pmm",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/pmm",
+      "target": "AAAI_daily_pmm192_20261010/training/pmm",
+      "category": "latest_daily",
+      "original_base": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2047,
+          "mtime_ns": 1791578299755279579,
+          "sha256": "d71c9ad2546feb4812ab0949e6f81a6b26b5b0b2bcd802de76152af7979b7093"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1148,
+          "mtime_ns": 1791578302580247237,
+          "sha256": "6ce2e7ed08651626efc4e263ecda69aa3876284bda11c80c8222882b833e87d4"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1791578302059253202,
+          "sha256": "95eaaf0dc1a19384f222740b019fac47515c81e55e6782c5e571e619acddb57e"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791578308387180756,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "prompt_exposures.jsonl",
+          "size": 109544,
+          "mtime_ns": 1791578281133492772,
+          "sha256": "91fca5cd834fe32869bd41ad528374ba0ac9e6bc3bb02d7e3d37e67c84d76539"
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 288860,
+          "mtime_ns": 1791578284692452027,
+          "sha256": "6f4b1d7d1388df96ce41bd7225ffed5f8394aac2d7a5a9523af87fc71ccbef7b"
+        },
+        {
+          "name": "steps.jsonl",
+          "size": 25958,
+          "mtime_ns": 1791578287445420509,
+          "sha256": "3ef6df9babaed2f7db330c224400172754bffd847ef51666f506495851eced8e"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791578309499168025,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791578308884175066,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 287503,
+          "mtime_ns": 1791578309991162393,
+          "sha256": "48c0c9bf2d1d28ae83a73184b6cd754fe26fe6f96a7c54ac689d37470fa7c13a"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 752,
+          "mtime_ns": 1791575288606860418,
+          "sha256": "a0b3009963a5650c5ae5fba4ba33ee6f75034db9da6055c50196b0e1b820022e"
+        }
+      ],
+      "asset": "daily-pmm.tar.gz",
+      "asset_size": 151340880,
+      "asset_sha256": "30212c3c0408591b3fde09f34c2f41bc1ca040981117f6712e99e86363e23f7d"
+    },
+    {
+      "name": "daily-pmm_epoch3_zero",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/pmm_epoch3_zero",
+      "target": "AAAI_daily_pmm192_20261010/training/pmm_epoch3_zero",
+      "category": "latest_daily",
+      "original_base": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2071,
+          "mtime_ns": 1791676034186577762,
+          "sha256": "bdf6ee7381339d6223837d2ab866cd3a98db22fa78e6819a54b805b4c6c3c37e"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1148,
+          "mtime_ns": 1791676037127544291,
+          "sha256": "aa807bae4471a9411a2d18565d79a7e3dd46b45cb90df95f26ad6772149c9bc2"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1791676036430552223,
+          "sha256": "c12cf89590c4452f14b8a2274567c76e5b3f4c8f3cbb6e48aec46df044eaec59"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791676042748480319,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "prompt_exposures.jsonl",
+          "size": 1340890,
+          "mtime_ns": 1791676012020830029,
+          "sha256": "4bb62392aa1e687c3256b3688fed1328a1be387b0809ee02e4abe0c74a44a519"
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 3396360,
+          "mtime_ns": 1791676015352792108,
+          "sha256": "d5a729b24ce94b44a1014252afc985cc760ebcf3d2db19a93052a0f99e18a748"
+        },
+        {
+          "name": "steps.jsonl",
+          "size": 301191,
+          "mtime_ns": 1791676018036761562,
+          "sha256": "8d5a1d8457bf2ef0f6b961061193aebe837d4a959bdb07c08193e9f7955df412"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791676044195463851,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791676043470472102,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 3483691,
+          "mtime_ns": 1791676044703458070,
+          "sha256": "62d0156ddf273b5c6b0a66329d3a67208e0cb959542a2313e0a48cb07c9ea8a7"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 783,
+          "mtime_ns": 1791641399575857619,
+          "sha256": "86c0d3f290a26f9f5244bcbf080e366d7418385e64e8b5638adf56209873aaff"
+        }
+      ],
+      "asset": "daily-pmm_epoch3_zero.tar.gz",
+      "asset_size": 152136844,
+      "asset_sha256": "b3489a8c870b5919fb9de06a437a22a001160e0ffd1936291edaaee11cc3bd2e"
+    },
+    {
+      "name": "daily-pmm_epoch3_128",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/training/pmm_epoch3_128",
+      "target": "AAAI_daily_pmm192_20261010/training/pmm_epoch3_128",
+      "category": "latest_daily",
+      "original_base": "/app/hzj/liujianjian/ljj-1-paper/AAAI_daily_pmm192_20261010/models/sft",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2069,
+          "mtime_ns": 1791685127309229047,
+          "sha256": "cfcb9fcfd8eda76adb02c34a806069d2ec33962ee71955c87dc6eb3c842d65db"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1148,
+          "mtime_ns": 1791685129792200529,
+          "sha256": "72e70506babecf133cb2aeff04cf5a601263d50bdc24e75aad942f9b05b04b7d"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1791685129278206432,
+          "sha256": "637d365d3551582ffaa23b26a98612ad452272bc265863e60f3576b714ddd4c6"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791685135249137855,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "prompt_exposures.jsonl",
+          "size": 1342890,
+          "mtime_ns": 1791685094130610113,
+          "sha256": "7ddf81b2f566431f81d691e11bfb798e5fcdaa78cd159085af89959bda16a29b"
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 3402382,
+          "mtime_ns": 1791685107545456040,
+          "sha256": "ab2d499540bfbef638ea9ecc08c66ad2130b8d57d18f2c0c5199b3afce082fb4"
+        },
+        {
+          "name": "steps.jsonl",
+          "size": 303097,
+          "mtime_ns": 1791685112382400486,
+          "sha256": "2d3f412d652fca38ce2b4762cb00fb695d29679f68589e8b06c75c0ad9a47131"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791685136400124635,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791685135666133065,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 3491417,
+          "mtime_ns": 1791685137242114965,
+          "sha256": "f555b009d283d29d673c6e18d31c22aa6a5304af5c4d8b2d68b8bb9fc9b37608"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 787,
+          "mtime_ns": 1791641399860854341,
+          "sha256": "e12345b82534f2ba1feceed875c2dcfb431570e06b0d6d94c8e884008830a3d8"
+        }
+      ],
+      "asset": "daily-pmm_epoch3_128.tar.gz",
+      "asset_size": 152163097,
+      "asset_sha256": "134faed54a42cc2778982859634987e3d6e94977bbbd90f0bcfa2310e694cbb1"
+    },
+    {
+      "name": "daily-warm-start",
+      "source": "/app/hzj/liujianjian/ljj-2-paper/eclp_runs_gpu4/sft_full/checkpoint-007484/adapter",
+      "target": "weights/daily_warm_start",
+      "category": "dependency",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5224,
+          "mtime_ns": 1791103202266270018,
+          "sha256": "5aee676a18a87f5ecf2e825677505a2d0f399049f783bdab3329f73e1f524fc3"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1791103206253222070,
+          "sha256": "612fd571e78a30dbd0e522964179b2def5116c0506872c3d328591fefaee0d14"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 80792880,
+          "mtime_ns": 1791103205232234348,
+          "sha256": "36b2c4dc74a329454dd79347c9cce7e48fd3f00f22aa3065395b98ada0b6b85e"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791103206738216237,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791103208257197833,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791103207369208619,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        }
+      ],
+      "asset": "daily-warm-start.tar.gz",
+      "asset_size": 65964645,
+      "asset_sha256": "da51af3bae9341f1d2389dfc0b568b013eac2235181bb46e264eb9374a0a2d15"
+    },
+    {
+      "name": "ctompersu-qwen25-strategy",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/qwen25/strategy_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/qwen25/strategy_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5224,
+          "mtime_ns": 1790981917262206277,
+          "sha256": "5aee676a18a87f5ecf2e825677505a2d0f399049f783bdab3329f73e1f524fc3"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1790981921637155103,
+          "sha256": "92b1d434d7e75bfc10197190480129a8a3fe6982e7de404684f861b931461495"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1790981920974162858,
+          "sha256": "f8137bf6a6026e9c31203231e5704537b6824393187e86fd97c0e60de1adbc69"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1790981922751142072,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "run_config.json",
+          "size": 609,
+          "mtime_ns": 1790972934882036012,
+          "sha256": "af40ca2fdb49eaf899229545f4190b5fa1f657c53a7bbabb0909500dfae8aeda"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1790981923842129311,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1790981923253136200,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28714,
+          "mtime_ns": 1790981924342123463,
+          "sha256": "0fb5b41ed941dacbb2397ffa07473bc5601ed68fc1356a242d80aad7f7c77687"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1282,
+          "mtime_ns": 1790972933311054551,
+          "sha256": "bec66fc26b9c0631730e0272c593a94e61320183f1f661aee36ce4c90835c676"
+        }
+      ],
+      "asset": "ctompersu-qwen25-strategy.tar.gz",
+      "asset_size": 300646616,
+      "asset_sha256": "3994438cde98895c73befca83c3f55b777f0314142252ca5c9f60b89a6bd797a"
+    },
+    {
+      "name": "ctompersu-qwen25-transition",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/qwen25/transition_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/qwen25/transition_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5224,
+          "mtime_ns": 1790992488901390183,
+          "sha256": "5aee676a18a87f5ecf2e825677505a2d0f399049f783bdab3329f73e1f524fc3"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1790992493495335046,
+          "sha256": "791843c198011777f46b402c91502414c5a77348e479cc0ea8db8af993d57302"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1790992492515346808,
+          "sha256": "f7d37e156442a3e92989e6668cf4b49e6664ab9282f6da5e06510f346191bb3b"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1790992494494323056,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "run_config.json",
+          "size": 619,
+          "mtime_ns": 1790982175125129268,
+          "sha256": "9bbf700da1d3f0a26ee8f8ab18d425f8702a04788bce45e831f509a58cacb56a"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1790992495601309770,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1790992494993317067,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28282,
+          "mtime_ns": 1790992496119303553,
+          "sha256": "4c08fcfee7e1857c433bdf7d20e146c4c6c48812bde1eacb5646b77b57ba15ad"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1294,
+          "mtime_ns": 1790982175095129630,
+          "sha256": "0c6f37fcece8e995acdbc5956b47a048371fe275a75d3fc410869333cf7a1cbc"
+        }
+      ],
+      "asset": "ctompersu-qwen25-transition.tar.gz",
+      "asset_size": 300822285,
+      "asset_sha256": "cb7925b5302307bb4006f4e39bdca1a3a34157317bac3da5b9901f9f6c259310"
+    },
+    {
+      "name": "ctompersu-qwen25-structured",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/qwen25/structured_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/qwen25/structured_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5224,
+          "mtime_ns": 1791004516254051255,
+          "sha256": "5aee676a18a87f5ecf2e825677505a2d0f399049f783bdab3329f73e1f524fc3"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1791004520635999709,
+          "sha256": "22d791f90e1f36a68389aee8019ec835ed97e3c5ffe51b889c169410184aad4b"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1791004519970007544,
+          "sha256": "46be5aa279197905cbef478dde8f596022e458c9e1db0aee93e13a1df5c99a55"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791004521722986923,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "run_config.json",
+          "size": 622,
+          "mtime_ns": 1790992754164346398,
+          "sha256": "e14bec3051e0eeeb3524c1bd9ca74fdf36b1efa400eef81965d9a060361a810b"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791004522837973807,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791004522238980853,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28456,
+          "mtime_ns": 1791004523338967914,
+          "sha256": "8090a30bc0286d577050854d48ca882a9e5ed4a028090cbf0628ec675a733a9c"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1363,
+          "mtime_ns": 1790992753346356086,
+          "sha256": "6b5e4d28f30b9ab72c83497fe339505eca9cb3096d7d2f95d112dbb089abf906"
+        }
+      ],
+      "asset": "ctompersu-qwen25-structured.tar.gz",
+      "asset_size": 300845621,
+      "asset_sha256": "323a18161ef638a8d9b92e1c8cb781d1cc47fce3a659b46f56e599bf80f3a006"
+    },
+    {
+      "name": "ctompersu-qwen25-compact",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/qwen25/compact_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/qwen25/compact_adapter",
+      "category": "ctompersu",
+      "original_base": "runs/main_v1/qwen25/structured_merged",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2005,
+          "mtime_ns": 1791104654233785336,
+          "sha256": "27af7debd52dfdf6b0c82b712f594310151ece849b3cb7ae66b685cbd6c17b14"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1115,
+          "mtime_ns": 1791104664361659729,
+          "sha256": "3cae183d6c3d21a9d720a1b04641e32bd0003536ab0dd41149ac6cd9f0d799cc"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1791104663659668435,
+          "sha256": "0245b8071604bca45a3fc2a6001ac714e1b443542bef0c3842c748d06a380eb3"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791104678643482605,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "reward_log.rank-0.jsonl",
+          "size": 268336,
+          "mtime_ns": 1791104605352379953,
+          "sha256": "e91d020e876c6e50e66802589416830ffd62c04ea04977ea056ecaec0c6361e4"
+        },
+        {
+          "name": "reward_log.rank-1.jsonl",
+          "size": 269015,
+          "mtime_ns": 1791104605564377425,
+          "sha256": "6dd51c7b400b1a7eeca1af717084b6d04fa2c77a16bf1bec48faf5bf6307081b"
+        },
+        {
+          "name": "run_config.json",
+          "size": 636,
+          "mtime_ns": 1791099304548695662,
+          "sha256": "3406e111d35d77f2ef519cfb7667e2c6a842d6044c82865f8ef51718e2b99356"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791104681066453441,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791104680149464453,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 82842,
+          "mtime_ns": 1791104681541447736,
+          "sha256": "ad698a2bb87267584f30aa37ce1e7619ed5c0b5b6be829ec17e9fa834497f8fd"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1481,
+          "mtime_ns": 1791099303719705659,
+          "sha256": "4ec84224edfc4e9e7ac674d9f158ee44e9ddca4c969775420802ff7e46adff29"
+        }
+      ],
+      "asset": "ctompersu-qwen25-compact.tar.gz",
+      "asset_size": 300082745,
+      "asset_sha256": "f9cac23a3e42866fed4115fc86271e3a228e10b427c078012ba5524169e5df7b"
+    },
+    {
+      "name": "ctompersu-qwen25-grpo_only",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/qwen25/grpo_only_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/qwen25/grpo_only_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5237,
+          "mtime_ns": 1791144156064538468,
+          "sha256": "ff668cfb1769756c2ab72a68ef03a01b359d1cc4894f953b4d6c1ca3264625a0"
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1791144160613483836,
+          "sha256": "91e1c280f1d1af9df655e10c7f9b4e0bee83a4bf3f15af2f448b0c6e50766342"
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1791144159804493552,
+          "sha256": "d1f8f9dbcd609474f7175003e110050b8077ad943d05df1650f597e1fed8e50e"
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791144163245452227,
+          "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+        },
+        {
+          "name": "run_config.json",
+          "size": 463,
+          "mtime_ns": 1791144087412362368,
+          "sha256": "99e85ba7e701fa57f7f509791fb427113edf67a473ecd05619eed7ff5853d974"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791144164589436086,
+          "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791144163754446114,
+          "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+        },
+        {
+          "name": "training_contract.json",
+          "size": 897,
+          "mtime_ns": 1791144086483373515,
+          "sha256": "f7375d2c965bd0ef4998db7548ed87a93a7435494419d149fd5719da0061397e"
+        }
+      ],
+      "asset": "ctompersu-qwen25-grpo_only.tar.gz",
+      "asset_size": 68750758,
+      "asset_sha256": "bb29b365a29616dfcff0cdac470415c80ee96762481a266e98dbf2a10500386f"
+    },
+    {
+      "name": "ctompersu-qwen25-sft_grpo",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/qwen25/sft_grpo_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/qwen25/sft_grpo_adapter",
+      "category": "ctompersu",
+      "original_base": "runs/main_v1/qwen25/structured_merged",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5241,
+          "mtime_ns": 1791144451228056505
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1115,
+          "mtime_ns": 1791144455773002092
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1791144455022011083
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791144459039962979
+        },
+        {
+          "name": "run_config.json",
+          "size": 463,
+          "mtime_ns": 1791144418992428184
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791144460277948158
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791144459650955664
+        },
+        {
+          "name": "training_contract.json",
+          "size": 956,
+          "mtime_ns": 1791144417958438409
+        }
+      ]
+    },
+    {
+      "name": "strategy-v4-qwen25",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_strategy_baselines_v4_20261007/qwen25/structured_strategy_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_strategy_baselines_v4_20261007/qwen25/structured_strategy_adapter",
+      "category": "latest_strategy_baseline",
+      "original_base": "/app/hzj/models/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5224,
+          "mtime_ns": 1791320073085484242
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1113,
+          "mtime_ns": 1791320077702428235
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 323014168,
+          "mtime_ns": 1791320076807439092
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1791320078619417111
+        },
+        {
+          "name": "run_config.json",
+          "size": 782,
+          "mtime_ns": 1791311958731771085
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1791320079720403755
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 692,
+          "mtime_ns": 1791320079006412416
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28823,
+          "mtime_ns": 1791320080205397872
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1525,
+          "mtime_ns": 1791311958012779726
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-llama31-strategy",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/llama31/strategy_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/llama31/strategy_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5238,
+          "mtime_ns": 1791014737473152389
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1120,
+          "mtime_ns": 1791014741712103429
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791014741225109053
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791014742317096441
+        },
+        {
+          "name": "run_config.json",
+          "size": 618,
+          "mtime_ns": 1791004773737988381
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791014742984088737
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791014742609093068
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28752,
+          "mtime_ns": 1791014743014088390
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1298,
+          "mtime_ns": 1791004773080996155
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-llama31-transition",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/llama31/transition_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/llama31/transition_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5238,
+          "mtime_ns": 1791026047923685482
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1120,
+          "mtime_ns": 1791026052868627713
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791026051863639453
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791026054161612690
+        },
+        {
+          "name": "run_config.json",
+          "size": 628,
+          "mtime_ns": 1791014999115150545
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791026055457597796
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791026054530608449
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28277,
+          "mtime_ns": 1791026055930592360
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1310,
+          "mtime_ns": 1791014998085162459
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-llama31-structured",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/llama31/structured_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/llama31/structured_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5238,
+          "mtime_ns": 1791039474388079229
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1120,
+          "mtime_ns": 1791039486274942787
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791039485463952096
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791039487246931630
+        },
+        {
+          "name": "run_config.json",
+          "size": 631,
+          "mtime_ns": 1791026308311695641
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791039488840913333
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791039487838924835
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28472,
+          "mtime_ns": 1791039489742902980
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1379,
+          "mtime_ns": 1791026307476705288
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-llama31-compact",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/llama31/compact_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/llama31/compact_adapter",
+      "category": "ctompersu",
+      "original_base": "runs/main_v1/llama31/structured_merged",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2007,
+          "mtime_ns": 1791110529122598806
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1116,
+          "mtime_ns": 1791110539225482956
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791110538444491912
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791110553207322626
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 477344,
+          "mtime_ns": 1791110477419188436
+        },
+        {
+          "name": "run_config.json",
+          "size": 639,
+          "mtime_ns": 1791105381690071608
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791110555007301986
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791110553901314668
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 82827,
+          "mtime_ns": 1791110555509296230
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1485,
+          "mtime_ns": 1791105380771082046
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-llama31-grpo_only",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/llama31/grpo_only_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/llama31/grpo_only_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5251,
+          "mtime_ns": 1791144977825840697
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1120,
+          "mtime_ns": 1791144982342786580
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791144981768793382
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791144985114753732
+        },
+        {
+          "name": "run_config.json",
+          "size": 472,
+          "mtime_ns": 1791144686209302328
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791144986382738706
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791144985512749016
+        },
+        {
+          "name": "training_contract.json",
+          "size": 913,
+          "mtime_ns": 1791144685605309356
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-llama31-sft_grpo",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/llama31/sft_grpo_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/llama31/sft_grpo_adapter",
+      "category": "ctompersu",
+      "original_base": "runs/main_v1/llama31/structured_merged",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5243,
+          "mtime_ns": 1791145336934518983
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1116,
+          "mtime_ns": 1791145341397465650
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791145340819472557
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791145344148432775
+        },
+        {
+          "name": "run_config.json",
+          "size": 466,
+          "mtime_ns": 1791145230028798835
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791145345536416188
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791145344856424314
+        },
+        {
+          "name": "training_contract.json",
+          "size": 960,
+          "mtime_ns": 1791145229992799266
+        }
+      ]
+    },
+    {
+      "name": "strategy-v4-llama31",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_strategy_baselines_v4_20261007/llama31/structured_strategy_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_strategy_baselines_v4_20261007/llama31/structured_strategy_adapter",
+      "category": "latest_strategy_baseline",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5238,
+          "mtime_ns": 1791326497225494992
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1120,
+          "mtime_ns": 1791326501402444735
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 335604696,
+          "mtime_ns": 1791326501028449235
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791326501446444206
+        },
+        {
+          "name": "run_config.json",
+          "size": 938,
+          "mtime_ns": 1791323819261981104
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791326501792440043
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 352,
+          "mtime_ns": 1791326501464443989
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28851,
+          "mtime_ns": 1791326501848439369
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1688,
+          "mtime_ns": 1791323818742987392
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-gemma2-strategy",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/gemma2/strategy_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/gemma2/strategy_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/gemma-2-9b",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5206,
+          "mtime_ns": 1791056710543998820
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1104,
+          "mtime_ns": 1791056721212873512
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791056720398883072
+        },
+        {
+          "name": "run_config.json",
+          "size": 600,
+          "mtime_ns": 1791039884690253097
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791056724272837572
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791056722652856599
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28773,
+          "mtime_ns": 1791056724625833426
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1264,
+          "mtime_ns": 1791039883717264569
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-gemma2-transition",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/gemma2/transition_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/gemma2/transition_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/gemma-2-9b",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5206,
+          "mtime_ns": 1791074241580044076
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1104,
+          "mtime_ns": 1791074261518805665
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791074260290820348
+        },
+        {
+          "name": "run_config.json",
+          "size": 610,
+          "mtime_ns": 1791057360652313759
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791074264542769507
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791074262516793731
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28280,
+          "mtime_ns": 1791074265047763468
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1276,
+          "mtime_ns": 1791057359772324325
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-gemma2-structured",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/gemma2/structured_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/gemma2/structured_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/gemma-2-9b",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5206,
+          "mtime_ns": 1791094628626951723
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1104,
+          "mtime_ns": 1791094643529775732
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791094642756784861
+        },
+        {
+          "name": "run_config.json",
+          "size": 613,
+          "mtime_ns": 1791074913746123937
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791094646599739479
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791094644547763711
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28442,
+          "mtime_ns": 1791094647122733302
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1345,
+          "mtime_ns": 1791074913006132777
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-gemma2-compact",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/gemma2/compact_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/gemma2/compact_adapter",
+      "category": "ctompersu",
+      "original_base": "runs/main_v1/gemma2/structured_merged",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2005,
+          "mtime_ns": 1791120790498563712
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1115,
+          "mtime_ns": 1791120801904424527
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791120801052434915
+        },
+        {
+          "name": "reward_log.jsonl",
+          "size": 476896,
+          "mtime_ns": 1791120729715305451
+        },
+        {
+          "name": "run_config.json",
+          "size": 636,
+          "mtime_ns": 1791113170794496406
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791120819169214020
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791120817499234382
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 82796,
+          "mtime_ns": 1791120819808206229
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1481,
+          "mtime_ns": 1791113170645498157
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-gemma2-grpo_only",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/gemma2/grpo_only_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/gemma2/grpo_only_adapter",
+      "category": "ctompersu",
+      "original_base": "/app/hzj/models/gemma-2-9b",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5219,
+          "mtime_ns": 1791145801407877207
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1104,
+          "mtime_ns": 1791145807146807850
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791145806370817228
+        },
+        {
+          "name": "run_config.json",
+          "size": 454,
+          "mtime_ns": 1791145591058423632
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791145810800763690
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791145809711776851
+        },
+        {
+          "name": "training_contract.json",
+          "size": 879,
+          "mtime_ns": 1791145590483430572
+        }
+      ]
+    },
+    {
+      "name": "ctompersu-gemma2-sft_grpo",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_v1/gemma2/sft_grpo_adapter",
+      "target": "AAAIpersuasion-codedata/runs/main_v1/gemma2/sft_grpo_adapter",
+      "category": "ctompersu",
+      "original_base": "runs/main_v1/gemma2/structured_merged",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5241,
+          "mtime_ns": 1791146129280990915
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1115,
+          "mtime_ns": 1791146134832924182
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791146134136932548
+        },
+        {
+          "name": "run_config.json",
+          "size": 463,
+          "mtime_ns": 1791146099115333436
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791146139028873748
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791146137813888352
+        },
+        {
+          "name": "training_contract.json",
+          "size": 956,
+          "mtime_ns": 1791146098368341655
+        }
+      ]
+    },
+    {
+      "name": "strategy-v4-gemma2",
+      "source": "/app/hzj/liujianjian/ljj-1-paper/AAAIpersuasion-codedata/runs/main_strategy_baselines_v4_20261007/gemma2/structured_strategy_adapter_gpu4_retry2",
+      "target": "AAAIpersuasion-codedata/runs/main_strategy_baselines_v4_20261007/gemma2/structured_strategy_adapter_gpu4_retry2",
+      "category": "latest_strategy_baseline",
+      "original_base": "/app/hzj/models/gemma-2-9b",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5206,
+          "mtime_ns": 1791330373851803778
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1104,
+          "mtime_ns": 1791330378566748352
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 432223744,
+          "mtime_ns": 1791330378162753101
+        },
+        {
+          "name": "run_config.json",
+          "size": 942,
+          "mtime_ns": 1791323819136982619
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 34362872,
+          "mtime_ns": 1791330379345739195
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 516,
+          "mtime_ns": 1791330378637747518
+        },
+        {
+          "name": "trainer_metrics.json",
+          "size": 28888,
+          "mtime_ns": 1791330380044730978
+        },
+        {
+          "name": "training_contract.json",
+          "size": 1676,
+          "mtime_ns": 1791323818552989693
+        }
+      ]
+    },
+    {
+      "name": "shared-persuadee",
+      "source": "/app/hzj/liujianjian/Qwen3.5-9B-persuadee/adapter",
+      "target": "weights/shared_persuadee",
+      "category": "shared",
+      "original_base": "/app/hzj/models/Qwen3.5-9B",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5206,
+          "mtime_ns": 1790932034077278625
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1105,
+          "mtime_ns": 1790932032239299991
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 116425880,
+          "mtime_ns": 1790862811000000000
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 7756,
+          "mtime_ns": 1790862812000000000
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 19989325,
+          "mtime_ns": 1790862812000000000
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 1123,
+          "mtime_ns": 1790862812000000000
+        }
+      ]
+    },
+    {
+      "name": "latentratt-qwen25-sft",
+      "source": "/app/hzj/liujianjian/qwen2.5-7b-latentRATT-all-59868/sft/adapter",
+      "target": "weights/latentratt/qwen25/sft",
+      "category": "baseline",
+      "original_base": "/data1/liujianjian/model/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5242,
+          "mtime_ns": 1790862933000000000
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1123,
+          "mtime_ns": 1790862933000000000
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1790862934000000000
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1790862934000000000
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1790862935000000000
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 693,
+          "mtime_ns": 1790862935000000000
+        }
+      ]
+    },
+    {
+      "name": "latentratt-qwen25-rl",
+      "source": "/app/hzj/liujianjian/qwen2.5-7b-latentRATT-all-59868/rl/adapter",
+      "target": "weights/latentratt/qwen25/rl",
+      "category": "baseline",
+      "original_base": "/data1/liujianjian/model/Qwen2.5-7B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5242,
+          "mtime_ns": 1790862924000000000
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1123,
+          "mtime_ns": 1790862924000000000
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 161533192,
+          "mtime_ns": 1790862925000000000
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 2507,
+          "mtime_ns": 1790862926000000000
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421892,
+          "mtime_ns": 1790862926000000000
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 693,
+          "mtime_ns": 1790862926000000000
+        }
+      ]
+    },
+    {
+      "name": "meta_llama31-baseline2_dialogue_sft",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline2_dialogue_sft",
+      "target": "weights/persuader_baselines/meta_llama31/baseline2_dialogue_sft",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 1493,
+          "mtime_ns": 1790972395727382350
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1121,
+          "mtime_ns": 1790972398642347932
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 167832240,
+          "mtime_ns": 1790972397896356740
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 863,
+          "mtime_ns": 1790972401858309960
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1790972403151294694
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 353,
+          "mtime_ns": 1790972402361304021
+        },
+        {
+          "name": "train_metrics.json",
+          "size": 303,
+          "mtime_ns": 1790972403672288542
+        },
+        {
+          "name": "training_metadata_audit.json",
+          "size": 3996,
+          "mtime_ns": 1791069170399425120
+        }
+      ]
+    },
+    {
+      "name": "meta_llama31-baseline3_isr_sft",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline3_isr_sft",
+      "target": "weights/persuader_baselines/meta_llama31/baseline3_isr_sft",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 1483,
+          "mtime_ns": 1791023405148604457
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1121,
+          "mtime_ns": 1791023407749573174
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 167832240,
+          "mtime_ns": 1791023407287578729
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 863,
+          "mtime_ns": 1791023408973558456
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791023409319554295
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 353,
+          "mtime_ns": 1791023408989558263
+        },
+        {
+          "name": "train_metrics.json",
+          "size": 303,
+          "mtime_ns": 1791023409359553814
+        },
+        {
+          "name": "training_metadata_audit.json",
+          "size": 3961,
+          "mtime_ns": 1791069171797408171
+        }
+      ]
+    },
+    {
+      "name": "meta_llama31-baseline3_simdpo",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline3_simdpo",
+      "target": "weights/persuader_baselines/meta_llama31/baseline3_simdpo",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2407,
+          "mtime_ns": 1791164911488624961
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1121,
+          "mtime_ns": 1791164913330603101
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 167832240,
+          "mtime_ns": 1791164913173604964
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 863,
+          "mtime_ns": 1791164917146557814
+        },
+        {
+          "name": "run_config.json",
+          "size": 1810,
+          "mtime_ns": 1791161151455616493
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791164918512541603
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 353,
+          "mtime_ns": 1791164917739550777
+        },
+        {
+          "name": "train_metrics.json",
+          "size": 619,
+          "mtime_ns": 1791164919059535112
+        },
+        {
+          "name": "training_provenance.json",
+          "size": 2992,
+          "mtime_ns": 1791161151474616268
+        }
+      ]
+    },
+    {
+      "name": "deepseek_r1_qwen14b-baseline2_dialogue_sft",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/deepseek_r1_qwen14b/baseline2_dialogue_sft",
+      "target": "weights/persuader_baselines/deepseek_r1_qwen14b/baseline2_dialogue_sft",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/DeepSeek-R1-Distill-Qwen-14B",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 1497,
+          "mtime_ns": 1790989231537316464
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1123,
+          "mtime_ns": 1790989235517269830
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 275341720,
+          "mtime_ns": 1790989234877277329
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 455,
+          "mtime_ns": 1790989238262237667
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421907,
+          "mtime_ns": 1790989239247226126
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 420,
+          "mtime_ns": 1790989238741232055
+        },
+        {
+          "name": "train_metrics.json",
+          "size": 303,
+          "mtime_ns": 1790989239602221966
+        },
+        {
+          "name": "training_metadata_audit.json",
+          "size": 4042,
+          "mtime_ns": 1791069172866395210
+        }
+      ]
+    },
+    {
+      "name": "deepseek_r1_qwen14b-baseline3_isr_sft",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/deepseek_r1_qwen14b/baseline3_isr_sft",
+      "target": "weights/persuader_baselines/deepseek_r1_qwen14b/baseline3_isr_sft",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/DeepSeek-R1-Distill-Qwen-14B",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 1487,
+          "mtime_ns": 1791085882057201329
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1123,
+          "mtime_ns": 1791085893756061217
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 275341720,
+          "mtime_ns": 1791085892962070726
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 455,
+          "mtime_ns": 1791085897214019802
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421907,
+          "mtime_ns": 1791085898760001287
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 420,
+          "mtime_ns": 1791085897888011730
+        },
+        {
+          "name": "train_metrics.json",
+          "size": 303,
+          "mtime_ns": 1791085899286994975
+        },
+        {
+          "name": "training_metadata_audit.json",
+          "size": 3779,
+          "mtime_ns": 1791069174134379837
+        }
+      ]
+    },
+    {
+      "name": "deepseek_r1_qwen14b-baseline3_simdpo",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/deepseek_r1_qwen14b/baseline3_simdpo",
+      "target": "weights/persuader_baselines/deepseek_r1_qwen14b/baseline3_simdpo",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/DeepSeek-R1-Distill-Qwen-14B",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 2411,
+          "mtime_ns": 1791180700334903144
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1123,
+          "mtime_ns": 1791180704300855968
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 275341720,
+          "mtime_ns": 1791180703673863426
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 455,
+          "mtime_ns": 1791180710805778592
+        },
+        {
+          "name": "run_config.json",
+          "size": 1840,
+          "mtime_ns": 1791177482222164403
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 11421907,
+          "mtime_ns": 1791180712007764294
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 420,
+          "mtime_ns": 1791180711414771348
+        },
+        {
+          "name": "train_metrics.json",
+          "size": 616,
+          "mtime_ns": 1791180712402759596
+        },
+        {
+          "name": "training_provenance.json",
+          "size": 3045,
+          "mtime_ns": 1791177482281163680
+        }
+      ]
+    },
+    {
+      "name": "latentratt-llama31-sft",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline5_latentratt/sft/adapter",
+      "target": "weights/latentratt/llama31/sft",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5238,
+          "mtime_ns": 1791426717248185464
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1121,
+          "mtime_ns": 1791426721786130692
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 167832240,
+          "mtime_ns": 1791426721613132780
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791426721808130426
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791426722374123595
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 324,
+          "mtime_ns": 1791426721822130257
+        }
+      ]
+    },
+    {
+      "name": "latentratt-llama31-rl",
+      "source": "/app/hzj/liujianjian/persuader_atapter_save/meta_llama31/baseline5_latentratt/rl_fp32_accum16_lr1e7_20261008/adapter",
+      "target": "weights/latentratt/llama31/rl",
+      "category": "baseline",
+      "original_base": "/app/hzj/models/Meta-Llama-3.1-8B-Instruct",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 5238,
+          "mtime_ns": 1791535744605737945
+        },
+        {
+          "name": "adapter_config.json",
+          "size": 1121,
+          "mtime_ns": 1791535747464704589
+        },
+        {
+          "name": "adapter_model.safetensors",
+          "size": 167832240,
+          "mtime_ns": 1791535746852711729
+        },
+        {
+          "name": "chat_template.jinja",
+          "size": 4614,
+          "mtime_ns": 1791535748081697391
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 17209920,
+          "mtime_ns": 1791535749578679926
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 324,
+          "mtime_ns": 1791535748799689014
+        }
+      ]
+    }
+  ],
+  "incomplete_excluded": [
+    "DeepSeek LatentRATT: only intermediate SFT checkpoints, no final RL adapter"
+  ]
+}

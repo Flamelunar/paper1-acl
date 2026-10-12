@@ -1,0 +1,17 @@
+{
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "packages": {
+    "torch": "2.6.0+cu118",
+    "transformers": "5.12.1",
+    "peft": "0.19.1",
+    "trl": "1.5.1",
+    "datasets": "5.0.0",
+    "accelerate": "1.13.0",
+    "lm-format-enforcer": "0.11.3",
+    "numpy": "2.4.6",
+    "safetensors": "0.7.0",
+    "flash-attn": null,
+    "flash-linear-attention": null,
+    "causal-conv1d": null
+  }
+}

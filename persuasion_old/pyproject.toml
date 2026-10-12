@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persuasion-imad"
+version = "0.1.0"
+description = "Conservative SFT + GRPO training for latent persuasion strategy plans"
+requires-python = ">=3.10"
+dependencies = [
+  "datasets>=4.0",
+  "peft>=0.17",
+  "torch>=2.4",
+  "transformers>=5.0",
+  "trl>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["persuasion_imad*"]
+exclude = ["data*", "tests*"]
