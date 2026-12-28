@@ -124,7 +124,7 @@ def main():
     data=data[:a.count]
     method,path=method_for(a)
     rows=[dict(id=i,scenario=s,seed=a.seed,dialogue=[],raw=[],trace=[]) for i,s in data]
-    out=root(a.run)/'eval'/Path(CFG['persuader']).name/a.dataset/f'{a.method}-{a.stage if a.method=="pmm" else "sender"}-s{a.seed}-b{a.width}d{a.depth}-n{len(data)}-bs{a.batch}'
+    out=ROOT/'results'/root(a.run).name/'eval'/Path(CFG['persuader']).name/a.dataset/f'{a.method}-{a.stage if a.method=="pmm" else "sender"}-s{a.seed}-b{a.width}d{a.depth}-n{len(data)}-bs{a.batch}'
     freeze(out/'manifest.json',dict(args=vars(a),offload=os.getenv('PMM_OFFLOAD','0'),model=MODEL,roles=CFG,judge=evaluate.SPEC,precision='bf16',
            index=sha(INDEX),adapter=sha(path/'adapter_model.safetensors') if path else None,code=code(),
            shared={str(f.relative_to(ROOT)):sha(f) for sub in ['baselines','evaluation'] for f in (ROOT/sub).rglob('*.py')}))

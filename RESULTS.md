@@ -24,7 +24,7 @@
 受方与裁判使用相同型号的模型和独立上下文。模拟回复、候选评分和私有规划均不写入公开历史。评测成功与否由离线裁判判断，世界模型的五级状态仅用于训练与内部搜索。
 
 ## 2 数据集
-原始数据位于 `CToMPersu/`。下表按原始记录统计，Eval 保留官方重复记录，完整对话轮数描述的是原始语料。
+原始数据位于 `data/CToMPersu/`。下表按原始记录统计，Eval 保留官方重复记录，完整对话轮数描述的是原始语料。
 
 | Dataset | 场景总数 | 独立背景数 | 完整3轮 | 完整4轮 | 有效完整对话 | 格式异常 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -35,7 +35,7 @@
 
 ### Our-PMM 训练数据与五级意愿标注
 
-数据来自 `our-pmm/data/`。其中 `sft.jsonl` 沿用 v4 的结构化监督，`grpo.jsonl` 沿用 v2 的分层抽样。两份文件均取自 Train。
+数据来自 `data/PMM/`。其中 `sft.jsonl` 沿用 v4 的结构化监督，`grpo.jsonl` 沿用 v2 的分层抽样。两份文件均取自 Train。
 
 每个场景对应一个 Train 索引。每轮包含一次劝说者发言及随后的受方回复，形成一条预测样本。表中不重复计算辅助任务、训练轮数和 GRPO 组内采样。
 
@@ -153,9 +153,9 @@
 ```text
 Qwen2.5-7B-Instruct
   ↓ 结构化 SFT，BF16，1 epoch
-runs/sft/step-001375
+weights/PMM/legacy-qwen25/sft/step-001375
   ↓ GRPO，INT8，固定 64 token 心理字段上限，每组采样 8 次
-runs/sft+grpo/step-001000
+weights/PMM/legacy-qwen25/sft+grpo/step-001000
 ```
 
 ### 5.1 结构化 SFT
@@ -218,4 +218,4 @@ runs/sft+grpo/step-001000
 | 综合评分 | 各层分别减去三条路径的平均价值，截断到 [−1, 1]，再按 1、0.5、0.25 的权重累加已有层 |
 | Direct 保底 | 最高综合分与 Direct 分数之差 ≤0.05 时选 Direct，否则选最高分分支 |
 
-代码根目录为 `our-pmm/`。训练入口在 `pmm/fit.py`，搜索见 `pmm/actor.py` 和 `pmm/planning.py`，正式记录保存在 `runs/eval/sft_200/` 与 `runs/eval/grpo_200/`。
+代码根目录为 `our-pmm/`。训练入口在 `pmm/fit.py`，搜索见 `pmm/actor.py` 和 `pmm/planning.py`，历史记录在服务器项目根目录的 `results/legacy-qwen25/eval/sft_200/` 与 `results/legacy-qwen25/eval/grpo_200/`。

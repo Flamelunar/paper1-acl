@@ -7,7 +7,7 @@ ROOT = HERE.parents[1]
 BASE = ROOT/'baselines'
 DIRECT = BASE/'Baseline1_Direct'
 PROJECT = HERE.parent
-RUNS = PROJECT/'runs'
+RUNS = ROOT/'weights/PMM'
 
 def read(path):
     return json.loads(path.read_text())

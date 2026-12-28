@@ -9,7 +9,6 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
-/our-pmm/runs/
 /weights/
 /results/
 /models/

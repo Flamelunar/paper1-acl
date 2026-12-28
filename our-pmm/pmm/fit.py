@@ -20,9 +20,9 @@ def code():
 
 def root(name):
     if name is None:
-        return RUNS/'experiments'/'q35'
+        return RUNS/'q35'
     check(re.fullmatch(r'[A-Za-z0-9_-]+',name),'bad experiment name')
-    dest=RUNS/'experiments'/name
+    dest=RUNS/name
     check(dest.resolve()==dest,'unexpected experiment symlink')
     return dest
 

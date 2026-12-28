@@ -5,12 +5,12 @@ import hashlib
 import json
 import re
 
-from corpus import PROJECT
+from corpus import ROOT
 from learning import offsets
 import random
 
-SFT=PROJECT/'data/sft.jsonl'
-GRPO=PROJECT/'data/grpo.jsonl'
+SFT=ROOT/'data/PMM/sft.jsonl'
+GRPO=ROOT/'data/PMM/grpo.jsonl'
 SEED=101
 BUDGETS=((64,1000),)
 LR_HORIZON=3000

@@ -5,7 +5,8 @@ import random
 from collections import Counter, defaultdict
 from pathlib import Path
 
-SOURCE = Path(__file__).resolve().parents[2] / 'CToMPersu/CToMPersu_Train/CToMPersu_Train_MentalStateOnly.json'
+ROOT = Path(__file__).resolve().parents[2]
+SOURCE = ROOT / 'data/CToMPersu/CToMPersu_Train/CToMPersu_Train_MentalStateOnly.json'
 OUT = SOURCE.parent / 'GRPO_500_seed101'
 DATA = OUT / 'scenarios.json'
 META = OUT / 'manifest.json'
@@ -72,7 +73,7 @@ if __name__ == '__main__':
         else:
             path.write_text(content)
     write(DATA, [rows[i] for i in ids])
-    write(META, dict(seed=SEED, source=str(SOURCE), source_sha256=digest(SOURCE),
+    write(META, dict(seed=SEED, source=SOURCE.relative_to(ROOT).as_posix(), source_sha256=digest(SOURCE),
                      subset_sha256=digest(DATA), indices_zero_based=ids, domains=stats))
     subset = selected([r['scenario'] for r in rows])
     print(len(subset), len(stats), Counter(len(r['domain']) for r in subset), digest(DATA))

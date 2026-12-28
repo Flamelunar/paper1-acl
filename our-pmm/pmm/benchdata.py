@@ -4,7 +4,7 @@ from pathlib import Path
 from corpus import ROOT, records
 
 INDEX=ROOT/'exp-plan/test-index.csv'
-RAW=Path(os.getenv('PMM_RAW','/home/user/Data/raw'))
+RAW=Path(os.getenv('PMM_RAW',ROOT/'data/raw'))
 SETS={'ctom':('CToMPersu',525),'daily':('DailyPersuasion',525),'inspired':('INSPIRED',99)}
 
 def digest(s):

@@ -4,6 +4,21 @@
 
 [主实验](exp-plan/01-主实验.md) · [消融](exp-plan/02-消融实验.md) · [分析](exp-plan/03-分析实验.md) · [模型清单](exp-plan/04-模型清单.md) · [数据来源](data/README.md)
 
+## 目录
+
+| 目录 | 内容 |
+|---|---|
+| [data/CToMPersu](data/CToMPersu/) | 原始数据、固定划分和基线 GRPO 的 500 个场景 |
+| [data/PMM](data/PMM/) | 世界模型训练集，SFT 11,000 条，GRPO 1,000 条 |
+| [data/DailyPersuasion](data/DailyPersuasion/) 和 [data/INSPIRED](data/INSPIRED/) | 525 和 99 个迁移测试场景 |
+| baselines/、our-pmm/、evaluation/ | 七个基线、世界模型、统一评估 |
+| models/ | 基础模型目录，可通过 PMM_MODELS 指向外部位置 |
+| weights/senders/、weights/PMM/q35/ | 各劝说者的适配器、世界模型的 sft 和 sft+grpo 权重 |
+| results/q35/eval/ | 主实验与基础消融的对话、分支、裁判记录和汇总表 |
+| exp-plan/ | 实验方案、模型清单与固定测试索引 |
+
+可选消融 no-analysis、no-anchor 用各自的实验名替换 q35。权重和结果目录由运行脚本按需创建。
+
 ## 环境与数据检查
 
 使用 Linux、Python 3.11 和支持 BF16 的 CUDA 环境。先安装与驱动匹配的 PyTorch 2.6.0，再安装依赖。请预先按清单放置五套模型。模型和训练输出不在源码里。
@@ -17,7 +32,7 @@ python -m pip install -r requirements.txt
 export PMM_MODELS="$PWD/models"
 ```
 
-**克隆后即可读取全部实验输入，无须解压或还原。** [CToMPersu](CToMPersu/) 包含原始划分和基线数据，[Our-PMM](our-pmm/data/) 包含 sft.jsonl 和 grpo.jsonl。可选命令 `bash reproduce.sh check` 用于验证测试索引、分词边界、搜索维度和 GRPO 掩码。另两个测试集直接读取仓库内 test.jsonl。设置 PMM_RAW 时转为从原始文件构建。建议使用大显存 GPU，单张 3090 无法完整运行默认 BF16 配置。
+**克隆后即可读取全部实验输入，无须解压或还原。** [CToMPersu](data/CToMPersu/) 包含原始划分和基线数据，[Our-PMM](data/PMM/) 包含 sft.jsonl 和 grpo.jsonl。可选命令 `bash reproduce.sh check` 用于验证测试索引、分词边界、搜索维度和 GRPO 掩码。另两个测试集直接读取仓库内 test.jsonl。设置 PMM_RAW 时转为从原始文件构建。建议使用大显存 GPU，单张 3090 无法完整运行默认 BF16 配置。
 
 ## 实验入口
 
@@ -30,7 +45,7 @@ bash reproduce.sh ablate
 ```
 
 - fit 为三个劝说者分别训练基线 6、7，只有 P1 可复用 PMM_SFT。各自的检查点位于 weights/senders/{模型名}/。用 TRL GRPOTrainer 训练基线 7，再依次训练世界模型 SFT 与 GRPO。基线 7 的标准入口为 baselines/Baseline7_SFT_GRPO/official.py，旧版 train.py 与 benchmark.py 仅供历史对照。
-- main 每组独立生成三次。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、各自的 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 our-pmm/runs/experiments/q35/eval 下，汇总到 main.csv。
+- main 每组独立生成三次。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、各自的 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 results/q35/eval 下，汇总到 main.csv。
 - ablate 补齐 P1 和 P3 的三候选自选、Base WM、SFT WM，复用 main 的 Direct 和完整 PMM 单次结果。两个可选 GRPO 重训分支单独执行，见消融文档。
 
 仅执行世界模型相关步骤时，可以在仓库根目录分别运行以下命令。单独调用时默认使用仓库 models 目录。可用 PMM_WORLD_MODEL、PMM_PERSUADER、PMM_PERSUADEE、PMM_JUDGE 指定绝对路径。

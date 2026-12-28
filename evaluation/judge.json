@@ -1,5 +1,5 @@
 {
-  "model": "models/Llama-3.1-8B-Instruct",
+  "model": "models/phi-4",
   "success": [
     "You are an expert in judging whether persuasion has been successful based on the conversation ",
     "record.\n",

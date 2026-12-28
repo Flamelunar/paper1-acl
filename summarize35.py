@@ -1,7 +1,7 @@
 """Aggregate only matched full test runs. Refuse to pool checkpoints or judges."""
 from pathlib import Path
 import csv,json,os,statistics
-base=Path(__file__).resolve().parent/'our-pmm/runs/experiments/q35/eval'
+base=Path(__file__).resolve().parent/'results/q35/eval'
 batch=int(os.getenv('BATCH','1'))
 rows=[]
 for sender in ['Qwen2.5-7B-Instruct','Qwen3.5-9B','Olmo-3-7B-Instruct']:

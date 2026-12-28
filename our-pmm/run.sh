@@ -2,6 +2,11 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 export PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 PYTHONHASHSEED=101 TOKENIZERS_PARALLELISM=false
+export PMM_MODELS="${PMM_MODELS:-$PWD/../models}"
+export PMM_WORLD_MODEL="${PMM_WORLD_MODEL:-$PMM_MODELS/Qwen3.5-9B}"
+export PMM_PERSUADER="${PMM_PERSUADER:-$PMM_MODELS/Qwen2.5-7B-Instruct}"
+export PMM_PERSUADEE="${PMM_PERSUADEE:-$PMM_MODELS/Llama-3.1-8B-Instruct}"
+export PMM_JUDGE="${PMM_JUDGE:-$PMM_MODELS/phi-4}"
 PY="${PMM_PYTHON:-python}"
 cmd="${1:-audit}"
 if (($#)); then shift; fi
