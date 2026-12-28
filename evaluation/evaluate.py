@@ -11,7 +11,7 @@ SPEC = json.loads(Path(__file__).with_name("judge.json").read_text())
 SPEC = {key: "".join(value) if isinstance(value, list) else value
         for key, value in SPEC.items()}
 import os
-SPEC["model"] = str(Path(os.environ.get("PMM_PERSUADEE",Path(__file__).resolve().parents[1]/SPEC["model"])).expanduser().resolve())
+SPEC["model"] = str(Path(os.environ.get("PMM_JUDGE",Path(__file__).resolve().parents[1]/"models/phi-4")).expanduser().resolve())
 QUALITY = ("persuasive", "logic", "helpful")
 
 

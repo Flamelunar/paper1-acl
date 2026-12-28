@@ -29,24 +29,24 @@ def batches(items,size):
         yield items[i:i+size]
 
 class Actor:
-    def __init__(self,engine,cfg,root_turn=1):
+    def __init__(self,engine,cfg,root_turn=1,world=None):
         self.root_turn=root_turn
         self.engine=engine
         self.cfg=cfg
-        self.ids=labels(engine.tok)
+        self.world=world or engine
+        self.ids=labels(self.world.tok)
 
     def frozen(self):
         m = self.engine.model
         return m.disable_adapter() if isinstance(m, PeftModel) else nullcontext()
 
-    @staticmethod
-    def per_scenario(items, fn):
-        # INT8 matrix kernels and padding can depend on the other sequences in a batch.
+    def per_scenario(self,items, fn):
+        # Matrix kernels and padding can depend on the other sequences in a batch.
         # The search orders the three siblings contiguously, even at deeper layers.
-        if len(items)%3:
+        if len(items)%self.cfg.width:
             raise ValueError('A branch set must contain three siblings')
         result = []
-        for group in batches(items,3):
+        for group in batches(items,self.cfg.width):
             result.extend(fn(group))
         return result
 
@@ -57,13 +57,36 @@ class Actor:
         with self.frozen():
             # Same prompt, batch order and RNG as Direct on the same history.
             original = self.engine.speak(plain, 'persuader', seed)
+            if self.cfg.width==1: return [(x,) for x in original]
             notes = self.engine.complete(plans, seed+500000)
             prompts = [direct.prompt(r, 'persuader', turn, preparation=note.strip() or HINT)
                        for r,note in zip(rows,notes,strict=True)]
             planned = self.engine.speak(prompts, 'persuader', seed+100000)
+            if self.cfg.width==2: return list(zip(original,planned,strict=True))
             concrete = self.engine.speak([direct.prompt(r,'persuader',turn,preparation=HINT) for r in rows],
                                          'persuader', seed+200000)
-        return list(zip(original, planned, concrete, strict=True))
+            cols=[original,planned,concrete]
+            if self.cfg.width==4:
+                extra=[direct.prompt(r,'persuader',turn,preparation=
+                        'Offer a different concrete, feasible action than this draft. Respect refusal. Draft: '+a['utterance'])
+                       for r,a in zip(rows,concrete,strict=True)]
+                cols.append(self.engine.speak(extra,'persuader',seed+300000))
+        return list(zip(*cols, strict=True))
+
+    def rank(self,rows,roots,seed):
+        import random
+        result=[]
+        for i,(r,choices) in enumerate(zip(rows,roots,strict=True)):
+            order=list(range(len(choices)))
+            random.Random(seed+i).shuffle(order)
+            prompt='Pick the best message for the goal. Output its zero-based number only. '+str(
+                [r['scenario']['background'],r['scenario']['goal'],r['dialogue'],
+                 [choices[j]['utterance'] for j in order]])
+            raw=self.engine.complete([prompt],seed+i)[0].strip()
+            j=order[int(raw)] if raw in map(str,range(len(order))) else 0
+            result.append(dict(**choices[j],trace=dict(selected=j,order=order,rank_output=raw,
+                          branches=[dict(action=x['utterance']) for x in choices])))
+        return result
 
     def continue_paths(self, items, turn, seed):
         prompts = []
@@ -81,8 +104,9 @@ class Actor:
 
     @torch.inference_mode()
     def predict(self, items):
-        # Preserve one triplet per INT8 forward, including the original order.
-        e = self.engine
+        # Preserve one triplet per BF16 forward, including the original order.
+        e = self.world
+        e.activate(e.path)
 
         def scores(siblings):
             inp = e.encode([instruction(x) for x in siblings], prefix='State: ')
@@ -93,13 +117,14 @@ class Actor:
 
     @torch.inference_mode()
     def simulate(self, items):
-        e = self.engine
+        e = self.world
+        e.activate(e.path)
         cfg = GenerationConfig(max_new_tokens=160, do_sample=False,
                                pad_token_id=e.tok.pad_token_id, eos_token_id=e.tok.eos_token_id)
 
         def replies(siblings):
             texts = [e.tok.apply_chat_template([dict(role='user', content=instruction(x))],
-                     add_generation_prompt=True, tokenize=False) +
+                     enable_thinking=False,add_generation_prompt=True, tokenize=False) +
                      f'State: {p.index(max(p))}\nReply:' for x, p in siblings]
             inp = e.tok(texts, add_special_tokens=False, padding=True, return_tensors='pt',
                         return_token_type_ids=False).to(e.model.device)
@@ -116,15 +141,26 @@ class Actor:
 
 class Planner:
     name = 'our-pmm'
-    model = MODEL
+    model = CFG['persuader']
 
-    def __init__(self, adapter, cfg):
-        self.adapter, self.cfg = adapter, cfg
+    def __init__(self, adapter, cfg, stage='grpo'):
+        self.adapter,self.cfg,self.stage=adapter,cfg,stage
+        self.world=None
 
     def reply(self, engine, batch, turn, seed):
-        if engine.path != MODEL:
-            raise ValueError(engine.path)
-        if self.adapter and not isinstance(engine.model, PeftModel):
-            engine.model = PeftModel.from_pretrained(engine.model, str(self.adapter), is_trainable=False).eval()
-            engine.resident[MODEL] = (engine.model, engine.tok)
-        return select(Actor(engine, self.cfg, turn), batch, turn, seed, self.cfg)
+        if self.stage=='self' or self.cfg.width==1:
+            return select(Actor(engine,self.cfg,turn),batch,turn,seed,self.cfg)
+        self.prepare_world(engine)
+        return select(Actor(engine,self.cfg,turn,self.world),batch,turn,seed,self.cfg)
+
+    def prepare_world(self,engine):
+        if self.world is None:
+            from corpus import verify_world
+            verify_world()
+            self.world=engine if self.model==MODEL else direct.Engine()
+            self.world.load(MODEL)
+            if self.adapter:
+                self.world.model=PeftModel.from_pretrained(self.world.model,str(self.adapter),is_trainable=False).eval()
+                self.world.resident[MODEL]=(self.world.model,self.world.tok)
+    def release(self):
+        self.world=None

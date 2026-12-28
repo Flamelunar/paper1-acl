@@ -1,71 +1,45 @@
-# Our-PMM · CToMPersu
+# Our-PMM · Qwen3.5-9B
 
-本项目包含 Our-PMM 世界模型、七个对照方法、训练和评测数据，以及统一的多轮对话和离线评分代码。查看 [实验设置与历史结果](RESULTS.md)。仓库不含基座模型、训练权重、优化器状态或对话运行缓存。
+世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 和 INSPIRED 上测试。仓库含训练代码、七种基线、测试场景和实验计划。**新版本尚未完成训练与正式评测**。[历史结果](RESULTS.md) 仅对应旧配置，不能作为本版成绩。
 
-## 在新机器上准备
+[主实验](exp-plan/01-主实验.md) · [消融](exp-plan/02-消融实验.md) · [分析](exp-plan/03-分析实验.md) · [模型清单](exp-plan/04-模型清单.md) · [数据来源](data/README.md)
 
-使用 Linux、Python 3.11、CUDA 和单张 NVIDIA GPU。原实验使用 RTX 3090 24 GiB。先安装与驱动匹配的 PyTorch 2.6.0，再安装其余依赖。以下命令以原环境的 CUDA 11.8 构建为例。
+## 环境与数据检查
+
+使用 Linux、Python 3.11 和支持 BF16 的 CUDA 环境。先安装与驱动匹配的 PyTorch 2.6.0，再安装依赖。请预先按清单放置五套模型。模型和训练输出不在源码里。
 
 ```bash
 git clone https://github.com/Flamelunar/paper1-acl.git
 cd paper1-acl
 conda create -n pmm python=3.11 -y
 conda activate pmm
-python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu118
 python -m pip install -r requirements.txt
+export PMM_MODELS="$PWD/models"
 bash reproduce.sh check
 ```
 
-检查命令在 CPU 上校验分卷、解包数据、重建 19,244 条基线监督样本，验证 500 个 GRPO 场景、七个方法导入及 Our-PMM 训练输入。不需要先下载模型。首次检查后，原始语料位于 `CToMPersu/`，结构化样本位于 `our-pmm/data/`。保留 data 下所有分卷，无需 Git LFS。
+check 解包并核对 CToMPersu 及 PMM 样本，验证测试索引、分词边界、搜索维度和 GRPO 掩码。另两个测试集直接读取仓库内 test.jsonl。设置 PMM_RAW 时转为从原始文件构建。建议使用大显存 GPU，单张 3090 无法完整运行默认 BF16 配置。
 
-## 模型与运行
+## 实验入口
 
-请准备有权使用的 Hugging Face 格式模型，包含权重、配置和 tokenizer。默认目录为 `models/Qwen2.5-7B-Instruct` 和 `models/Llama-3.1-8B-Instruct`。也可在启动前设置下列环境变量，使用绝对路径。受方和裁判共用 Llama 基座，世界模型和劝说者共用 Qwen 基座。
-
-```bash
-export PMM_PERSUADER=/path/to/Qwen2.5-7B-Instruct
-export PMM_PERSUADEE=/path/to/Llama-3.1-8B-Instruct
-bash reproduce.sh all
-```
-
-上面的命令会启动实际训练和评测。依次训练基线 6 和 7，评测七个基线，训练 Our-PMM 的 SFT 与 GRPO，最后分别评测这两阶段。默认按 Eval 原顺序取 200 条。要用全量测试集，请改用 `COUNT=525 bash reproduce.sh all`。两种规模分别写入独立的评测目录。CSPE 只有前 200 条配套探针，统一排除历史无效记录 ctom-0131。全量评测时 CSPE 仍只覆盖该子集，详见各次 cspe_summary.json 的 n。
-
-## 单独运行
-
-下列命令均从仓库根目录执行，先执行上面的环境与数据检查。训练与评测分开时，请使用同一实验名。不要同时启动多个占用同一张卡的任务。
+以下命令按需要单独执行。除 check 外涉及训练或评测。默认使用本机单卡。若已有 P1 SFT，将 PMM_SFT 设为 step-002406 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
 
 ```bash
-# 仅训练和评测 Our-PMM
-bash our-pmm/run.sh fit sft --run main
-bash our-pmm/run.sh fit grpo --run main
-bash our-pmm/run.sh inference grpo --run main --count 200
-bash our-pmm/run.sh compare --folder runs/experiments/main/replay/grpo_200
-
-# 仅运行一个免训练基线
-python baselines/benchmark.py direct --count 200
-bash our-pmm/run.sh compare --folder ../results/direct_200
-
-# 基线 7 需要基线 6 的完整权重
-python baselines/Baseline6_SFT/train.py
-python baselines/Baseline7_SFT_GRPO/train.py --group-size 4
-python baselines/benchmark.py sft --count 200
-python baselines/benchmark.py grpo --count 200
+bash reproduce.sh fit
+bash reproduce.sh main
+bash reproduce.sh ablate
 ```
 
-| 评测参数 | 方法 | 训练输入 |
-|---|---|---|
-| direct | Direct | 无 |
-| cot | CoT | 无 |
-| tomap | ToMAP-Prompt | 无 |
-| strategic | Strategic v8 | 无 |
-| ma2p | MA²P v8 | 随附策略库与提示模板，无参数训练 |
-| sft | SFT LoRA | 5,290 个完整场景，19,244 条劝说者发言 |
-| grpo | SFT + GRPO | 基线 SFT 后用 500 个场景，每个采样 4 条完整轨迹 |
-| Our-PMM | 受方世界模型 + 三分支树搜索 | SFT 3,000 场景、11,000 条，GRPO 500 场景、1,000 条，每组 8 个预测 |
+- fit 训练或复用基线 6，用 TRL GRPOTrainer 训练基线 7，再依次训练世界模型 SFT 与 GRPO。基线 7 的标准入口为 baselines/Baseline7_SFT_GRPO/official.py，旧版 train.py 与 benchmark.py 仅供历史对照。
+- main 每组独立生成三次。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、P1 专用 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 our-pmm/runs/experiments/q35/eval 下，汇总到 main.csv。
+- ablate 补齐 P1 和 P3 的三候选自选、Base WM、SFT WM，复用 main 的 Direct 和完整 PMM 单次结果。两个可选 GRPO 重训分支单独执行，见消融文档。
 
-## 结果与复现范围
+仅执行世界模型相关步骤时，可以在仓库根目录分别运行以下命令。单独调用时默认使用仓库 models 目录。可用 PMM_WORLD_MODEL、PMM_PERSUADER、PMM_PERSUADEE、PMM_JUDGE 指定绝对路径。
 
-- 基线权重在 `weights/`，对话和评分在 `results/<方法>_<条数>/`。Our-PMM 的权重与评测在 `our-pmm/runs/experiments/main/`。compare 的相对路径以 our-pmm 为起点。
-- 查看 summary.json 和 evaluations.json。若解析失败，优先读取 valid_summary.json 及其排除列表。CSPE 另存 cspe_summary.json。程序不会将本次结果写入历史表。
-- 历史表的 Direct、CoT 从 525 条中取前 200 条，其余方法直接评测 200 条。要匹配原批次边界，请为 Direct、CoT 单独使用 525 并按 evaluations.json 前 200 条计算。生成具有随机性，固定种子也可能产生不同候选。
-- 论文主方法为 v5 SFT + GRPO，复用原 v4 SFT 配方，使用 v2 抽样数据和 v5 状态奖励。仓库提供从头训练的主方法。历史的压缩与 Rank 消融仅列于结果表。原结果为合成对话评测，未在新机器上重新测量。
+```bash
+bash our-pmm/run.sh fit sft --run q35
+bash our-pmm/run.sh fit grpo --run q35
+bash our-pmm/run.sh inference grpo --run q35 --dataset ctom --seed 101
+```
+
+inference 支持 ctom、daily、inspired、dev，以及 --width 1 到 4、--depth 1 到 4。模拟内容不进入真实对话。真实对话、分支记录和逐轮判定保存在各运行目录。请保留这些文件用于复核。

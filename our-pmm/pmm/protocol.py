@@ -60,7 +60,7 @@ def labels(tok):
     return [a[0] for a in ids]
 
 def chat(tok,text):
-    return tok.apply_chat_template([dict(role='user',content=text)], add_generation_prompt=True,
+    return tok.apply_chat_template([dict(role='user',content=text)], add_generation_prompt=True,enable_thinking=False,
                                    tokenize=True,return_dict=False)
 
 def supervised(tok,x,budget):

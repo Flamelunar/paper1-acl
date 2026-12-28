@@ -9,7 +9,7 @@ import evaluate
 splits=benchmark.core.splits()
 assert len(examples(splits['Train']))==19244
 assert len(sample_train.selected(splits['Train']))==500
-assert evaluate.SPEC['model']==benchmark.direct.CFG['persuadee']
+assert evaluate.SPEC['model']!=benchmark.direct.CFG['persuadee']
 for name in benchmark.METHODS[:5]:
     print(name,benchmark.sender(name)[0].name)
 import importlib

@@ -3,7 +3,7 @@ import argparse, random, tempfile
 from pathlib import Path
 import torch
 import torch.nn.functional as F
-from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig, GenerationConfig
+from transformers import AutoModelForCausalLM, AutoTokenizer, GenerationConfig
 from peft import LoraConfig, PeftModel, get_peft_model
 from corpus import MODEL, read, save, sha
 from statistics import mean
@@ -15,20 +15,20 @@ PASSES=2
 RANK=16
 
 def load(stage,checkpoint,initial):
-    q={} if stage=='sft' else dict(quantization_config=BitsAndBytesConfig(load_in_8bit=True))
+    from corpus import verify_world
+    verify_world()
     base=AutoModelForCausalLM.from_pretrained(MODEL,local_files_only=True,device_map={'':0},
-                dtype=torch.bfloat16,attn_implementation='sdpa',**q)
-    int8=sum(type(m).__name__=='Linear8bitLt' for m in base.modules())
-    if (stage=='sft' and (int8 or base.dtype!=torch.bfloat16)) or (stage=='grpo' and not int8):
-        raise RuntimeError('Unexpected precision')
-    print('backbone',stage,base.dtype,'int8 linear layers',int8,flush=True)
+                dtype=torch.bfloat16,attn_implementation='sdpa')
+    if base.dtype!=torch.bfloat16 or getattr(base,'is_quantized',False):
+        raise RuntimeError('Expected unquantized BF16 world model')
+    print('backbone',stage,type(base).__name__,base.dtype,flush=True)
     base.config.use_cache=False
     base.gradient_checkpointing_enable(gradient_checkpointing_kwargs={'use_reentrant':False})
     if checkpoint or initial:
         wm=PeftModel.from_pretrained(base,str(checkpoint or initial),is_trainable=True)
     else:
         wm=get_peft_model(base,LoraConfig(task_type='CAUSAL_LM',r=RANK,lora_alpha=2*RANK,
-                          target_modules=['q_proj','v_proj'],lora_dropout=0.,bias='none'))
+                          target_modules=['q_proj','v_proj','in_proj_qkv'],lora_dropout=0.,bias='none'))
     if initial:
         wm.load_adapter(str(initial),'reference',is_trainable=False)
         wm.set_adapter('default')

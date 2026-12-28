@@ -1,4 +1,4 @@
-"""Single-GPU batched Direct baseline on CToMPersu. Two resident INT8 models."""
+"""Single-GPU batched Direct baseline on CToMPersu. BF16 models."""
 import argparse
 import fcntl
 import hashlib
@@ -44,7 +44,23 @@ class Engine:
     path = None
     model = None
 
+    # Optional serial residency on small GPUs. Do not enable during training.
+    active = None
+
+    def activate(self, path):
+        if os.getenv("PMM_OFFLOAD") != "1":
+            return
+        import weakref
+        previous = Engine.active() if Engine.active else None
+        if previous is not None and previous.model is not None and (previous is not self or previous.path != path):
+            previous.model.to("cpu")
+            torch.cuda.empty_cache()
+        if path in self.resident:
+            self.resident[path][0].to("cuda")
+        Engine.active = weakref.ref(self)
+
     def load(self, path):
+        self.activate(path)
         if self.path == path:
             return
         if path in self.resident:
@@ -59,18 +75,18 @@ class Engine:
             self.tok.pad_token = self.tok.eos_token
         self.model = AutoModelForCausalLM.from_pretrained(
             path, local_files_only=True, dtype=torch.bfloat16, device_map={"": 0},
-            quantization_config=transformers.BitsAndBytesConfig(load_in_8bit=True),
             attn_implementation="sdpa").eval()
         self.path = path
         self.resident[path] = (self.model, self.tok)
         layers = sum(type(m).__name__ == "Linear8bitLt" for m in self.model.modules())
-        if not layers or any(p.device.type != "cuda" for p in self.model.parameters()):
-            raise RuntimeError("INT8 GPU residency check failed")
-        log(path, "INT8 layers", layers, "resident GiB", torch.cuda.memory_allocated()/2**30)
+        if layers or self.model.dtype!=torch.bfloat16 or any(p.device.type != "cuda" for p in self.model.parameters()):
+            raise RuntimeError("BF16 GPU residency check failed")
+        log(path, "quantized layers", layers, "resident GiB", torch.cuda.memory_allocated()/2**30)
 
     def encode(self, prompts, prefix=""):
+        self.activate(self.path)
         texts = [self.tok.apply_chat_template([{"role": "user", "content": p}],
-                 tokenize=False, add_generation_prompt=True) + prefix for p in prompts]
+                 tokenize=False, enable_thinking=False, add_generation_prompt=True) + prefix for p in prompts]
         return self.tok(texts, add_special_tokens=False, padding=True, return_tensors="pt",
                         return_token_type_ids=False).to("cuda")
 

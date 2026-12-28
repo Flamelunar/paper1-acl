@@ -25,43 +25,45 @@ def value(p):
 
 def choose(layers, cfg):
     # Only compare equal depths. Common turn shifts cancel within a layer.
-    scores = [0.] * 3
+    scores = [0.] * cfg.width
     first = None
     for d, layer in enumerate(layers):
         vals = [value(p) for p in layer]
-        center = sum(vals)/3
+        center = sum(vals)/cfg.width
         for j, v in enumerate(vals):
             scores[j] += cfg.discount**d * max(-1., min(1., v-center))
         if d == 0:
             first = list(scores)
     def best(xs):
         # On uncertain comparisons keep the original Direct candidate.
-        return 0 if max(xs)-xs[0] <= cfg.min_spread else max(range(3), key=xs.__getitem__)
+        return 0 if max(xs)-xs[0] <= cfg.min_spread else max(range(cfg.width), key=xs.__getitem__)
     return best(scores), best(first), scores
 
 
 def select(actor, rows, turn, seed, cfg):
     if turn not in range(1,5) or any(len(r['dialogue']) != 2*(turn-1) for r in rows):
         raise ValueError('Observed history mismatch')
-    if cfg.mode not in ('direct', 'plan', 'greedy', 'tree') or cfg.depth not in (1,2,3):
+    if cfg.mode not in ('direct', 'plan', 'greedy', 'tree','self') or cfg.depth not in range(1,5) or cfg.width not in range(1,5):
         raise ValueError(cfg)
     scenarios = [public(r['scenario']) for r in rows]
     histories = [list(r['dialogue']) for r in rows]
     roots = actor.roots(scenarios, histories, turn, seed)
     n = len(rows)
-    if len(roots) != n or any(len(row)!=3 for row in roots):
-        raise RuntimeError('Expected three complete root proposals')
-    if cfg.mode in ('direct', 'plan'):
+    if len(roots) != n or any(len(row)!=cfg.width for row in roots):
+        raise RuntimeError('Expected matching complete root proposals')
+    if cfg.mode=='self':
+        return actor.rank(rows,roots,seed)
+    if cfg.width==1 or cfg.mode in ('direct', 'plan'):
         j = int(cfg.mode=='plan')
         return [dict(**row[j], trace=dict(mode=cfg.mode, selected=j,
                                           branches=[dict(action=x['utterance']) for x in row])) for row in roots]
     depth = min(cfg.depth if cfg.mode == 'tree' else 1, 5-turn)
     layers = [[] for _ in rows]
-    traces = [[[] for _ in range(3)] for _ in rows]
+    traces = [[[] for _ in range(cfg.width)] for _ in rows]
     active = list(range(n))
-    sims = {(i,j): [] for i in active for j in range(3)}
+    sims = {(i,j): [] for i in active for j in range(cfg.width)}
     for d in range(depth):
-        keys = [(i,j) for i in active for j in range(3)]
+        keys = [(i,j) for i in active for j in range(cfg.width)]
         if not keys:
             break
         if not d:
@@ -95,6 +97,6 @@ def select(actor, rows, turn, seed, cfg):
         branches = [dict(**path[0], continuation=path[1:], value=v)
                     for path, v in zip(traces[i], values, strict=True)]
         trace = dict(mode=cfg.mode, selected=j, greedy=greedy, matched_depth=len(layers[i]),
-                     changed=(j!=greedy), branches=branches)
+                     changed=(j!=greedy),fallback=(j==0 and max(values)>values[0]), branches=branches)
         result.append(dict(**roots[i][j], trace=trace))
     return result

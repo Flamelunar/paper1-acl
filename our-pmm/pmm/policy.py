@@ -49,7 +49,7 @@ def sample(model,tok,x,budget):
     return actions
 
 
-def grpo_step(model,tok,x,budget,opt,bias):
+def grpo_step(model,tok,x,budget,opt,bias,variant='full'):
     actions=sample(model,tok,x,budget)
     parts=[a[2] for a in actions]
     positions=[state_offset(tok,*a) for a in actions]
@@ -70,6 +70,8 @@ def grpo_step(model,tok,x,budget,opt,bias):
         baseline=rps(state_logits(model,tok,x),gold)
         gains=[(baseline-rps(z,gold)).item() if z is not None else 0. for _,z in old]
         advantages=credit(parts,positions,gold,budget,gains)
+        if variant=='no-analysis':
+            advantages=[(st,0.,syn) for st,_,syn in advantages]
         effective=any(abs(a)>1.e-7 for vec in advantages for a in vec)
         if effective:
             model.set_adapter('reference',inference_mode=True)
@@ -86,6 +88,11 @@ def grpo_step(model,tok,x,budget,opt,bias):
             for i,((ids,n,_),k) in enumerate(zip(actions,positions,strict=True)):
                 now,_=policy(model,tok,ids,n,k)
                 (policy_loss(now,old[i][0],ref[i],k,advantages[i],budget)/GROUP).backward()
+        if variant=='no-anchor':
+            if effective:
+                update(model,opt)
+                anchors.append(None)
+            continue
         anchor,_=supervised_loss(model,tok,x,0,bias,transition=False,render=instruction)
         (ANCHOR*anchor).backward()
         anchors.append(anchor.item())

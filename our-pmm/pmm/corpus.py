@@ -29,7 +29,14 @@ def freeze(path, obj):
 import sys
 sys.path.insert(0,str(BASE))
 from Baseline1_Direct.direct import CFG
-MODEL = CFG['persuader']
+import os
+MODEL = str(Path(os.getenv('PMM_WORLD_MODEL', ROOT/'models/Qwen3.5-9B')).expanduser().resolve())
+
+def verify_world():
+    cfg=read(Path(MODEL)/'config.json')
+    text=cfg.get('text_config',cfg)
+    if cfg['model_type'] not in ('qwen3_5','qwen3_5_text') or text['hidden_size']!=4096 or text['num_hidden_layers']!=32:
+        raise ValueError(f'Expected Qwen3.5-9B text backbone at {MODEL}')
 DATA = Path(CFG['dataset']).parents[1]
 def public(s):
     return {k:s[k] for k in ('background','goal','persuader','persuadee','domain')}

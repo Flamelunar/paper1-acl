@@ -14,17 +14,13 @@ from train import load, update, checkpoint, lr_at, finished, summarize
 
 STAGES={'sft':'sft','grpo':'sft+grpo'}
 FINAL={'sft':1375,'grpo':1000}
-PUBLISHED={'sft':'3504f4f8ba8d7c8768366c1ca403f9a6a906c1c6f4bdc755e140d5c335c9e748',
-           'grpo':'26a2c84e5993acfaaa1450b5598db8b774dca1169caa15c886e2a47187d3ec6f'}
-
-
 def code():
     return {p.name:sha(p) for p in sorted(HERE.glob('*.py'))}
 
 
 def root(name):
     if name is None:
-        return RUNS
+        return RUNS/'experiments'/'q35'
     check(re.fullmatch(r'[A-Za-z0-9_-]+',name),'bad experiment name')
     dest=RUNS/'experiments'/name
     check(dest.resolve()==dest,'unexpected experiment symlink')
@@ -41,16 +37,14 @@ def adapter(stage,base=RUNS):
     plan=read(fp)
     check(cfg['plan']==sha(fp) and cfg['stage']==stage and cfg['steps']==FINAL[stage],'wrong plan')
     check(read(path/'adapter_config.json')['base_model_name_or_path']==MODEL,'wrong backbone')
-    if base==RUNS:
-        check(sha(path/'adapter_model.safetensors')==PUBLISHED[stage],'changed published adapter')
     if stage=='sft':
         check(plan['files']['sft']==DIGESTS['sft'] and plan['sft_epochs']==1 and
               plan['sft_precision']=='bf16' and plan['sft_batch']==8,'wrong SFT')
     else:
-        parent=adapter('sft',base if (base/'sft').exists() else RUNS)
+        parent=adapter('sft',root(plan.get('sft_run')) if plan.get('sft_run') else base)
         check(plan['reference']==cfg['reference']==sha(parent/'adapter_model.safetensors') and
               plan['reference_config']==sha(parent/'adapter_config.json') and
-              plan['group']==8 and plan['budgets']==[[64,1000]] and plan['precision']=='int8'
+              plan['group']==8 and plan['budgets']==[[64,1000]] and plan['precision']=='bf16'
               and all(plan[k]==v for k,v in DIGESTS.items()),'wrong GRPO source or configuration')
     return path
 
@@ -63,7 +57,9 @@ def schedule(stage):
     return grpo_schedule(g),bias
 
 
-def fit(stage,name,until):
+def fit(stage,name,until,variant='full',sft_run=None):
+    check(stage=='grpo' or (variant=='full' and not sft_run),'GRPO options only')
+    check(variant=='full' or (sft_run and name!=sft_run),'use an independent ablation directory')
     base=root(name)
     check(base!=RUNS,'choose --run to protect published weights')
     out=base/STAGES[stage]
@@ -77,8 +73,9 @@ def fit(stage,name,until):
     if stage=='sft':
         plan.update(sft_epochs=1,sft_precision='bf16',sft_batch=8,lr=5e-5,lr_horizon=length,files=DIGESTS)
     else:
-        initial=adapter('sft',base if (base/'sft').exists() else RUNS)
-        plan.update(**DIGESTS,precision='int8',group=GROUP,budgets=[[64,1000]],lr=5e-6,
+        initial=adapter('sft',root(sft_run) if sft_run else base)
+        plan.update(variant=variant,sft_run=sft_run)
+        plan.update(**DIGESTS,precision='bf16',group=GROUP,budgets=[[64,1000]],lr=5e-6,
                     lr_horizon=LR_HORIZON,reference=sha(initial/'adapter_model.safetensors'),
                     reference_config=sha(initial/'adapter_config.json'),source=str(initial))
     fp=base/'logs'/('plan.json' if stage=='sft' else 'grpo_plan.json')
@@ -113,7 +110,7 @@ def fit(stage,name,until):
                 info['epoch']=1
                 update(model,opt)
             else:
-                info=grpo_step(model,tok,job[0],job[1],opt,bias)
+                info=grpo_step(model,tok,job[0],job[1],opt,bias,variant)
             updates+=info['updates']
             info.update(lr=opt.param_groups[0]['lr'],global_step=step,
                         peak_GiB=round(torch.cuda.max_memory_allocated()/2**30,3))
@@ -136,5 +133,7 @@ if __name__=='__main__':
     parser.add_argument('stage',choices=STAGES)
     parser.add_argument('--run',required=True)
     parser.add_argument('--until',type=int)
+    parser.add_argument('--variant',choices=['full','no-analysis','no-anchor'],default='full')
+    parser.add_argument('--sft-run')
     args=parser.parse_args()
-    fit(args.stage,args.run,args.until)
+    fit(args.stage,args.run,args.until,args.variant,args.sft_run)

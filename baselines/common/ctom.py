@@ -17,7 +17,7 @@ from Baseline1_Direct import direct
 
 @torch.inference_mode()
 def generate(engine, conversations, seed, limit, temperature=0.7, top_p=0.9):
-    texts = [engine.tok.apply_chat_template(c, tokenize=False, add_generation_prompt=True)
+    texts = [engine.tok.apply_chat_template(c, tokenize=False, enable_thinking=False, add_generation_prompt=True)
              for c in conversations]
     inputs = engine.tok(texts, padding=True, return_tensors='pt', add_special_tokens=False,
                         return_token_type_ids=False).to('cuda')
@@ -91,7 +91,7 @@ def evaluate_run(method, run, data, smoke):
             raise ValueError(row['id'])
         row['checks'] = []
     spec = dict(model=evaluate.SPEC['model'], prompt=evaluate.SPEC['success'],
-                dialogue=marker['sha256'], precision='INT8', batch_size=12)
+                dialogue=marker['sha256'], precision='BF16', batch_size=12)
     freeze(run/'evaluation_manifest.json', spec)
     engine = direct.Engine()
     for t in range(1,5):
