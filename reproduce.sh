@@ -10,7 +10,7 @@ export PMM_PERSUADER="$PMM_MODELS/Qwen2.5-7B-Instruct"
 wm() { bash our-pmm/run.sh "$@"; }
 evaluate_case() { wm inference "$@" --batch "${BATCH:-1}"; }
 case "${1:-check}" in
- check) python check.py; python verify35.py; wm audit ;;
+ check) python data/check_splits.py; python check.py; python verify35.py; wm audit ;;
  fit)
    for sender in Qwen2.5-7B-Instruct Qwen3.5-9B Olmo-3-7B-Instruct; do
      export PMM_PERSUADER="$PMM_MODELS/$sender"

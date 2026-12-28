@@ -8,9 +8,9 @@
 
 | 目录 | 内容 |
 |---|---|
-| [data/CToMPersu](data/CToMPersu/) | 原始数据、固定划分和基线 GRPO 的 500 个场景 |
+| [data/CToMPersu](data/CToMPersu/) | 300 条测试场景、基线 SFT 原始 3,000 场索引及 GRPO 500 场 |
 | [data/PMM](data/PMM/) | 世界模型训练集，SFT 11,000 条，GRPO 1,000 条 |
-| [data/DailyPersuasion](data/DailyPersuasion/) 和 [data/INSPIRED](data/INSPIRED/) | 525 和 99 个迁移测试场景 |
+| [data/DailyPersuasion](data/DailyPersuasion/) 和 [data/INSPIRED](data/INSPIRED/) | 300 和 99 个迁移测试场景 |
 | baselines/、our-pmm/、evaluation/ | 七个基线、世界模型、统一评估 |
 | models/ | 基础模型目录，可通过 PMM_MODELS 指向外部位置 |
 | weights/senders/、weights/PMM/q35/ | 各劝说者的适配器、世界模型的 sft 和 sft+grpo 权重 |
@@ -36,7 +36,7 @@ export PMM_MODELS="$PWD/models"
 
 ## 实验入口
 
-以下命令按需要单独执行。涉及训练或评测。默认使用本机单卡。若已有 P1 SFT，将 PMM_SFT 设为 step-002406 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
+以下命令按需要单独执行。涉及训练或评测。默认使用本机单卡。若已有本版 3,000 场 P1 SFT，将 PMM_SFT 设为 step-001375 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
 
 ```bash
 bash reproduce.sh fit

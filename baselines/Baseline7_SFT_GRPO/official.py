@@ -77,7 +77,7 @@ def main():
     if int(os.getenv('WORLD_SIZE',1))!=1:
         raise ValueError('The sender adapter requires a single training process')
     scenarios=sample_train.selected(core.splits()['Train'])
-    if SFT.name!='step-002406' or len(scenarios)!=500:raise ValueError('Incomplete SFT or split')
+    if SFT.name!='step-001375' or len(scenarios)!=500:raise ValueError('Incomplete SFT or split')
     check_sender(SFT)
     meta=dict(sender=SENDER,trainer='TRL-GRPO',group=8,scenarios=len(scenarios),precision='bf16',
               sft=direct.digest(SFT/'adapter_model.safetensors'),reward='any_private_yes',

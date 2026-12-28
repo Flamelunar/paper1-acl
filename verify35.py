@@ -15,10 +15,10 @@ from Baseline6_SFT.train import examples
 def test():
     verify_world()
     datasets=tr.core.splits()
-    assert len(examples(datasets['Train']))==19244
+    assert len(examples(datasets['Train']))==11000
     train=tr.sample_train.selected(datasets['Train'])
     assert len(train)==500
-    for name,n in [('ctom',525),('daily',525),('inspired',99),('dev',200)]:
+    for name,n in [('ctom',300),('daily',300),('inspired',99),('dev',200)]:
         rows=list(run.cases(name))
         assert len(rows)==n==len({k for k,_ in rows})
         for i,s in rows:

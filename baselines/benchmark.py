@@ -19,7 +19,7 @@ def sender(name):
     base=ctom.ROOT/'weights'/directory
     spec=json.loads((base/'manifest.json').read_text())
     last=training.checkpoints(base)[-1]
-    expected=2406 if name=='sft' else 500
+    expected=1375 if name=='sft' else 500
     if spec['method']!=name or spec['total_steps']!=expected or last.name!=f'step-{expected:06}':
         raise ValueError('Complete training first')
     return training.AdapterDirect(last,name),direct.digest(last/'adapter_model.safetensors')

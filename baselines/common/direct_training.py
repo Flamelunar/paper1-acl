@@ -19,11 +19,17 @@ from common.ctom import direct, freeze
 CFG = direct.CFG
 SENDER = Path(CFG["persuader"]).name
 SENDER_ROOT = runner.ctom.ROOT / "weights/senders" / SENDER
-SFT_PATH = SENDER_ROOT / "Baseline6_SFT/lora/step-002406"
+SFT_PATH = SENDER_ROOT / "Baseline6_SFT/lora/step-001375"
 if SENDER == "Qwen2.5-7B-Instruct" and os.getenv("PMM_SFT"):
     SFT_PATH = Path(os.environ["PMM_SFT"])
 
 def check_sender(path):
+    if path == SFT_PATH:
+        manifest = json.loads((path.parent / "manifest.json").read_text())
+        index = Path(CFG["dataset"]).parents[1] / "sft3000.json"
+        if (manifest.get("examples") != 11000 or manifest.get("total_steps") != 1375
+                or manifest.get("sft_indices") != direct.digest(index)):
+            raise ValueError("Use the sender trained on sft3000.json")
     cfg = json.loads((path / "adapter_config.json").read_text())
     if Path(cfg["base_model_name_or_path"]).name != SENDER:
         raise ValueError(f"Wrong sender adapter for {SENDER}: {path}")
@@ -128,11 +134,14 @@ def run(base, mode, step_fn, prepare=None):
              direct.BASE/"roles.json", direct.BASE/"config.json", Path(runner.__file__),
              Path(runner.ctom.__file__), runner.ctom.ROOT/"evaluation/judge.json",
              runner.ctom.ROOT/"evaluation/evaluate.py"]
+    files.append(Path(CFG["dataset"]).parents[1]/"sft3000.json")
     hashes = {str(f): direct.digest(f) for f in files}
     lr = 5e-7 if mode == "grpo" else 5e-5
     size = 1 if mode == "grpo" else 8
     spec = dict(sender=SENDER, method=mode, seed=101, group=count, lr=lr, batch_size=size, hashes=hashes,
                 split=direct.digest(Path(CFG["dataset"]).parents[1]/"split101.json"))
+    if mode == "sft":
+        spec["sft_indices"] = direct.digest(files[-1])
     with core.gpu_lock():
         data = prepare(datasets["Train"]) if prepare else datasets["Train"]
         total = (len(data) + size - 1) // size

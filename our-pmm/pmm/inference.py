@@ -33,7 +33,7 @@ def method_for(a):
 def sft_path():
     p=SFT_PATH
     check_sender(p)
-    if p.name!='step-002406' or not (p/'adapter_model.safetensors').exists():raise ValueError(p)
+    if p.name!='step-001375' or not (p/'adapter_model.safetensors').exists():raise ValueError(p)
     return p
 
 def generate(method,rows,out,seed,batch_size):

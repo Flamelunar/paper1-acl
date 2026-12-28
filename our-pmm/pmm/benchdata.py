@@ -1,11 +1,11 @@
 """Resolve frozen IDs. Never expose the original dialogue or acceptance labels."""
 import csv, hashlib, json, os, zipfile
 from pathlib import Path
-from corpus import ROOT, records
+from corpus import ROOT, records, DATA, public
 
 INDEX=ROOT/'exp-plan/test-index.csv'
 RAW=Path(os.getenv('PMM_RAW',ROOT/'data/raw'))
-SETS={'ctom':('CToMPersu',525),'daily':('DailyPersuasion',525),'inspired':('INSPIRED',99)}
+SETS={'ctom':('CToMPersu',300),'daily':('DailyPersuasion',300),'inspired':('INSPIRED',99)}
 
 def digest(s):
     return hashlib.sha256(s.encode()).hexdigest()
@@ -32,7 +32,19 @@ def cases(key):
     with INDEX.open() as f:
         rows=[r for r in csv.DictReader(f) if r['dataset']==dataset]
     if len(rows)!=n or len({r['case_id'] for r in rows})!=n:raise ValueError(dataset)
-    if key!='ctom' and 'PMM_RAW' not in os.environ:
+    if key=='ctom':
+        src=DATA/'test.jsonl'
+        if hashlib.sha256(src.read_bytes()).hexdigest()!=(DATA/'SHA256SUMS').read_text().split()[0]:
+            raise ValueError(src)
+        raw=records('Eval')
+        for line,r in zip(src.read_text().splitlines(),rows,strict=True):
+            item=json.loads(line)
+            s=raw[int(r['source_index_0based'])]['scenario']
+            if item!={'id':r['case_id'],'scenario':s} or digest(' '.join(s['background'].lower().split()))!=r['cluster_key']:
+                raise ValueError(r)
+            yield item['id'],s
+        return
+    if 'PMM_RAW' not in os.environ:
         src=ROOT/'data'/dataset/'test.jsonl'
         expected=(src.parent/'SHA256SUMS').read_text().split()[0]
         if hashlib.sha256(src.read_bytes()).hexdigest()!=expected:raise ValueError(src)
@@ -45,7 +57,6 @@ def cases(key):
                 raise ValueError(r)
             yield x['id'],dict(s,preventive={},generative={})
         return
-    if key=='ctom': raw=records('Eval')
     if key=='daily':
         with zipfile.ZipFile(RAW/'DailyPersuasion/DailyPersuasion_full_version.zip') as z:
             with z.open('DailyPersuasion_full_version.json') as f:raw=json.load(f)
@@ -68,5 +79,6 @@ def cases(key):
             if key=='daily':
                 if src['id']!=r['source_id']:raise ValueError(r)
                 s['domain']=sorted({v for d in s['domain'] for v in d['domain']})
+                s=public(s)
         for k in ('preventive','generative'):s.setdefault(k,{})
         yield r['case_id'],s

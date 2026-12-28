@@ -17,8 +17,14 @@ def examples(scenarios):
     if direct.digest(root / key) != json.loads((root / "split101.json").read_text())["sha256"][key]:
         raise ValueError("Unexpected training file")
     records = json.loads((root / key).read_text())
+    ids = json.loads((root / "sft3000.json").read_text())
+    if len(ids) != 3000 or ids != sorted(set(ids)) or not 0 <= ids[0] <= ids[-1] < len(records):
+        raise ValueError("Expected 3000 distinct original Train indices")
+    selected = set(ids)
     samples, skipped = [], []
     for index, (record, scenario) in enumerate(zip(records, scenarios, strict=True)):
+        if index not in selected:
+            continue
         if record["scenario"] != scenario:
             raise ValueError(f"Mismatching training scenario {index}")
         history = []
@@ -41,6 +47,8 @@ def examples(scenarios):
                 continue
         skipped.append(index)
     print("Sender examples", len(samples), "skipped train indices", skipped)
+    if skipped or len(samples) != 11000:
+        raise ValueError("Incomplete original SFT dialogues")
     return samples
 
 
