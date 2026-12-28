@@ -8,10 +8,9 @@ from corpus import ROOT, CFG, MODEL, freeze, save, read, sha
 from fit import adapter, root, code
 from benchdata import SETS,cases,INDEX
 import evaluate, run_v4
-from common.direct_training import AdapterDirect
+from common.direct_training import AdapterDirect, SENDER_ROOT, SFT_PATH, check_sender
 
 METHODS=('direct','cot','tomap','strategic','ma2p','sft','grpo','pmm')
-SENDER=ROOT/'weights'
 def method_for(a):
     name=a.method
     if name=='pmm':
@@ -19,20 +18,21 @@ def method_for(a):
         cfg=replace(SEARCH,width=a.width,depth=a.depth,mode='self' if a.stage=='self' else 'tree')
         return Planner(path,cfg,a.stage),path
     if name in ('sft','grpo'):
-        if Path(CFG['persuader']).name!='Qwen2.5-7B-Instruct':raise ValueError('P1 only')
         if name=='sft':
             path=sft_path()
         else:
-            path=SENDER/'Baseline7_SFT_GRPO/trl-g8/final'
+            path=SENDER_ROOT/'Baseline7_SFT_GRPO/trl-g8/final'
             meta=read(path/'training.json')
             if (meta['trainer'],meta['group'],meta['scenarios'],meta['steps'])!=('TRL-GRPO',8,500,500):
                 raise ValueError('Incomplete standard GRPO adapter')
             if meta['sft']!=sha(sft_path()/'adapter_model.safetensors'):raise ValueError('SFT mismatch')
+        check_sender(path)
         return AdapterDirect(path,name),path
     return run_v4.load_v4_method(name)[0],None
 
 def sft_path():
-    p=Path(os.getenv('PMM_SFT',SENDER/'Baseline6_SFT/lora/step-002406'))
+    p=SFT_PATH
+    check_sender(p)
     if p.name!='step-002406' or not (p/'adapter_model.safetensors').exists():raise ValueError(p)
     return p
 

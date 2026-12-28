@@ -1,5 +1,6 @@
 """Shared CLI for the Direct SFT and subsequent GRPO."""
 import argparse
+import os
 import json
 import random
 import shutil
@@ -16,6 +17,17 @@ from common import retention
 from common.ctom import direct, freeze
 
 CFG = direct.CFG
+SENDER = Path(CFG["persuader"]).name
+SENDER_ROOT = runner.ctom.ROOT / "weights/senders" / SENDER
+SFT_PATH = SENDER_ROOT / "Baseline6_SFT/lora/step-002406"
+if SENDER == "Qwen2.5-7B-Instruct" and os.getenv("PMM_SFT"):
+    SFT_PATH = Path(os.environ["PMM_SFT"])
+
+def check_sender(path):
+    cfg = json.loads((path / "adapter_config.json").read_text())
+    if Path(cfg["base_model_name_or_path"]).name != SENDER:
+        raise ValueError(f"Wrong sender adapter for {SENDER}: {path}")
+
 
 
 def load_sft(checkpoint):
@@ -99,7 +111,7 @@ def run(base, mode, step_fn, prepare=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--steps", type=int, help="Stop after this many training batches")
     parser.add_argument("--evaluate", action="store_true", help="Evaluate the latest adapter")
-    parser.add_argument("--root", type=Path, default=runner.ctom.ROOT / "weights" / base.name)
+    parser.add_argument("--root", type=Path, default=(SENDER_ROOT if mode == "sft" else runner.ctom.ROOT / "weights") / base.name)
     if mode == "grpo":
         parser.add_argument("--group-size", type=int, choices=[8], default=8)
         parser.add_argument("--sft-dir", type=Path, default=runner.ctom.ROOT /
@@ -119,7 +131,7 @@ def run(base, mode, step_fn, prepare=None):
     hashes = {str(f): direct.digest(f) for f in files}
     lr = 5e-7 if mode == "grpo" else 5e-5
     size = 1 if mode == "grpo" else 8
-    spec = dict(method=mode, seed=101, group=count, lr=lr, batch_size=size, hashes=hashes,
+    spec = dict(sender=SENDER, method=mode, seed=101, group=count, lr=lr, batch_size=size, hashes=hashes,
                 split=direct.digest(Path(CFG["dataset"]).parents[1]/"split101.json"))
     with core.gpu_lock():
         data = prepare(datasets["Train"]) if prepare else datasets["Train"]

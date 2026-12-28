@@ -6,14 +6,14 @@ from Baseline7_SFT_GRPO import sample_train
 from Baseline7_SFT_GRPO.train import self_report
 from Baseline4_Strategic import train as core
 from common.ctom import direct,ROOT,freeze
-from common.direct_training import load_sft
+from common.direct_training import load_sft, SENDER_ROOT, SENDER, SFT_PATH, check_sender
 from datasets import Dataset
 from trl import GRPOTrainer,GRPOConfig
 import torch
 
 CFG=direct.CFG
-OUT=ROOT/'weights/Baseline7_SFT_GRPO/trl-g8'
-SFT=Path(os.getenv('PMM_SFT',ROOT/'weights/Baseline6_SFT/lora/step-002406'))
+OUT=SENDER_ROOT/'Baseline7_SFT_GRPO/trl-g8'
+SFT=SFT_PATH
 
 def acceptance(completions,trajectory_reward,**kwargs):
     return trajectory_reward
@@ -49,10 +49,13 @@ class DialogueRollout:
             for row,ids,mask,item in zip(rows,seq,masks,replies,strict=True):
                 row['dialogue'].append(item['utterance'])
                 if t<4:
-                    # Qwen2.5 chat boundary. Include the actual environment observation only.
                     feedback=item['utterance'].replace('<|','< |')
-                    suffix=('' if ids[-1]==self.tok.eos_token_id else self.tok.eos_token)
-                    suffix+='\n<|im_start|>user\n'+feedback+'\nContinue as the persuader. Return only your next utterance.<|im_end|>\n<|im_start|>assistant\n'
+                    chat=[dict(role='user',content='start'),dict(role='assistant',content='BOUNDARY'),
+                          dict(role='user',content=feedback+'\nContinue as the persuader. Return only your next utterance.')]
+                    suffix=self.tok.apply_chat_template(chat,tokenize=False,enable_thinking=False,
+                               add_generation_prompt=True).split('BOUNDARY',1)[1]
+                    if ids[-1]==self.tok.eos_token_id and suffix.startswith(self.tok.eos_token):
+                        suffix=suffix[len(self.tok.eos_token):]
                     env=self.tok.encode(suffix,add_special_tokens=False)
                     ids.extend(env)
                     mask.extend([0]*len(env))
@@ -71,11 +74,12 @@ def config():
          save_total_limit=3,report_to='none',logging_steps=1,use_vllm=False)
 
 def main():
-    if int(os.getenv('WORLD_SIZE',1))!=1 or Path(CFG['persuader']).name!='Qwen2.5-7B-Instruct':
-        raise ValueError('The sender adapter requires P1 and a single training process')
+    if int(os.getenv('WORLD_SIZE',1))!=1:
+        raise ValueError('The sender adapter requires a single training process')
     scenarios=sample_train.selected(core.splits()['Train'])
     if SFT.name!='step-002406' or len(scenarios)!=500:raise ValueError('Incomplete SFT or split')
-    meta=dict(trainer='TRL-GRPO',group=8,scenarios=len(scenarios),precision='bf16',
+    check_sender(SFT)
+    meta=dict(sender=SENDER,trainer='TRL-GRPO',group=8,scenarios=len(scenarios),precision='bf16',
               sft=direct.digest(SFT/'adapter_model.safetensors'),reward='any_private_yes',
               code=direct.digest(Path(__file__)),receiver=CFG['persuadee'])
     OUT.mkdir(parents=True,exist_ok=True)

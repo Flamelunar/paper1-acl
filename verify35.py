@@ -40,14 +40,20 @@ def test():
                          Config(mode='tree',width=w,depth=d))[0]
                 assert r['trace']['selected']==0
                 if w>1:assert r['trace']['matched_depth']==min(d,5-t)
-    tok=AutoTokenizer.from_pretrained(run.CFG['persuader'],local_files_only=True)
-    unit=tok.encode('hello',add_special_tokens=False)+[tok.eos_token_id]
-    trainer=SimpleNamespace(state=SimpleNamespace(global_step=0),_generate_single_turn=lambda *a:([unit]*8,None))
-    rx=SimpleNamespace(speak=lambda *a:[dict(utterance='persuadee: maybe')]*8)
-    with patch.object(tr,'self_report',lambda *a:[.2,.8]*4):
-        out=tr.DialogueRollout(train,rx,tok)(['0']*8,trainer)
-    assert out['trajectory_reward']==[0,1]*4
-    assert all(sum(m)==4*len(unit)<len(m)==len(y) for m,y in zip(out['env_mask'],out['completion_ids'],strict=True))
+    for sender in ['Qwen2.5-7B-Instruct','Qwen3.5-9B','Olmo-3-7B-Instruct']:
+        tok=AutoTokenizer.from_pretrained(Path(run.CFG['persuader']).parent/sender,local_files_only=True)
+        chat_input=[dict(role='user',content='Hello')]
+        start=tok.apply_chat_template(chat_input,add_generation_prompt=True,return_dict=False,enable_thinking=False)
+        full=tok.apply_chat_template(chat_input+[dict(role='assistant',content='persuader: Hello')],
+                                     add_generation_prompt=False,return_dict=False,enable_thinking=False)
+        assert full[:len(start)]==start and tok.eos_token_id in full[len(start):]
+        unit=tok.encode('hello',add_special_tokens=False)+[tok.eos_token_id]
+        trainer=SimpleNamespace(state=SimpleNamespace(global_step=0),_generate_single_turn=lambda *a:([unit]*8,None))
+        rx=SimpleNamespace(speak=lambda *a:[dict(utterance='persuadee: maybe')]*8)
+        with patch.object(tr,'self_report',lambda *a:[.2,.8]*4):
+            out=tr.DialogueRollout(train,rx,tok)(['0']*8,trainer)
+        assert out['trajectory_reward']==[0,1]*4
+        assert all(sum(m)==4*len(unit)<len(m)==len(y) for m,y in zip(out['env_mask'],out['completion_ids'],strict=True))
     with patch.dict(os.environ,{'ACCELERATE_USE_CPU':'true'}):
         cfg=tr.config()
     assert cfg.loss_type=='grpo' and cfg.generation_batch_size==cfg.num_generations==8

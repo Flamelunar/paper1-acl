@@ -5,8 +5,7 @@ base=Path(__file__).resolve().parent/'our-pmm/runs/experiments/q35/eval'
 batch=int(os.getenv('BATCH','1'))
 rows=[]
 for sender in ['Qwen2.5-7B-Instruct','Qwen3.5-9B','Olmo-3-7B-Instruct']:
-    methods=['direct','cot','tomap','strategic','ma2p']
-    if sender.startswith('Qwen2.5'):methods+=['sft','grpo']
+    methods=['direct','cot','tomap','strategic','ma2p','sft','grpo']
     for ds,n in [('ctom',525),('daily',525),('inspired',99)]:
         for method in methods+['pmm']:
             runs=[]

@@ -50,9 +50,9 @@ def train_step(policy, tok, receiver, optimizer, batch, group_size, seed):
     losses = []
     for prompt, target in batch:
         chat = [dict(role="user", content=prompt)]
-        prefix = tok.apply_chat_template(chat, add_generation_prompt=True, return_dict=False)
+        prefix = tok.apply_chat_template(chat, add_generation_prompt=True, return_dict=False, enable_thinking=False)
         full = tok.apply_chat_template(chat + [dict(role="assistant", content=target)],
-                                       add_generation_prompt=False, return_dict=False)
+                                       add_generation_prompt=False, return_dict=False, enable_thinking=False)
         if full[:len(prefix)] != prefix:
             raise ValueError("Assistant boundary changed")
         eos = policy.generation_config.eos_token_id

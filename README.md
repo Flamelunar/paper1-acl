@@ -30,8 +30,8 @@ bash reproduce.sh main
 bash reproduce.sh ablate
 ```
 
-- fit 训练或复用基线 6，用 TRL GRPOTrainer 训练基线 7，再依次训练世界模型 SFT 与 GRPO。基线 7 的标准入口为 baselines/Baseline7_SFT_GRPO/official.py，旧版 train.py 与 benchmark.py 仅供历史对照。
-- main 每组独立生成三次。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、P1 专用 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 our-pmm/runs/experiments/q35/eval 下，汇总到 main.csv。
+- fit 为三个劝说者分别训练基线 6、7，只有 P1 可复用 PMM_SFT。各自的检查点位于 weights/senders/{模型名}/。用 TRL GRPOTrainer 训练基线 7，再依次训练世界模型 SFT 与 GRPO。基线 7 的标准入口为 baselines/Baseline7_SFT_GRPO/official.py，旧版 train.py 与 benchmark.py 仅供历史对照。
+- main 每组独立生成三次。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、各自的 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 our-pmm/runs/experiments/q35/eval 下，汇总到 main.csv。
 - ablate 补齐 P1 和 P3 的三候选自选、Base WM、SFT WM，复用 main 的 Direct 和完整 PMM 单次结果。两个可选 GRPO 重训分支单独执行，见消融文档。
 
 仅执行世界模型相关步骤时，可以在仓库根目录分别运行以下命令。单独调用时默认使用仓库 models 目录。可用 PMM_WORLD_MODEL、PMM_PERSUADER、PMM_PERSUADEE、PMM_JUDGE 指定绝对路径。

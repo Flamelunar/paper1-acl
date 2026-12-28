@@ -12,15 +12,20 @@ evaluate_case() { wm inference "$@" --batch "${BATCH:-1}"; }
 case "${1:-check}" in
  check) if [[ -f prepare.py ]]; then python prepare.py; fi; python check.py; python verify35.py; wm audit ;;
  fit)
-   if [[ -z "${PMM_SFT:-}" ]]; then python baselines/Baseline6_SFT/train.py; fi
-   python baselines/Baseline7_SFT_GRPO/official.py
+   for sender in Qwen2.5-7B-Instruct Qwen3.5-9B Olmo-3-7B-Instruct; do
+     export PMM_PERSUADER="$PMM_MODELS/$sender"
+     if [[ "$sender" != Qwen2.5-7B-Instruct || -z "${PMM_SFT:-}" ]]; then
+       python baselines/Baseline6_SFT/train.py
+     fi
+     python baselines/Baseline7_SFT_GRPO/official.py
+   done
+   export PMM_PERSUADER="$PMM_MODELS/Qwen2.5-7B-Instruct"
    wm fit sft --run q35
    wm fit grpo --run q35 ;;
  main)
    for sender in Qwen2.5-7B-Instruct Qwen3.5-9B Olmo-3-7B-Instruct; do
      export PMM_PERSUADER="$PMM_MODELS/$sender"
-     methods=(direct cot tomap strategic ma2p)
-     if [[ "$sender" == Qwen2.5-7B-Instruct ]]; then methods+=(sft grpo); fi
+     methods=(direct cot tomap strategic ma2p sft grpo)
      for ds in ctom daily inspired; do
        for seed in 101 202 303; do
          for method in "${methods[@]}" pmm; do
