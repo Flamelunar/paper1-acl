@@ -1,7 +1,5 @@
 """Strategic-GRPO adapted to CToMPersu. Only the sender LoRA is optimized."""
 import argparse
-from contextlib import contextmanager
-import fcntl
 import json
 from pathlib import Path
 import random
@@ -15,6 +13,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE.parent))
 from common import ctom
+from common.locks import gpu_lock
 from common.ctom import direct
 
 CFG = direct.CFG
@@ -48,13 +47,6 @@ def splits():
         seen.update(backgrounds)
         datasets[split] = rows
     return datasets
-
-
-@contextmanager
-def gpu_lock():
-    with (BASE.parent / "common" / ".ctom.lock").open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
-        yield
 
 
 def sender_prompt(row, turn):

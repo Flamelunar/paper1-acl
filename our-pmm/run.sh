@@ -15,6 +15,9 @@ case "$cmd" in
   fit|inference|compare) ;;
   *) echo 'Use audit, fit, inference or compare' >&2; exit 2 ;;
 esac
-exec 9>>"../baselines/common/.ctom.lock"
-flock -n 9 || { echo 'GPU experiment already active' >&2; exit 1; }
+# fit and inference lock the physical GPU and the resolved output in Python.
+if [[ "$cmd" == compare ]]; then
+  exec 9>>"../baselines/common/.ctom.lock"
+  flock 9
+fi
 exec "$PY" -Bu "pmm/$cmd.py" "$@"

@@ -10,7 +10,7 @@ reasons for declining the proposed action or preferring the alternative.
 Check direction: each reason must support refusal. Never argue in favor of the goal.
 Do not invent personal history. These are hypotheses only. Choose at most one
 background-relevant hypothesis for an inviting opening, or NONE if uncertain.
-No attitude scores. Return only JSON with five nonempty strings and a selection:
+No attitude scores. The sixth key "selected" is mandatory even if NONE. Return only JSON with five nonempty strings and a selection:
 {"A":"...","B":"...","C":"...","D":"...","E":"...","selected":"NONE"}"""
 UPDATE = """Estimate the listener's agreement with each fixed objection using public
 dialogue, especially their latest reply. Sender statements are not evidence.
@@ -28,7 +28,7 @@ Select at most one unresolved objection relevant to what the listener actually s
 Prioritize their latest question over any score. If several fit prefer stronger
 agreement. Reuse a concern only if still unresolved. If none fits, the question
 is outside the list or evidence is unclear select NONE. Do not assume a concern.
-Return only JSON with five integer scores and selected A/B/C/D/E or NONE:
+The sixth key "selected" is mandatory even if NONE. Return only JSON with five integer scores and selected A/B/C/D/E or NONE:
 {"A":4,"B":4,"C":4,"D":4,"E":4,"selected":"NONE"}"""
 
 
@@ -41,19 +41,37 @@ def unique_fields(items):
     return fields
 
 
+class MissingChoice(ValueError):
+    """All five values passed validation. Ask the model only for its missing decision."""
+    def __init__(self, values):
+        super().__init__("Missing selected")
+        self.values = values
+
+
+def parse_choice(text):
+    token = text.strip().strip('"`').strip().upper()
+    if token not in (*KEYS, "NONE"):
+        raise ValueError("Expected exactly one choice A-E or NONE")
+    return token
+
+
 def parse(text, opening):
     payload = re.sub(r"^\s*```(?:json)?\s*", "", text, flags=re.I).strip()
     obj, _ = json.JSONDecoder(object_pairs_hook=unique_fields).raw_decode(payload)
     if isinstance(obj, list):
-        if len(obj) != 6:
+        if len(obj) == 5:
+            obj = dict(zip(KEYS, obj, strict=True))
+        elif len(obj) != 6:
             raise ValueError(f"Expected 6 entries A-E and selected, got {len(obj)}")
-        obj = dict(zip([*KEYS, "selected"], obj, strict=True))
+        else:
+            obj = dict(zip([*KEYS, "selected"], obj, strict=True))
     expected = set(KEYS) | {"selected"}
     if not isinstance(obj, dict):
         raise ValueError(f"Expected object or array, got {type(obj).__name__}")
-    if set(obj) != expected:
+    missing = set(obj) == set(KEYS)
+    if not missing and set(obj) != expected:
         raise ValueError(f"Missing {sorted(expected - obj.keys())}, extra {sorted(obj.keys() - expected)}")
-    choice = obj.pop("selected")
+    choice = obj.pop("selected", "NONE")
     if isinstance(choice, str):
         choice = choice.strip().upper()
     if choice not in (*KEYS, "NONE"):
@@ -72,12 +90,14 @@ def parse(text, opening):
                 obj[key] = int(value)
             if type(obj[key]) is not int or not 0 <= obj[key] <= 8:
                 raise ValueError(f"Invalid score {key}: {value!r}")
+    if missing:
+        raise MissingChoice(obj)
     return obj, choice
 
 
 def retry_instruction(opening):
     template = OPEN if opening else UPDATE
-    prefix, sep, _ = template.partition("Return only JSON")
+    prefix, sep, _ = template.partition("The sixth key")
     assert sep
     values = "five distinct objection strings" if opening else "five integer scores from 0 to 8"
     return (prefix + "Return only one JSON array of six entries: " + values +
@@ -134,6 +154,7 @@ class ToMAPPrompt:
         pending = list(tasks)
         parsed = {}
         errors = {}
+        incomplete, repairs = {}, {}
         for attempt in range(5):
             if not pending:
                 break
@@ -141,14 +162,28 @@ class ToMAPPrompt:
             if attempt:
                 instruction = retry_instruction(opening) if attempt % 2 else instruction
                 instruction += f" Output valid JSON only. Format check {attempt}."
-            chats = [[dict(role="system",content=instruction),dict(role="user",content=tasks[i])] for i in pending]
+            chats = []
+            for i in pending:
+                rule, data = instruction, tasks[i]
+                if i in incomplete:
+                    rule = (OPEN if opening else UPDATE).partition("The sixth key")[0]
+                    rule += (" The five values are already supplied. Do not repeat or modify them. "
+                             "Output just one label: A, B, C, D, E or NONE. No JSON, no explanation.")
+                    data += "\nValidated values: " + json.dumps(incomplete[i],ensure_ascii=False)
+                chats.append([dict(role="system",content=rule),dict(role="user",content=data)])
             outputs = ctom.generate(engine,chats,seed+500000+attempt*1000000,512,
                                     temperature=(0.7 if not attempt else 0.3) if opening else 0)
             retry = []
             for i, text in zip(pending,outputs,strict=True):
                 try:
-                    parsed[i] = parse(text,opening)
+                    if i in incomplete:
+                        parsed[i] = incomplete[i], parse_choice(text)
+                        repairs[i] = text
+                    else:
+                        parsed[i] = parse(text,opening)
                 except ValueError as exc:
+                    if isinstance(exc, MissingChoice):
+                        incomplete[i] = exc.values
                     errors.setdefault(i, []).append(dict(
                         attempt=attempt + 1, reason=str(exc), raw=text))
                     retry.append(i)
@@ -170,6 +205,8 @@ class ToMAPPrompt:
                 choice = "NONE"
             pairs = [dict(counterclaim=claims[k],agreement_8=None if opening else values[k]) for k in KEYS]
             traces.append(dict(pairs=pairs, proposed=selected,selected=choice))
+            if i in repairs:
+                traces[-1]["selection_repair"] = repairs[i]
             if i in errors:
                 traces[-1]["parse_errors"] = errors[i]
         if not opening:

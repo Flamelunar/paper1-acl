@@ -14,6 +14,7 @@ class Config:
     min_spread: float = .05
     width: int = 3
     plan: bool = True
+    wm_scenes: int = 1
 
 
 def value(p):

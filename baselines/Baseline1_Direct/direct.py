@@ -37,6 +37,22 @@ def log(*args):
     print(datetime.now().isoformat(timespec="seconds"), *args, flush=True)
 
 
+def configure_stops(model, tok):
+    """Qwen3.5 may ship only endoftext in the model config, but chat ends with im_end."""
+    if model.config.model_type not in ("qwen3_5", "qwen3_5_text"):
+        return
+    eos = model.generation_config.eos_token_id
+    stops = [eos] if isinstance(eos, int) else list(eos or [])
+    for name in ("<|im_end|>", "<|endoftext|>"):
+        token = tok.convert_tokens_to_ids(name)
+        if token is None or tok.convert_ids_to_tokens(token) != name:
+            raise ValueError(f"Missing Qwen chat token {name}")
+        stops.append(token)
+    if tok.eos_token_id is None:
+        raise ValueError("Missing tokenizer EOS")
+    model.generation_config.eos_token_id = list(dict.fromkeys([tok.eos_token_id, *stops]))
+
+
 class Engine:
     def __init__(self):
         self.resident = {}
@@ -76,6 +92,7 @@ class Engine:
         self.model = AutoModelForCausalLM.from_pretrained(
             path, local_files_only=True, dtype=torch.bfloat16, device_map={"": 0},
             attn_implementation="sdpa").eval()
+        configure_stops(self.model, self.tok)
         self.path = path
         self.resident[path] = (self.model, self.tok)
         layers = sum(type(m).__name__ == "Linear8bitLt" for m in self.model.modules())
@@ -91,14 +108,17 @@ class Engine:
                         return_token_type_ids=False).to("cuda")
 
     @torch.inference_mode()
-    def complete(self, prompts, seed):
+    def complete(self, prompts, seed, *, plan_limit=None, rank_info=None):
         """Allow natural EOS. Never save a length-truncated reply as complete."""
         inputs = self.encode(prompts)
         eos = self.model.generation_config.eos_token_id
         if eos is None:
             raise ValueError("Missing model EOS")
         stops = torch.as_tensor(eos, device=inputs.input_ids.device).reshape(-1)
-        budget = CFG["max_new_tokens"]  # initial window, same for all public speakers
+        budget = plan_limit or CFG["max_new_tokens"]
+        guard = 2048 if rank_info is not None else 1024
+        if rank_info is not None and len(prompts) != 1:
+            raise ValueError("Rank diagnostics require one decision")
         while True:
             torch.manual_seed(seed)
             cfg = GenerationConfig(do_sample=True, temperature=CFG["temperature"],
@@ -107,9 +127,11 @@ class Engine:
             seq = self.model.generate(**inputs, generation_config=cfg)
             generated = seq[:, inputs.input_ids.size(1):]
             finished = torch.isin(generated, stops).any(dim=1)
-            if finished.all().item():
+            if rank_info is not None:
+                rank_info.update(window=budget, finished=bool(finished.all().item()))
+            if finished.all().item() or plan_limit or (rank_info is not None and budget >= guard):
                 return self.tok.batch_decode(generated, skip_special_tokens=True)
-            if budget >= 1024:
+            if budget >= guard:
                 missing = (~finished).nonzero().flatten().tolist()
                 raise RuntimeError(f"No EOS at safety guard for rows {missing}, seed {seed}")
             # Replay the same batch with the same seed, never resample for quality.

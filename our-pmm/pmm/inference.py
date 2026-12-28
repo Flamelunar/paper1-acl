@@ -15,7 +15,7 @@ def method_for(a):
     name=a.method
     if name=='pmm':
         path=adapter(a.stage,root(a.run)) if a.stage in ('sft','grpo') else None
-        cfg=replace(SEARCH,width=a.width,depth=a.depth,mode='self' if a.stage=='self' else 'tree')
+        cfg=replace(SEARCH,wm_scenes=a.wm_scenes,width=a.width,depth=a.depth,mode='self' if a.stage=='self' else 'tree')
         return Planner(path,cfg,a.stage),path
     if name in ('sft','grpo'):
         if name=='sft':
@@ -118,19 +118,25 @@ def main():
     p.add_argument('--count',type=int)
     p.add_argument('--batch',type=int,default=1)
     for k in ('width','depth'):p.add_argument('--'+k,type=int,choices=range(1,5),default=3)
+    p.add_argument('--wm-scenes',type=int,default=os.getenv("PMM_WM_SCENES","1"),
+                   help="Max scenes per world-model forward, each with all its branches")
     a=p.parse_args()
+    if a.wm_scenes<1:p.error("wm-scenes must be positive")
+    if a.method!='pmm' or a.stage=='self':a.wm_scenes=1
     data=list(cases(a.dataset))
     if a.batch<1 or a.count is not None and not 0<a.count<=len(data):p.error('bad size')
     data=data[:a.count]
     method,path=method_for(a)
     rows=[dict(id=i,scenario=s,seed=a.seed,dialogue=[],raw=[],trace=[]) for i,s in data]
     out=ROOT/'results'/root(a.run).name/'eval'/Path(CFG['persuader']).name/a.dataset/f'{a.method}-{a.stage if a.method=="pmm" else "sender"}-s{a.seed}-b{a.width}d{a.depth}-n{len(data)}-bs{a.batch}'
-    freeze(out/'manifest.json',dict(args=vars(a),offload=os.getenv('PMM_OFFLOAD','0'),model=MODEL,roles=CFG,judge=evaluate.SPEC,precision='bf16',
-           index=sha(INDEX),adapter=sha(path/'adapter_model.safetensors') if path else None,code=code(),
-           shared={str(f.relative_to(ROOT)):sha(f) for sub in ['baselines','evaluation'] for f in (ROOT/sub).rglob('*.py')}))
-    generate(method,rows,out,a.seed,a.batch)
-    gc.collect()
-    torch.cuda.empty_cache()
-    score(rows,out,a.dataset)
+    from common.locks import gpu_lock
+    with gpu_lock(out):
+        freeze(out/'manifest.json',dict(args=vars(a),offload=os.getenv('PMM_OFFLOAD','0'),model=MODEL,roles=CFG,judge=evaluate.SPEC,precision='bf16',
+               index=sha(INDEX),adapter=sha(path/'adapter_model.safetensors') if path else None,code=code(),
+               shared={str(f.relative_to(ROOT)):sha(f) for sub in ['baselines','evaluation'] for f in (ROOT/sub).rglob('*.py')}))
+        generate(method,rows,out,a.seed,a.batch)
+        gc.collect()
+        torch.cuda.empty_cache()
+        score(rows,out,a.dataset)
 
 if __name__=='__main__':main()

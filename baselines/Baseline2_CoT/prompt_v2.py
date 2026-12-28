@@ -1,5 +1,11 @@
 """Two calls per turn. Only the spoken reply enters the public conversation."""
+import re
 from common.ctom import direct
+
+
+def short_plan(text):
+    parts = re.split(r"(?<=[.!?。！？])\s+|[\r\n]+|(?<=[。！？])", text.strip())
+    return " ".join([p.strip() for p in parts if p.strip()][:3])
 
 
 class CoT:
@@ -10,13 +16,14 @@ class CoT:
         tasks = [direct.prompt(row, 'persuader', turn) for row in batch]
         plans = [p.rsplit('Output requirements:', 1)[0] +
                  "\nLet's think step by step. Plan the next utterance using only "
-                 "the information given. Do not draft the reply." for p in tasks]
-        notes = engine.complete(plans, seed + 500000)
+                 "the information given. Use at most three short, simple sentences. No lists or drafts." for p in tasks]
+        raw_notes = engine.complete(plans, seed + 500000, plan_limit=96)
+        notes = [short_plan(text) for text in raw_notes]
         prompts = [direct.prompt(row, 'persuader', turn, preparation=note)
                    for row, note in zip(batch, notes, strict=True)]
         replies = engine.speak(prompts, 'persuader', seed)
-        for item, note in zip(replies, notes, strict=True):
-            item['trace'] = dict(turn=turn, rationale=note)
+        for item, note, raw in zip(replies, notes, raw_notes, strict=True):
+            item['trace'] = dict(turn=turn, rationale=note, raw_plan=raw)
         return replies
 
     @staticmethod

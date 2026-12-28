@@ -33,15 +33,17 @@ def sample(model,tok,x,budget):
     model.eval()
     pre=chat(tok,request(x,budget))
     inp=torch.tensor([pre]*GROUP,device=model.device)
+    stops=model.generation_config.eos_token_id
     cfg=GenerationConfig(max_new_tokens=budget+TAIL_CAP, do_sample=True, temperature=1.,
                          top_k=0, top_p=1., repetition_penalty=1., pad_token_id=tok.pad_token_id,
-                         eos_token_id=tok.eos_token_id, use_cache=True)
+                         eos_token_id=stops, use_cache=True)
     seq=model.generate(input_ids=inp,attention_mask=torch.ones_like(inp),generation_config=cfg)
     actions=[]
     for ids in seq[:,len(pre):].tolist():
-        done=tok.eos_token_id in ids
+        end=next((i for i,v in enumerate(ids) if v in stops),None)
+        done=end is not None
         if done:
-            ids=ids[:ids.index(tok.eos_token_id)+1]
+            ids=ids[:end+1]
         text=tok.decode(ids[:-1] if done else ids,skip_special_tokens=False,
                         clean_up_tokenization_spaces=False)
         actions.append((pre+ids,len(pre),parse_sample(tok,x,text,budget,done)))

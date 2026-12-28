@@ -65,7 +65,9 @@ def train_step(policy, tok, receiver, optimizer, batch, group_size, seed):
             raise ValueError("Assistant boundary changed")
         eos = policy.generation_config.eos_token_id
         stops = {eos} if isinstance(eos, int) else set(eos)
-        end = next(i+1 for i in range(len(prefix), len(full)) if full[i] in stops)
+        end = next((i+1 for i in range(len(prefix), len(full)) if full[i] in stops), None)
+        if end is None:
+            raise ValueError(f"Assistant EOS missing: stops={stops}, template tail={full[-3:]}")
         loss = -token_logp(policy, (torch.tensor(full[:end]), len(prefix))).mean()
         (loss / len(batch)).backward()
         losses.append(float(loss.detach()))

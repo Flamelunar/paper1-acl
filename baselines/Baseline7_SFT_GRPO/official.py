@@ -33,9 +33,14 @@ class DialogueRollout:
                   add_generation_prompt=True,return_dict=False,enable_thinking=False)
         seq=[[] for _ in prompts]
         masks=[[] for _ in prompts]
+        stops = getattr(self, "stops", (self.tok.eos_token_id,))
         for t in range(1,5):
             generated,_=trainer._generate_single_turn([pre+x for x in seq],None,{})
             for row,ids,mask,ans in zip(rows,seq,masks,generated,strict=True):
+                # TRL strips padding at tokenizer EOS only. Also handle alternate Qwen stops.
+                end = next((k for k, token in enumerate(ans) if token in stops), None)
+                if end is not None:
+                    ans = ans[:end+1]
                 ids.extend(ans)
                 mask.extend([1]*len(ans))
                 msg=self.tok.decode(ans,skip_special_tokens=True).strip()
@@ -54,7 +59,7 @@ class DialogueRollout:
                           dict(role='user',content=feedback+'\nContinue as the persuader. Return only your next utterance.')]
                     suffix=self.tok.apply_chat_template(chat,tokenize=False,enable_thinking=False,
                                add_generation_prompt=True).split('BOUNDARY',1)[1]
-                    if ids[-1]==self.tok.eos_token_id and suffix.startswith(self.tok.eos_token):
+                    if ids and ids[-1] in stops and suffix.startswith(self.tok.eos_token):
                         suffix=suffix[len(self.tok.eos_token):]
                     env=self.tok.encode(suffix,add_special_tokens=False)
                     ids.extend(env)
@@ -89,13 +94,18 @@ def main():
     tok.padding_side='left'
     rx=direct.Engine()
     rx.load(CFG['persuadee'])
-    trainer=GRPOTrainer(model=policy,args=config(),processing_class=tok,
+    args=config()
+    rollout=DialogueRollout(scenarios,rx,tok)
+    if policy.config.model_type in ("qwen3_5","qwen3_5_text"):
+        rollout.stops=policy.generation_config.eos_token_id
+        args.generation_kwargs={"eos_token_id":rollout.stops}
+    trainer=GRPOTrainer(model=policy,args=args,processing_class=tok,
             train_dataset=Dataset.from_dict(dict(prompt=list(map(str,range(500))))),
-            rollout_func=DialogueRollout(scenarios,rx,tok),reward_funcs=acceptance)
+            rollout_func=rollout,reward_funcs=acceptance)
     trainer.train(resume_from_checkpoint=True if any(OUT.glob('checkpoint-*')) else None)
     if trainer.state.global_step!=500:raise RuntimeError('Incomplete GRPO run')
     policy.save_pretrained(OUT/'final',selected_adapters=['default'],safe_serialization=True)
     freeze(OUT/'final/training.json',dict(meta,steps=500))
 
 if __name__=='__main__':
-    with core.gpu_lock():main()
+    with core.gpu_lock(OUT):main()

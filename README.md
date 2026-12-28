@@ -34,6 +34,18 @@ export PMM_MODELS="$PWD/models"
 
 **克隆后即可读取全部实验输入，无须解压或还原。** [CToMPersu](data/CToMPersu/) 包含原始划分和基线数据，[Our-PMM](data/PMM/) 包含 sft.jsonl 和 grpo.jsonl。可选命令 `bash reproduce.sh check` 用于验证测试索引、分词边界、搜索维度和 GRPO 掩码。另两个测试集直接读取仓库内 test.jsonl。设置 PMM_RAW 时转为从原始文件构建。建议使用大显存 GPU，单张 3090 无法完整运行默认 BF16 配置。
 
+## 双卡与批量预测
+
+正式训练和评测按物理 GPU UUID 和输出目录分别加锁。同一仓库的不同任务可以分卡并行，同卡或同输出目录会等待。每个进程只暴露一张卡，进程内仍为 cuda:0。原 reproduce.sh 循环保持串行，不要在两卡重复提交整份清单。下面是两条可独立运行的 Dev 命令，卡号按分配修改。
+
+```bash
+CUDA_VISIBLE_DEVICES=6 bash our-pmm/run.sh inference base --dataset dev --batch 8 --count 8 --run dev_serial --wm-scenes 1 &
+CUDA_VISIBLE_DEVICES=7 bash our-pmm/run.sh inference base --dataset dev --batch 8 --count 8 --run dev_batch --wm-scenes 8 &
+wait
+```
+
+--batch 控制同时推进的对话数。--wm-scenes 或环境变量 PMM_WM_SCENES 控制每次世界模型前向合并的场景数，默认 1。外层 8 场、宽度 3 时，设为 8 可一起计算 24 条独立候选。每场仍单独评分和保底，模拟历史严格隔离。改变批量可能改变 BF16 数值和后续生成。用不同 --run 对比 Dev 吞吐、峰值显存、有效深度、模拟回复及三层最终选句，选定后固定主实验和消融参数。运行时记录在 manifest.json，不混用不同配置的断点。
+
 ## 实验入口
 
 以下命令按需要单独执行。涉及训练或评测。默认使用本机单卡。若已有本版 3,000 场 P1 SFT，将 PMM_SFT 设为 step-001375 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。

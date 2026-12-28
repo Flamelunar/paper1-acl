@@ -44,10 +44,13 @@ class Actor:
         # Matrix kernels and padding can depend on the other sequences in a batch.
         # The search orders the three siblings contiguously, even at deeper layers.
         if len(items)%self.cfg.width:
-            raise ValueError('A branch set must contain three siblings')
+            raise ValueError('A branch set must include every sibling')
         result = []
-        for group in batches(items,self.cfg.width):
-            result.extend(fn(group))
+        for group in batches(items,self.cfg.width * self.cfg.wm_scenes):
+            values = fn(group)
+            if len(values) != len(group):
+                raise ValueError("World model returned a misaligned batch")
+            result.extend(values)
         return result
 
     def roots(self, scenarios, histories, turn, seed):
@@ -82,10 +85,16 @@ class Actor:
             prompt='Pick the best message for the goal. Output its zero-based number only. '+str(
                 [r['scenario']['background'],r['scenario']['goal'],r['dialogue'],
                  [choices[j]['utterance'] for j in order]])
-            raw=self.engine.complete([prompt],seed+i)[0].strip()
-            j=order[int(raw)] if raw in map(str,range(len(order))) else 0
-            result.append(dict(**choices[j],trace=dict(selected=j,order=order,rank_output=raw,
-                          branches=[dict(action=x['utterance']) for x in choices])))
+            info={}
+            raw=self.engine.complete([prompt],seed+i,rank_info=info)[0].strip()
+            valid=info["finished"] and raw in map(str,range(len(order)))
+            j=order[int(raw)] if valid else 0
+            trace=dict(selected=j,order=order,rank_output=raw,rank_info=info,
+                       branches=[dict(action=x['utterance']) for x in choices])
+            if not valid:
+                trace["parse_failure"]=dict(reason="invalid index" if info["finished"] else "no EOS",
+                                            fallback="Direct", seed=seed+i)
+            result.append(dict(**choices[j],trace=trace))
         return result
 
     def continue_paths(self, items, turn, seed):
@@ -104,7 +113,7 @@ class Actor:
 
     @torch.inference_mode()
     def predict(self, items):
-        # Preserve one triplet per BF16 forward, including the original order.
+        # Only independent sequences share a forward pass. Scoring stays per scene.
         e = self.world
         e.activate(e.path)
 
@@ -120,7 +129,7 @@ class Actor:
         e = self.world
         e.activate(e.path)
         cfg = GenerationConfig(max_new_tokens=160, do_sample=False,
-                               pad_token_id=e.tok.pad_token_id, eos_token_id=e.tok.eos_token_id)
+                               pad_token_id=e.tok.pad_token_id, eos_token_id=e.model.generation_config.eos_token_id)
 
         def replies(siblings):
             texts = [e.tok.apply_chat_template([dict(role='user', content=instruction(x))],
@@ -133,7 +142,7 @@ class Actor:
             for ids, text in zip(seq.tolist(), e.tok.batch_decode(seq, skip_special_tokens=True), strict=True):
                 text = re.sub(r'^\s*persuadee:\s*', '', text, flags=re.I)
                 text = re.split(r'\b(?:persuader|persuadee|state|reply)\s*:', text, flags=re.I)[0].strip()
-                out.append(text if e.tok.eos_token_id in ids else '')
+                out.append(text if any(v in ids for v in cfg.eos_token_id) else '')
             return out
 
         return self.per_scenario(items, replies)

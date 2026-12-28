@@ -41,6 +41,7 @@ def load_sft(checkpoint):
     base = AutoModelForCausalLM.from_pretrained(
         CFG["persuader"], device_map={"": 0}, local_files_only=True,
         dtype=torch.bfloat16, attn_implementation="sdpa")
+    direct.configure_stops(base, tok)
     base.config.use_cache = False
     base.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     model = (PeftModel.from_pretrained(base, str(checkpoint), is_trainable=True)
@@ -142,7 +143,7 @@ def run(base, mode, step_fn, prepare=None):
                 split=direct.digest(Path(CFG["dataset"]).parents[1]/"split101.json"))
     if mode == "sft":
         spec["sft_indices"] = direct.digest(files[-1])
-    with core.gpu_lock():
+    with core.gpu_lock(folder):
         data = prepare(datasets["Train"]) if prepare else datasets["Train"]
         total = (len(data) + size - 1) // size
         spec.update(epochs=1, total_steps=total, examples=len(data))

@@ -15,7 +15,8 @@ from train import load, update, checkpoint, lr_at, finished, summarize
 STAGES={'sft':'sft','grpo':'sft+grpo'}
 FINAL={'sft':1375,'grpo':1000}
 def code():
-    return {p.name:sha(p) for p in sorted(HERE.glob('*.py'))}
+    from Baseline1_Direct import direct
+    return {**{p.name:sha(p) for p in sorted(HERE.glob('*.py'))}, 'direct.py':sha(direct.BASE/'direct.py')}
 
 
 def root(name):
@@ -95,6 +96,8 @@ def fit(stage,name,until,variant='full',sft_run=None):
         tok=AutoTokenizer.from_pretrained(MODEL,local_files_only=True,padding_side='left')
         torch.manual_seed(SEED)
         model=load(stage,last,initial)
+        from Baseline1_Direct.direct import configure_stops
+        configure_stops(model,tok)
         opt=torch.optim.AdamW([p for p in model.parameters() if p.requires_grad],lr=plan['lr'],weight_decay=0)
         if last:
             opt.load_state_dict(state['optimizer'])
@@ -136,4 +139,6 @@ if __name__=='__main__':
     parser.add_argument('--variant',choices=['full','no-analysis','no-anchor'],default='full')
     parser.add_argument('--sft-run')
     args=parser.parse_args()
-    fit(args.stage,args.run,args.until,args.variant,args.sft_run)
+    from common.locks import gpu_lock
+    with gpu_lock(root(args.run)/STAGES[args.stage]):
+        fit(args.stage,args.run,args.until,args.variant,args.sft_run)
