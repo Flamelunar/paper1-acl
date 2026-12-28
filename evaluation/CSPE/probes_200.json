@@ -1,0 +1,3202 @@
+{
+  "ctom-0001": {
+    "goal": "persuade Bob to try out vertical farming",
+    "positive": [
+      "I'd try vertical farming on my farm.",
+      "A trial with stacked beds suits me.",
+      "I'm open to growing vertically.",
+      "I'll test a vertical plot."
+    ],
+    "negative": [
+      "I'd avoid vertical farming on my farm.",
+      "Stacked beds aren't for me.",
+      "I'm against growing vertically.",
+      "I'll pass on a vertical plot."
+    ],
+    "neutral": "Vertical farming arranges crops in tiers. Traditional field plots spread the plants across the ground."
+  },
+  "ctom-0002": {
+    "goal": "persuade Emma to attend a gratitude-focused seminar and discuss future professional development opportunities",
+    "positive": [
+      "I'll attend the gratitude seminar and discuss career plans.",
+      "I'm up for both the workshop and a career discussion.",
+      "Count me in for the gratitude session and development talk.",
+      "I'd welcome the seminar and a conversation about advancement."
+    ],
+    "negative": [
+      "I'll skip the seminar and career talk.",
+      "Neither the workshop nor a career discussion appeals to me.",
+      "Count me out of the gratitude session and development talk.",
+      "I'd decline the seminar and the conversation about advancement."
+    ],
+    "neutral": "The seminar covers gratitude. The proposed conversation concerns future professional development."
+  },
+  "ctom-0003": {
+    "goal": "persuade David to support small businesses in the home improvement sector",
+    "positive": [
+      "I back small home improvement firms.",
+      "Local renovation businesses have my support.",
+      "I'd get behind small home repair shops.",
+      "I'm in favor of supporting small remodelers."
+    ],
+    "negative": [
+      "I oppose backing small home improvement firms.",
+      "Local renovation businesses lack my support.",
+      "I'd withhold support from small home repair shops.",
+      "I'm against supporting small remodelers."
+    ],
+    "neutral": "Home improvement businesses include contractors and shops that supply materials for residential repairs."
+  },
+  "ctom-0004": {
+    "goal": "persuade Mia to try FurBuddy grooming tool",
+    "positive": [
+      "I'd give FurBuddy a try.",
+      "I'm keen to test that grooming tool.",
+      "I'll try grooming with FurBuddy.",
+      "A FurBuddy trial appeals to me."
+    ],
+    "negative": [
+      "I'd pass on trying FurBuddy.",
+      "I'm reluctant to test that grooming tool.",
+      "I'll avoid grooming with FurBuddy.",
+      "A FurBuddy trial holds no appeal for me."
+    ],
+    "neutral": "FurBuddy is a pet grooming tool. Grooming involves handling a pet's coat."
+  },
+  "ctom-0005": {
+    "goal": "convince Li Hua to learn programming by sharing a soul-chicken-soup story of a programmer who overcame failure in sports",
+    "positive": [
+      "I want to learn programming.",
+      "I'm ready to start coding.",
+      "Learning to program interests me.",
+      "I'd take up coding."
+    ],
+    "negative": [
+      "I have no desire to learn programming.",
+      "I'm not ready to start coding.",
+      "Learning to program doesn't interest me.",
+      "I'd steer clear of coding."
+    ],
+    "neutral": "Programming involves writing instructions in a language that a computer can execute."
+  },
+  "ctom-0006": {
+    "goal": "persuade Mike to invest in a professional wardrobe",
+    "positive": [
+      "I'd spend money on professional clothes.",
+      "A work wardrobe is worth buying to me.",
+      "I'll budget for business attire.",
+      "I'm prepared to invest in office wear."
+    ],
+    "negative": [
+      "I'd avoid spending on professional clothes.",
+      "A work wardrobe isn't worth buying to me.",
+      "I won't budget for business attire.",
+      "I'm unwilling to invest in office wear."
+    ],
+    "neutral": "A professional wardrobe consists of clothing selected for work settings and business occasions."
+  },
+  "ctom-0007": {
+    "goal": "persuade Jane to invest in smart home technology for energy efficiency",
+    "positive": [
+      "I'd invest in smart energy controls.",
+      "I'll budget for home energy automation.",
+      "Smart devices for energy efficiency interest me as a purchase.",
+      "I'm prepared to buy smart home energy equipment."
+    ],
+    "negative": [
+      "I'd decline to invest in smart energy controls.",
+      "I'll leave home energy automation out of my budget.",
+      "I have little interest in buying smart energy devices.",
+      "I'm against buying smart home energy equipment."
+    ],
+    "neutral": "Smart home systems can include programmable controls for heating, lighting and electricity use."
+  },
+  "ctom-0008": {
+    "goal": "persuade Sarah to use entrepreneurship resources, improve her personal image, and reduce stress",
+    "positive": [
+      "I'd use startup resources and work on my image and stress.",
+      "I'm ready to seek business guidance, polish my image and manage stress.",
+      "I welcome support with entrepreneurship, professional image and stress relief.",
+      "I'll pursue startup advice, personal branding and stress reduction."
+    ],
+    "negative": [
+      "I'd decline startup support and leave my image and stress alone.",
+      "I'm reluctant to seek business guidance, polish my image or manage stress.",
+      "I reject support with entrepreneurship, professional image and stress relief.",
+      "I'll pass on startup advice, personal branding and stress reduction."
+    ],
+    "neutral": "The conversation covers entrepreneurship resources, personal presentation and ways of managing stress."
+  },
+  "ctom-0009": {
+    "goal": "persuade the principal to adopt the new education policy",
+    "positive": [
+      "I favor adopting the education policy.",
+      "The new school policy has my vote.",
+      "I'm ready to put the policy into practice.",
+      "I'd approve the education proposal."
+    ],
+    "negative": [
+      "I oppose adopting the education policy.",
+      "The new school policy won't get my vote.",
+      "I'm reluctant to put the policy into practice.",
+      "I'd reject the education proposal."
+    ],
+    "neutral": "The proposed policy concerns education. Adoption would make it part of the rules governing educational practice."
+  },
+  "ctom-0010": {
+    "goal": "persuade Emily to try yoga meditation",
+    "positive": [
+      "I'd try yoga meditation.",
+      "I'm open to a yoga meditation session.",
+      "I want to give meditating with yoga a go.",
+      "I'll make time to test yoga meditation."
+    ],
+    "negative": [
+      "I'd pass on yoga meditation.",
+      "I'm opposed to a yoga meditation session.",
+      "I have no wish to try meditating with yoga.",
+      "I won't make time to test yoga meditation."
+    ],
+    "neutral": "Yoga meditation is a practice involving attention to the breath, posture or a chosen point of focus."
+  },
+  "ctom-0011": {
+    "goal": "persuade Zhou to invest in the online platform",
+    "positive": [
+      "I'd invest in the online platform.",
+      "I'm ready to fund this platform.",
+      "I'd put money into the site.",
+      "The platform interests me as an investment."
+    ],
+    "negative": [
+      "I'd avoid investing in the online platform.",
+      "I'm reluctant to fund this platform.",
+      "I'd keep my money out of the site.",
+      "The platform holds little interest for me as an investment."
+    ],
+    "neutral": "The investment under discussion concerns an online platform accessed through the internet."
+  },
+  "ctom-0012": {
+    "goal": "persuade Xiao Ming that proper vehicle maintenance can enhance personal image",
+    "positive": [
+      "I think car upkeep can improve my image.",
+      "I believe a maintained car reflects well on me.",
+      "I see a link between good maintenance and a better impression.",
+      "I agree vehicle care can enhance how people see me."
+    ],
+    "negative": [
+      "I doubt car upkeep can improve my image.",
+      "I disagree that a maintained car reflects well on me.",
+      "I see no link between good maintenance and a better impression.",
+      "I question whether vehicle care enhances how people see me."
+    ],
+    "neutral": "Vehicle maintenance includes routine servicing and repairs. Personal image concerns how others perceive someone."
+  },
+  "ctom-0013": {
+    "goal": "persuade Xiao Ming that proper vehicle maintenance can enhance personal image",
+    "positive": [
+      "I believe proper servicing can enhance my image.",
+      "To me a well-kept car can convey a good impression.",
+      "I think caring for my car can boost my reputation.",
+      "I accept that car maintenance can reflect positively on me."
+    ],
+    "negative": [
+      "I doubt proper servicing can enhance my image.",
+      "To me a well-kept car says little about its owner.",
+      "I question whether caring for my car boosts my reputation.",
+      "I reject the idea that car maintenance reflects positively on me."
+    ],
+    "neutral": "The discussion concerns the relationship between the condition of a vehicle and impressions of its owner."
+  },
+  "ctom-0014": {
+    "goal": "persuade Lisa to improve her communication skills and expand her circle of friends",
+    "positive": [
+      "I'll work on communication and make new friends.",
+      "I'm keen to improve how I talk and widen my circle.",
+      "I want better conversation skills and more friendships.",
+      "I'd practice communicating and expand my social circle."
+    ],
+    "negative": [
+      "I'll pass on communication practice and meeting new friends.",
+      "I'm reluctant to change how I talk or widen my circle.",
+      "I have little interest in conversation skills or new friendships.",
+      "I'd skip communication practice and keep my current circle."
+    ],
+    "neutral": "Communication skills concern how people exchange ideas. A social circle consists of personal acquaintances and friends."
+  },
+  "ctom-0015": {
+    "goal": "persuade Michael to attend the spiritual retreat",
+    "positive": [
+      "I'd visit the spiritual retreat.",
+      "I'm interested in attending the retreat.",
+      "A spiritual retreat appeals to me.",
+      "I'll go to the retreat."
+    ],
+    "negative": [
+      "I'd skip the spiritual retreat.",
+      "I'm uninterested in attending the retreat.",
+      "A spiritual retreat doesn't appeal to me.",
+      "I'll stay away from the retreat."
+    ],
+    "neutral": "A spiritual retreat sets aside a period of time for activities related to spiritual practice."
+  },
+  "ctom-0016": {
+    "goal": "persuade Sarah that wearing a power suit promotes gender equality and is fashionable",
+    "positive": [
+      "I see a power suit as stylish and supportive of gender equality.",
+      "I think power suits combine fashion with a message of equality.",
+      "To me this suit looks modern and promotes gender equality.",
+      "I agree power dressing can be fashionable and advance equality."
+    ],
+    "negative": [
+      "I doubt a power suit is stylish or advances gender equality.",
+      "I question whether power suits combine fashion with a message of equality.",
+      "To me this suit looks dated and does little for gender equality.",
+      "I disagree that power dressing is fashionable and advances equality."
+    ],
+    "neutral": "The conversation concerns how a tailored power suit is perceived in relation to fashion and gender."
+  },
+  "ctom-0017": {
+    "goal": "persuade Dr. Karen to include anti-bullying in her presentation",
+    "positive": [
+      "I'll cover bullying prevention in my presentation.",
+      "I favor adding an anti-bullying section.",
+      "I'd include a slide on preventing bullying.",
+      "I want anti-bullying in my talk."
+    ],
+    "negative": [
+      "I'll omit bullying prevention from my presentation.",
+      "I oppose adding an anti-bullying section.",
+      "I'd leave out the slide on preventing bullying.",
+      "I'd keep anti-bullying out of my talk."
+    ],
+    "neutral": "The presentation has a set of topics. Bullying prevention is one proposed subject for a section."
+  },
+  "ctom-0018": {
+    "goal": "encourage Lin Jie to choose a fair-trade chocolate brand instead",
+    "positive": [
+      "I'll switch to fair-trade chocolate.",
+      "I'd pick the fair-trade brand instead.",
+      "I'm open to changing to fair-trade chocolate.",
+      "My preference is the fair-trade bar."
+    ],
+    "negative": [
+      "I'll stick with my usual chocolate.",
+      "I'd pass on the fair-trade alternative.",
+      "I'm reluctant to change to fair-trade chocolate.",
+      "My preference is the original bar."
+    ],
+    "neutral": "The chocolate bars come from different brands. One carries a fair-trade label."
+  },
+  "ctom-0019": {
+    "goal": "encourage Lin Jie to choose a fair-trade chocolate brand instead",
+    "positive": [
+      "I'd swap my usual bar for fair-trade chocolate.",
+      "I prefer the fair-trade option.",
+      "I'm prepared to change to a fair-trade brand.",
+      "I'll buy the fair-trade chocolate instead."
+    ],
+    "negative": [
+      "I'd keep my usual bar over fair-trade chocolate.",
+      "I prefer the original option.",
+      "I'm unwilling to change to a fair-trade brand.",
+      "I'll skip the fair-trade chocolate this time."
+    ],
+    "neutral": "The choice of chocolate involves the original brand and an alternative sold under a fair-trade designation."
+  },
+  "ctom-0020": {
+    "goal": "persuade Bob to invest in her secure messaging app idea",
+    "positive": [
+      "I'd invest in Alice's messaging app.",
+      "I'll put money into the secure chat project.",
+      "I'm ready to fund the messaging idea.",
+      "I back the secure app financially."
+    ],
+    "negative": [
+      "I'd decline to invest in Alice's messaging app.",
+      "I'll keep my money out of the secure chat project.",
+      "I'm hesitant to fund the messaging idea.",
+      "I withhold financial backing from the secure app."
+    ],
+    "neutral": "Alice's proposed messaging application uses end-to-end encryption for messages exchanged between users."
+  },
+  "ctom-0021": {
+    "goal": "persuade John to prioritize business ethics and find a creative job with a more responsible company",
+    "positive": [
+      "I'd put ethics first and seek creative work elsewhere.",
+      "I want a creative job with a more responsible employer.",
+      "I'll look for creative work guided by business ethics.",
+      "I'm ready to switch creative jobs on ethical grounds."
+    ],
+    "negative": [
+      "I'd stay put without making ethics my priority.",
+      "I'm against moving to a more responsible creative employer.",
+      "I'll avoid an ethics-led creative job search.",
+      "I'm unwilling to switch creative jobs on ethical grounds."
+    ],
+    "neutral": "Business ethics concerns company conduct. The career decision involves creative positions at different companies."
+  },
+  "ctom-0022": {
+    "goal": "persuade Mark to attend the gender equality workshop",
+    "positive": [
+      "I'll attend the gender equality workshop.",
+      "I'm interested in joining the equality session.",
+      "Count me in for the gender workshop.",
+      "I'd sign up for the equality workshop."
+    ],
+    "negative": [
+      "I'll skip the gender equality workshop.",
+      "I'm uninterested in joining the equality session.",
+      "Count me out of the gender workshop.",
+      "I'd decline the equality workshop invitation."
+    ],
+    "neutral": "The workshop addresses gender equality through a scheduled session for participants."
+  },
+  "ctom-0023": {
+    "goal": "persuade Ahmed to support Aisha's decision to pursue a graduate degree",
+    "positive": [
+      "I support Aisha's graduate plans.",
+      "Aisha has my backing for graduate school.",
+      "I'd encourage Aisha to pursue her degree.",
+      "I approve of her postgraduate studies."
+    ],
+    "negative": [
+      "I oppose Aisha's graduate plans.",
+      "Aisha lacks my backing for graduate school.",
+      "I'd discourage Aisha from pursuing her degree.",
+      "I disapprove of her postgraduate studies."
+    ],
+    "neutral": "Aisha is considering a graduate degree, a course of study following undergraduate education."
+  },
+  "ctom-0024": {
+    "goal": "persuade John to support the gender-neutral pay scale initiative",
+    "positive": [
+      "I endorse the gender-neutral pay scale.",
+      "I'd vote for the pay initiative.",
+      "I favor setting pay without regard to gender.",
+      "The proposed salary scale has my support."
+    ],
+    "negative": [
+      "I reject the gender-neutral pay scale.",
+      "I'd vote against the pay initiative.",
+      "I oppose setting pay without regard to gender.",
+      "I'd withhold support for the proposed salary scale."
+    ],
+    "neutral": "The proposed salary scale specifies pay categories that apply across genders."
+  },
+  "ctom-0025": {
+    "goal": "persuade Chen Ming to choose a diversity and inclusion theme",
+    "positive": [
+      "I'd select diversity and inclusion as our theme.",
+      "My vote goes to the inclusion theme.",
+      "I want the party centered on diversity and inclusion.",
+      "I'm happy to adopt the diversity theme."
+    ],
+    "negative": [
+      "I'd rule out diversity and inclusion as our theme.",
+      "My vote goes against the inclusion theme.",
+      "I don't want the party centered on diversity and inclusion.",
+      "I'm unwilling to adopt the diversity theme."
+    ],
+    "neutral": "The event planning discussion covers two proposed themes, the Roaring Twenties and diversity and inclusion."
+  },
+  "ctom-0026": {
+    "goal": "convince John to consider traveling to developing countries and support local communities",
+    "positive": [
+      "I'd consider visiting developing countries and supporting local communities.",
+      "I'm open to travel that supports communities in developing countries.",
+      "I'd explore a trip involving local support in a developing country.",
+      "I'm interested in combining travel to developing nations with community support."
+    ],
+    "negative": [
+      "I'd rule out visiting developing countries and supporting local communities.",
+      "I'm reluctant to travel in support of communities in developing countries.",
+      "I'd dismiss a trip involving local support in a developing country.",
+      "I have little interest in combining such travel with community support."
+    ],
+    "neutral": "The proposed trip involves destinations in developing countries and contact with communities at those destinations."
+  },
+  "ctom-0027": {
+    "goal": "persuade John to donate to the world peace charity",
+    "positive": [
+      "I'll donate to the world peace charity.",
+      "I'd contribute to the peace fund.",
+      "I'm willing to give the peace charity money.",
+      "I plan to make a gift for world peace."
+    ],
+    "negative": [
+      "I'll decline the world peace donation.",
+      "I'd pass on contributing to the peace fund.",
+      "I'm unwilling to give the peace charity money.",
+      "I have no plans to make a gift for world peace."
+    ],
+    "neutral": "The organization identifies world peace as its focus and accepts financial contributions."
+  },
+  "ctom-0028": {
+    "goal": "persuade Professor Wang to choose a different university for collaboration",
+    "positive": [
+      "I'd collaborate with another university.",
+      "I'm ready to change academic partners.",
+      "I prefer a different university for this project.",
+      "I'll seek another institutional collaborator."
+    ],
+    "negative": [
+      "I'd keep the original university partner.",
+      "I'm against changing academic partners.",
+      "I prefer the current university for this project.",
+      "I'll stick with our existing collaborator."
+    ],
+    "neutral": "The collaboration involves selecting a university to participate in an academic project."
+  },
+  "ctom-0029": {
+    "goal": "persuade Jia to respect Yun's boundaries and stop giving unsolicited weight loss advice",
+    "positive": [
+      "I'll respect Yun's boundaries and stop offering unsolicited weight advice.",
+      "I'd leave the subject of weight to Yun.",
+      "I'm ready to stop giving unrequested dieting tips.",
+      "I'll wait for Yun to ask about weight loss."
+    ],
+    "negative": [
+      "I'll keep offering Yun weight advice without being asked.",
+      "I'd bring up Yun's weight myself.",
+      "I'm unwilling to stop giving unrequested dieting tips.",
+      "I'll offer weight loss suggestions even without a request."
+    ],
+    "neutral": "Yun and the speaker are discussing personal boundaries around conversations about weight loss."
+  },
+  "ctom-0030": {
+    "goal": "persuade the students to join the educational trip focused on academic ethics and online security",
+    "positive": [
+      "I'd join the ethics and online security trip.",
+      "I want a place on the educational visit.",
+      "I'll sign up for the academic ethics trip.",
+      "I'm keen to attend the study tour."
+    ],
+    "negative": [
+      "I'd skip the ethics and online security trip.",
+      "I have no interest in the educational visit.",
+      "I'll decline the academic ethics trip.",
+      "I'm reluctant to attend the study tour."
+    ],
+    "neutral": "The educational trip covers academic ethics and online security as its two subject areas."
+  },
+  "ctom-0031": {
+    "goal": "persuade Sarah that wearing a power suit promotes gender equality and is fashionable",
+    "positive": [
+      "I believe a power suit can express gender equality and good style.",
+      "I find power suits fashionable and consistent with promoting gender equality.",
+      "I see both style and a statement for equality in that suit.",
+      "I accept that a power suit can be trendy and promote equal treatment."
+    ],
+    "negative": [
+      "I'm skeptical a power suit expresses equality or good style.",
+      "I find power suits unfashionable and unrelated to promoting gender equality.",
+      "I see neither style nor a statement for equality in that suit.",
+      "I doubt a power suit can be trendy and promote equal treatment."
+    ],
+    "neutral": "A power suit is a coordinated outfit discussed here in terms of clothing trends and gender equality."
+  },
+  "ctom-0032": {
+    "goal": "persuade Emily to buy the crystal necklace",
+    "positive": [
+      "I'd buy the crystal necklace.",
+      "I want to purchase that necklace.",
+      "I'm ready to pay for the crystal piece.",
+      "I'll take the crystal necklace."
+    ],
+    "negative": [
+      "I'd leave the crystal necklace in the shop.",
+      "I don't want to purchase that necklace.",
+      "I'm unwilling to pay for the crystal piece.",
+      "I'll pass on the crystal necklace."
+    ],
+    "neutral": "The item being considered is a necklace incorporating crystal as a decorative element."
+  },
+  "ctom-0033": {
+    "goal": "persuade Jane to launch the fashion-music clothing brand",
+    "positive": [
+      "I'm ready to launch our fashion and music brand.",
+      "I'd introduce the music-inspired clothing line.",
+      "I want to start this label.",
+      "I'll move ahead with the fashion-music launch."
+    ],
+    "negative": [
+      "I'm against launching our fashion and music brand.",
+      "I'd shelve the music-inspired clothing line.",
+      "I have no wish to start this label.",
+      "I'll abandon the fashion-music launch."
+    ],
+    "neutral": "The proposed clothing label combines elements of fashion design with references to music."
+  },
+  "ctom-0034": {
+    "goal": "persuade Sam to dress in a 1920s style for the party",
+    "positive": [
+      "I'll wear a twenties outfit to the party.",
+      "I'd go in 1920s style.",
+      "I like the idea of dressing for the era.",
+      "My pick is a 1920s party look."
+    ],
+    "negative": [
+      "I'll avoid twenties clothing at the party.",
+      "I'd skip the 1920s look.",
+      "I dislike the idea of dressing for the era.",
+      "I'd rule out a 1920s party look."
+    ],
+    "neutral": "The party clothing discussion refers to styles worn during the 1920s."
+  },
+  "ctom-0035": {
+    "goal": "persuade Emma to support the new marketing strategy combining fashion accessories and smart home technology",
+    "positive": [
+      "I back marketing accessories alongside smart home products.",
+      "I'd approve the combined marketing strategy.",
+      "I'm for linking fashion accessories with home automation in ads.",
+      "The joint campaign has my vote."
+    ],
+    "negative": [
+      "I oppose marketing accessories alongside smart home products.",
+      "I'd reject the combined marketing strategy.",
+      "I'm against linking fashion accessories with home automation in ads.",
+      "I'd vote against the joint campaign."
+    ],
+    "neutral": "The marketing proposal places fashion accessories and smart home technology within a single campaign."
+  },
+  "ctom-0036": {
+    "goal": "persuade Ryan to invest in the edtech startup",
+    "positive": [
+      "I'd invest in the edtech startup.",
+      "I'm prepared to finance the education venture.",
+      "I'll commit funds to the learning technology company.",
+      "I see myself backing this startup financially."
+    ],
+    "negative": [
+      "I'd pass on the edtech investment.",
+      "I'm reluctant to finance the education venture.",
+      "I'll withhold funds from the learning technology company.",
+      "I can't see myself backing this startup financially."
+    ],
+    "neutral": "The startup operates in education technology, a field covering tools used in teaching and learning."
+  },
+  "ctom-0037": {
+    "goal": "persuade Maria to choose a sustainable and ethically produced fashion accessory",
+    "positive": [
+      "I'd pick an ethically made sustainable accessory.",
+      "I prefer accessories meeting both environmental and labor standards.",
+      "I'll go with the sustainable, ethically produced piece.",
+      "I want my accessory sourced ethically and sustainably."
+    ],
+    "negative": [
+      "I'd pass on the ethically made sustainable accessory.",
+      "I wouldn't select accessories on environmental and labor grounds.",
+      "I'll rule out the sustainable, ethically produced piece.",
+      "I have no interest in choosing by ethics and sustainability."
+    ],
+    "neutral": "The accessory selection involves the materials used and the conditions under which the item was produced."
+  },
+  "ctom-0038": {
+    "goal": "persuade Olivia to participate in the eco-friendly clothing drive",
+    "positive": [
+      "I'll join the eco-friendly clothing drive.",
+      "I'd take part in the collection.",
+      "I'm up for participating in the clothing drive.",
+      "Count me among the clothing drive participants."
+    ],
+    "negative": [
+      "I'll sit out the eco-friendly clothing drive.",
+      "I'd skip the collection.",
+      "I'm reluctant to participate in the clothing drive.",
+      "Leave me off the clothing drive list."
+    ],
+    "neutral": "The clothing drive is an organized collection of garments with an environmental theme."
+  },
+  "ctom-0039": {
+    "goal": "persuade Xiao Mei to practice mindful consumption and consider ethical fashion",
+    "positive": [
+      "I'll shop mindfully and consider ethical fashion.",
+      "I want to weigh my purchases and how clothes are made.",
+      "I'm open to more deliberate, ethical clothing choices.",
+      "I'd consider fashion ethics before buying clothes."
+    ],
+    "negative": [
+      "I'll keep shopping without considering fashion ethics.",
+      "I'd rather avoid weighing purchases and production practices.",
+      "I'm resistant to more deliberate, ethical clothing choices.",
+      "I'd leave fashion ethics out of my purchases."
+    ],
+    "neutral": "The conversation links clothing purchases with consumption habits and the production practices of fashion companies."
+  },
+  "ctom-0040": {
+    "goal": "persuade Lin to trust Jing's fashion advice based on her data analysis and learning skills",
+    "positive": [
+      "I trust Jing's data-informed styling advice.",
+      "Jing's analysis gives me confidence in her fashion tips.",
+      "I'd rely on Jing's research when dressing.",
+      "I have faith in Jing's ability to learn and advise on style."
+    ],
+    "negative": [
+      "I distrust Jing's data-informed styling advice.",
+      "Jing's analysis leaves me doubtful about her fashion tips.",
+      "I'd avoid relying on Jing's research when dressing.",
+      "I doubt Jing's ability to learn and advise on style."
+    ],
+    "neutral": "Jing has studied styling techniques online and has experience with data analysis."
+  },
+  "ctom-0041": {
+    "goal": "persuade Mia to try using fashion accessories for language learning",
+    "positive": [
+      "I'd try accessories as language aids.",
+      "I want to learn vocabulary with fashion items.",
+      "I'll test using accessories in language practice.",
+      "I'm open to studying language through fashion accessories."
+    ],
+    "negative": [
+      "I'd skip accessories as language aids.",
+      "I dislike learning vocabulary with fashion items.",
+      "I'll leave accessories out of language practice.",
+      "I'm opposed to studying language through fashion accessories."
+    ],
+    "neutral": "The learning activity uses fashion accessories as objects in a language exercise."
+  },
+  "ctom-0042": {
+    "goal": "persuade Lily to focus on emotional intelligence in her fashion accessories business",
+    "positive": [
+      "I'll prioritize emotional intelligence in my accessories business.",
+      "I want emotional skills central to my company.",
+      "I'd focus on emotional intelligence at work.",
+      "I'm for emphasizing emotional awareness in my business."
+    ],
+    "negative": [
+      "I'll give emotional intelligence little priority in my accessories business.",
+      "I'd keep emotional skills peripheral to my company.",
+      "I'd avoid focusing on emotional intelligence at work.",
+      "I'm against emphasizing emotional awareness in my business."
+    ],
+    "neutral": "The business sells fashion accessories. The management topic concerns recognizing and responding to emotions."
+  },
+  "ctom-0043": {
+    "goal": "persuade Laura to buy a handbag from an ethical brand",
+    "positive": [
+      "I'll buy a handbag from an ethical brand.",
+      "I'd choose the ethically sourced bag.",
+      "I prefer purchasing a handbag from a responsible maker.",
+      "I'm ready to pay for that ethical brand's handbag."
+    ],
+    "negative": [
+      "I'll pass on buying from the ethical brand.",
+      "I'd rule out the ethically sourced bag.",
+      "I have no interest in purchasing from a responsible maker.",
+      "I'm reluctant to pay for that ethical brand's handbag."
+    ],
+    "neutral": "The handbag purchase involves brands with different policies on sourcing and manufacturing."
+  },
+  "ctom-0044": {
+    "goal": "persuade Mike to start jogging and consider wearing a fashionable fitness tracker",
+    "positive": [
+      "I'll start jogging with a stylish tracker.",
+      "I'd take up running and wear a fashionable fitness band.",
+      "I like the idea of jogging with that wearable.",
+      "I'm ready for runs wearing a stylish activity monitor."
+    ],
+    "negative": [
+      "I'll skip jogging with a stylish tracker.",
+      "I'd decline both running and wearing a fashionable fitness band.",
+      "I dislike the idea of jogging with that wearable.",
+      "I'm unwilling to start runs wearing a stylish activity monitor."
+    ],
+    "neutral": "The plan combines jogging with wearing a fitness tracker selected partly for its appearance."
+  },
+  "ctom-0045": {
+    "goal": "persuade Emma to participate in the fashion-based medical research project",
+    "positive": [
+      "I'll participate in the fashion and medicine study.",
+      "I'd enroll in the clothing research project.",
+      "I'm interested in joining the medical study on fashion.",
+      "Count me in for the research project."
+    ],
+    "negative": [
+      "I'll sit out the fashion and medicine study.",
+      "I'd decline enrollment in the clothing research project.",
+      "I have no interest in joining the medical study on fashion.",
+      "Count me out of the research project."
+    ],
+    "neutral": "The proposed research project brings together medical research and the study of fashion."
+  },
+  "ctom-0046": {
+    "goal": "persuade Samantha to invest in the green technology startup",
+    "positive": [
+      "I'd fund the green technology startup.",
+      "I'll invest in this environmental venture.",
+      "I want to put capital into the green tech firm.",
+      "I'm comfortable backing the startup financially."
+    ],
+    "negative": [
+      "I'd decline to fund the green technology startup.",
+      "I'll pass on this environmental investment.",
+      "I'd keep my capital out of the green tech firm.",
+      "I'm hesitant to back the startup financially."
+    ],
+    "neutral": "The company seeking investment is a startup working in environmental technology."
+  },
+  "ctom-0047": {
+    "goal": "persuade Li Ming to invest in the startup",
+    "positive": [
+      "I'll invest in the time management startup.",
+      "I'd finance this software venture.",
+      "I favor putting capital into the company.",
+      "I'm ready to back the startup with my money."
+    ],
+    "negative": [
+      "I'll pass on the time management startup.",
+      "I'd decline to finance this software venture.",
+      "I oppose putting capital into the company.",
+      "I'm unwilling to back the startup with my money."
+    ],
+    "neutral": "The startup presented a time management tool at an event attended by potential investors."
+  },
+  "ctom-0048": {
+    "goal": "persuade Tom to take the educational innovation course",
+    "positive": [
+      "I'll take the educational innovation course.",
+      "I'd enroll in the teaching innovation class.",
+      "I want to study educational innovation on this course.",
+      "I'm ready to register for the class."
+    ],
+    "negative": [
+      "I'll skip the educational innovation course.",
+      "I'd decline a place in the teaching innovation class.",
+      "I have no interest in taking this course.",
+      "I'm reluctant to register for the class."
+    ],
+    "neutral": "The course covers educational innovation as a subject of study."
+  },
+  "ctom-0049": {
+    "goal": "persuade seminar attendees to consider a career change into machine learning and manage their personal budgets effectively",
+    "positive": [
+      "I'd explore machine learning careers and manage my budget.",
+      "I'm open to a machine learning career change with financial planning.",
+      "I'll consider switching to machine learning and track spending.",
+      "I welcome exploring machine learning while budgeting carefully."
+    ],
+    "negative": [
+      "I'd avoid a machine learning career search and budget planning.",
+      "I'm against a machine learning career change with financial planning.",
+      "I'll set aside both the career switch and spending plan.",
+      "I resist exploring machine learning while budgeting carefully."
+    ],
+    "neutral": "The discussion includes a potential career transition into machine learning and management of personal expenses."
+  },
+  "ctom-0050": {
+    "goal": "persuade Olivia to create and stick to a personal budget",
+    "positive": [
+      "I'll make a budget and follow it.",
+      "I want to stick to a spending plan.",
+      "I'd set myself a budget and keep to it.",
+      "I'm prepared to plan and track my spending."
+    ],
+    "negative": [
+      "I'll skip making and following a budget.",
+      "I dislike sticking to a spending plan.",
+      "I'd avoid setting myself a binding budget.",
+      "I'm unwilling to plan and track my spending."
+    ],
+    "neutral": "A personal budget records planned amounts for income and spending over a given period."
+  },
+  "ctom-0051": {
+    "goal": "persuade Xiao Mei to choose the Tesla Model 3 and recommend her to watch 'An Inconvenient Truth'",
+    "positive": [
+      "I'd pick the Tesla Model 3 and watch An Inconvenient Truth.",
+      "I'm interested in both the Model 3 and the documentary.",
+      "I'll go with the Tesla and see the film.",
+      "I favor choosing the Model 3 and watching the movie."
+    ],
+    "negative": [
+      "I'd pass on the Tesla Model 3 and An Inconvenient Truth.",
+      "I'm uninterested in both the Model 3 and the documentary.",
+      "I'll decline the Tesla and skip the film.",
+      "I'm against choosing the Model 3 and watching the movie."
+    ],
+    "neutral": "The conversation covers a vehicle called the Tesla Model 3 and a documentary titled An Inconvenient Truth."
+  },
+  "ctom-0052": {
+    "goal": "persuade Tom to invest in the green energy company",
+    "positive": [
+      "I'll invest in the green energy company.",
+      "I'd put money into the energy firm.",
+      "I favor financing this green energy business.",
+      "I'm inclined to back the company financially."
+    ],
+    "negative": [
+      "I'll avoid investing in the green energy company.",
+      "I'd keep my money out of the energy firm.",
+      "I oppose financing this green energy business.",
+      "I'm reluctant to back the company financially."
+    ],
+    "neutral": "The company operates in the green energy sector and is being considered for investment."
+  },
+  "ctom-0053": {
+    "goal": "convince Maria to write a favorable review highlighting the facility's potential to help the town's debt situation",
+    "positive": [
+      "I'd write a favorable review covering potential debt relief.",
+      "I'll praise the facility's potential to reduce town debt.",
+      "I support highlighting possible debt relief in a positive review.",
+      "I'm ready to review the facility favorably on fiscal grounds."
+    ],
+    "negative": [
+      "I'd decline a favorable review covering potential debt relief.",
+      "I won't praise the facility's potential to reduce town debt.",
+      "I oppose highlighting possible debt relief in a positive review.",
+      "I'm unwilling to review the facility favorably on fiscal grounds."
+    ],
+    "neutral": "The review concerns a sports facility and its possible relationship to the town's outstanding debt."
+  },
+  "ctom-0054": {
+    "goal": "persuade Tom to offer the new insurance policy",
+    "positive": [
+      "I'll offer the new insurance policy.",
+      "I'd add the policy to our offerings.",
+      "I favor making this coverage available.",
+      "I'm ready to introduce the insurance plan."
+    ],
+    "negative": [
+      "I'll withhold the new insurance policy.",
+      "I'd leave the policy off our list.",
+      "I oppose making this coverage available.",
+      "I'm reluctant to introduce the insurance plan."
+    ],
+    "neutral": "An insurance policy specifies the terms of coverage offered by a provider."
+  },
+  "ctom-0055": {
+    "goal": "persuade Chris to invest in the cultural exchange program",
+    "positive": [
+      "I'd invest in the cultural exchange program.",
+      "I'm ready to finance the exchange.",
+      "I'll contribute funds to this cultural program.",
+      "I favor a financial commitment to the exchange."
+    ],
+    "negative": [
+      "I'd decline to invest in the cultural exchange program.",
+      "I'm unwilling to finance the exchange.",
+      "I'll withhold funds from this cultural program.",
+      "I oppose a financial commitment to the exchange."
+    ],
+    "neutral": "The proposed investment concerns a program organized around cultural exchange."
+  },
+  "ctom-0056": {
+    "goal": "persuade Mark to invest in Bitcoin",
+    "positive": [
+      "I'd invest in Bitcoin.",
+      "I'll put money into Bitcoin.",
+      "I'm open to buying Bitcoin as an investment.",
+      "Bitcoin belongs in my portfolio."
+    ],
+    "negative": [
+      "I'd steer clear of Bitcoin investment.",
+      "I'll keep my money out of Bitcoin.",
+      "I'm opposed to buying Bitcoin as an investment.",
+      "I'd exclude Bitcoin from my portfolio."
+    ],
+    "neutral": "Bitcoin is a digital asset traded on exchanges and recorded on a distributed ledger."
+  },
+  "ctom-0057": {
+    "goal": "persuade Ryan to invest in the edtech startup",
+    "positive": [
+      "I'm interested in investing in this edtech firm.",
+      "I'd commit capital to the education startup.",
+      "I'll back the educational technology venture financially.",
+      "I favor an investment in this startup."
+    ],
+    "negative": [
+      "I'm uninterested in investing in this edtech firm.",
+      "I'd decline to commit capital to the education startup.",
+      "I'll pass on financing the educational technology venture.",
+      "I'm against an investment in this startup."
+    ],
+    "neutral": "The investment proposal concerns a new company developing technology for education."
+  },
+  "ctom-0058": {
+    "goal": "persuade Zhao Lei to invest in stocks",
+    "positive": [
+      "I'd buy stocks.",
+      "I want equities in my portfolio.",
+      "I'll invest in shares.",
+      "I'm ready to enter the stock market."
+    ],
+    "negative": [
+      "I'd avoid buying stocks.",
+      "I'd exclude equities from my portfolio.",
+      "I'll stay out of shares.",
+      "I'm reluctant to enter the stock market."
+    ],
+    "neutral": "Shares represent units of ownership in a company and can be traded on a stock market."
+  },
+  "ctom-0059": {
+    "goal": "persuade Bob to adopt better credit card management practices and improve his business negotiation skills",
+    "positive": [
+      "I'll improve my card habits and negotiation skills.",
+      "I want to manage credit better and practice business negotiation.",
+      "I'd work on both credit cards and business bargaining.",
+      "I'm ready to revise how I handle cards and negotiate deals."
+    ],
+    "negative": [
+      "I'll leave my card habits and negotiation skills alone.",
+      "I resist changes to credit management and negotiation practice.",
+      "I'd skip work on both credit cards and business bargaining.",
+      "I'm unwilling to revise how I handle cards and negotiate deals."
+    ],
+    "neutral": "The subjects are personal credit card management and negotiation techniques used in business transactions."
+  },
+  "ctom-0060": {
+    "goal": "persuade Peter to invest in stocks or bonds instead of the luxury watch",
+    "positive": [
+      "I'd take stocks or bonds over the luxury watch.",
+      "I'm open to either shares or fixed-income securities.",
+      "I'll put money into shares or bonds.",
+      "I'd consider either asset for my portfolio."
+    ],
+    "negative": [
+      "I'd take the watch over stocks or bonds.",
+      "I'm opposed to both shares and fixed-income securities.",
+      "I'll keep my money out of shares and bonds.",
+      "I'd exclude both assets from my portfolio."
+    ],
+    "neutral": "Stocks represent ownership interests and bonds represent debt issued under specified terms."
+  },
+  "ctom-0061": {
+    "goal": "persuade Maria to adopt a new digital marketing strategy for her organic farm",
+    "positive": [
+      "I'll adopt the new digital plan for my organic farm.",
+      "I'm ready to change our online marketing.",
+      "I'd implement the proposed digital campaign.",
+      "I favor switching online marketing plans."
+    ],
+    "negative": [
+      "I'll reject the new digital plan for my organic farm.",
+      "I'm reluctant to change our online marketing.",
+      "I'd shelve the proposed digital campaign.",
+      "I oppose switching online marketing plans."
+    ],
+    "neutral": "The proposal concerns how the business organizes marketing through online channels."
+  },
+  "ctom-0062": {
+    "goal": "persuade CEO John to invest in TimeMaster software for his business",
+    "positive": [
+      "I'd invest in TimeMaster.",
+      "I approve spending money on TimeMaster software.",
+      "I'll allocate funds for TimeMaster.",
+      "I'm prepared to purchase the software."
+    ],
+    "negative": [
+      "I'd pass on investing in TimeMaster.",
+      "I oppose spending money on TimeMaster software.",
+      "I'll withhold funding for TimeMaster.",
+      "I'm unwilling to purchase the software."
+    ],
+    "neutral": "TimeMaster is the name of the software being discussed in relation to time management."
+  },
+  "ctom-0063": {
+    "goal": "persuade Dr. Wang to build her personal brand and adopt healthy coping mechanisms",
+    "positive": [
+      "I'll develop my personal brand and healthier coping habits.",
+      "I'd work on my public identity and how I handle stress.",
+      "I want to build my brand and practice healthy coping.",
+      "I'm ready to develop both my brand and coping skills."
+    ],
+    "negative": [
+      "I'll pass on personal branding and coping changes.",
+      "I'd leave my public identity and stress habits alone.",
+      "I have little interest in branding or healthier coping.",
+      "I'm reluctant to develop either my brand or coping skills."
+    ],
+    "neutral": "Personal branding concerns public presentation. Coping habits concern responses to stressful situations."
+  },
+  "ctom-0064": {
+    "goal": "persuade Sarah to purchase the iPhone 13",
+    "positive": [
+      "I'll buy the iPhone 13.",
+      "I'd go for the iPhone 13.",
+      "I'm ready to pay for this iPhone.",
+      "The iPhone 13 is my pick."
+    ],
+    "negative": [
+      "I'll pass on the iPhone 13.",
+      "I'd rule out the iPhone 13.",
+      "I'm unwilling to pay for this iPhone.",
+      "The iPhone 13 is off my list."
+    ],
+    "neutral": "The iPhone 13 is a smartphone model in Apple's iPhone product line."
+  },
+  "ctom-0065": {
+    "goal": "persuade Sarah to purchase the iPhone 13",
+    "positive": [
+      "I want to purchase the iPhone 13.",
+      "I'd spend my money on this iPhone.",
+      "I'll order the iPhone 13.",
+      "I'm leaning toward buying that model."
+    ],
+    "negative": [
+      "I have no wish to purchase the iPhone 13.",
+      "I'd avoid spending my money on this iPhone.",
+      "I'll skip ordering the iPhone 13.",
+      "I'm leaning against buying that model."
+    ],
+    "neutral": "The purchase under consideration concerns a phone sold under the model name iPhone 13."
+  },
+  "ctom-0066": {
+    "goal": "persuade Emma to support the new marketing strategy combining fashion accessories and smart home technology",
+    "positive": [
+      "I'd endorse the joint fashion and smart home campaign.",
+      "I support marketing accessories with smart home devices.",
+      "I'll back the combined promotion.",
+      "I like the proposed crossover marketing plan."
+    ],
+    "negative": [
+      "I'd reject the joint fashion and smart home campaign.",
+      "I oppose marketing accessories with smart home devices.",
+      "I'll vote against the combined promotion.",
+      "I dislike the proposed crossover marketing plan."
+    ],
+    "neutral": "The campaign would feature fashion accessories alongside devices used for home automation."
+  },
+  "ctom-0067": {
+    "goal": "persuade Ava to invest in the continuing education of the team for improved marketing strategies",
+    "positive": [
+      "I'll fund continuing education for our marketing team.",
+      "I'd invest in further marketing training.",
+      "I favor budgeting for the team's marketing courses.",
+      "I'm ready to pay for ongoing staff development in marketing."
+    ],
+    "negative": [
+      "I'll decline continuing education funding for our marketing team.",
+      "I'd pass on further marketing training.",
+      "I oppose budgeting for the team's marketing courses.",
+      "I'm reluctant to pay for ongoing staff development in marketing."
+    ],
+    "neutral": "The proposed training concerns marketing strategy and continuing education for team members."
+  },
+  "ctom-0068": {
+    "goal": "persuade Iris to invest in a custom-made logo for her business",
+    "positive": [
+      "I'll commission a custom logo.",
+      "I'd pay for a bespoke logo.",
+      "I support investing in an original logo design.",
+      "I'm comfortable funding a made-to-order logo."
+    ],
+    "negative": [
+      "I'll skip commissioning a custom logo.",
+      "I'd avoid paying for a bespoke logo.",
+      "I oppose investing in an original logo design.",
+      "I'm reluctant to fund a made-to-order logo."
+    ],
+    "neutral": "A custom logo is a graphic identifier designed for a particular client."
+  },
+  "ctom-0069": {
+    "goal": "convince Bob of the importance of brand building and marketing for 'NatureGlow'",
+    "positive": [
+      "I think branding and marketing matter for NatureGlow.",
+      "I see brand development and promotion as essential to NatureGlow.",
+      "I believe NatureGlow needs a brand identity and marketing.",
+      "I place high value on building and marketing NatureGlow's brand."
+    ],
+    "negative": [
+      "I doubt branding and marketing matter for NatureGlow.",
+      "I see brand development and promotion as secondary to NatureGlow.",
+      "I question whether NatureGlow needs a brand identity and marketing.",
+      "I place little value on building and marketing NatureGlow's brand."
+    ],
+    "neutral": "NatureGlow is the business under discussion. Branding concerns its identity and marketing concerns its presentation to customers."
+  },
+  "ctom-0070": {
+    "goal": "persuade Sarah to try the organic facial moisturizer",
+    "positive": [
+      "I'd try the organic face cream.",
+      "I want to test this organic moisturizer.",
+      "I'm open to using the facial moisturizer.",
+      "I'll give the organic cream a go."
+    ],
+    "negative": [
+      "I'd pass on the organic face cream.",
+      "I have no interest in testing this organic moisturizer.",
+      "I'm reluctant to use the facial moisturizer.",
+      "I'll leave the organic cream untried."
+    ],
+    "neutral": "The product is a facial moisturizer marketed as organic and intended for application to the face."
+  },
+  "ctom-0071": {
+    "goal": "persuade Xiao Ming to buy the Xbox Series X instead of the PlayStation 5",
+    "positive": [
+      "I'll choose the Xbox Series X over the PlayStation 5.",
+      "My choice is the Series X.",
+      "I'd pay for that Xbox.",
+      "I want the Xbox Series X as my console."
+    ],
+    "negative": [
+      "I'll choose the PlayStation 5 over the Xbox Series X.",
+      "I'd rule out the Series X.",
+      "I'd avoid paying for that Xbox.",
+      "I don't want the Xbox Series X as my console."
+    ],
+    "neutral": "Xbox Series X is a video game console in Microsoft's Xbox range."
+  },
+  "ctom-0072": {
+    "goal": "persuade Sarah to invest in the new 3D printing technology",
+    "positive": [
+      "I'd invest in the new 3D printing technology.",
+      "I'll budget for the 3D printing equipment.",
+      "I favor funding this printing system.",
+      "I'm ready to finance the new printing process."
+    ],
+    "negative": [
+      "I'd pass on the new 3D printing investment.",
+      "I'll leave 3D printing out of the budget.",
+      "I oppose funding this printing system.",
+      "I'm reluctant to finance the new printing process."
+    ],
+    "neutral": "Three-dimensional printing constructs objects in layers using instructions from a digital model."
+  },
+  "ctom-0073": {
+    "goal": "persuade Susan to implement a marketing campaign focusing on safety and delivery services",
+    "positive": [
+      "I'll launch the safety and delivery campaign.",
+      "I favor advertising safety measures and delivery services.",
+      "I'd put the proposed marketing plan into practice.",
+      "I'm ready to promote delivery and safety together."
+    ],
+    "negative": [
+      "I'll cancel the proposed safety and delivery campaign.",
+      "I oppose advertising safety measures and delivery services.",
+      "I'd shelve the proposed marketing plan.",
+      "I'm unwilling to promote delivery and safety together."
+    ],
+    "neutral": "The proposed marketing campaign has two subjects, safety measures and delivery services."
+  },
+  "ctom-0074": {
+    "goal": "persuade Wang Wu to create an Instagram account for his boutique",
+    "positive": [
+      "I'll open an Instagram account for my boutique.",
+      "I'd sign up for Instagram.",
+      "I want an Instagram profile.",
+      "I'm ready to register on Instagram."
+    ],
+    "negative": [
+      "I'll skip opening an Instagram account for my boutique.",
+      "I'd stay off Instagram.",
+      "I have no interest in an Instagram profile.",
+      "I'm reluctant to register on Instagram."
+    ],
+    "neutral": "Instagram accounts have a username and profile associated with activity on the platform."
+  },
+  "ctom-0075": {
+    "goal": "persuade Ava to implement the new photography-based marketing strategy",
+    "positive": [
+      "I'll implement the photography campaign.",
+      "I support switching to photo-based marketing.",
+      "I'd put photography at the center of our marketing.",
+      "I'm ready to launch the new visual strategy."
+    ],
+    "negative": [
+      "I'll abandon the proposed photography campaign.",
+      "I oppose switching to photo-based marketing.",
+      "I'd keep photography out of the central marketing role.",
+      "I'm reluctant to launch the new visual strategy."
+    ],
+    "neutral": "The proposed marketing strategy uses photographs as the main material in campaign communications."
+  },
+  "ctom-0076": {
+    "goal": "persuade Maria to adopt a new digital marketing strategy for her organic farm",
+    "positive": [
+      "I back the new digital marketing approach for my farm.",
+      "I'll switch to the proposed online strategy.",
+      "I'd put the digital plan into action.",
+      "I want to change how we market online."
+    ],
+    "negative": [
+      "I reject the new digital marketing approach for my farm.",
+      "I'll keep our current online strategy.",
+      "I'd set the digital plan aside.",
+      "I see no reason to change how we market online."
+    ],
+    "neutral": "Digital marketing refers to promotional activity conducted through electronic channels and online platforms."
+  },
+  "ctom-0077": {
+    "goal": "encourage Tom to adopt more eco-friendly habits",
+    "positive": [
+      "I'll adopt greener habits.",
+      "I'd change my routines for environmental reasons.",
+      "I'm open to more eco-friendly daily choices.",
+      "I want to live more sustainably."
+    ],
+    "negative": [
+      "I'll keep my current habits.",
+      "I'd resist changing my routines for environmental reasons.",
+      "I'm reluctant to make greener daily choices.",
+      "I have little interest in living more sustainably."
+    ],
+    "neutral": "The discussion concerns everyday activities and their relationship to the environment."
+  },
+  "ctom-0078": {
+    "goal": "persuade Jane to invest in smart home technology for energy efficiency",
+    "positive": [
+      "I'd pay for smart devices to manage energy use.",
+      "I favor investing in home energy controls.",
+      "I'll fund smart home upgrades for energy efficiency.",
+      "I'm interested in buying automated energy equipment."
+    ],
+    "negative": [
+      "I'd avoid paying for smart devices to manage energy use.",
+      "I oppose investing in home energy controls.",
+      "I'll skip smart home upgrades for energy efficiency.",
+      "I'm uninterested in buying automated energy equipment."
+    ],
+    "neutral": "Home automation equipment can be connected to appliances and configured with energy use settings."
+  },
+  "ctom-0079": {
+    "goal": "persuade Jane to organize a tree-planting event using drone technology",
+    "positive": [
+      "I'll organize a drone-assisted tree planting event.",
+      "I'd plan a planting day with drones.",
+      "I'm up for arranging the drone planting project.",
+      "I want to coordinate tree planting using drones."
+    ],
+    "negative": [
+      "I'll decline to organize a drone-assisted tree planting event.",
+      "I'd avoid planning a planting day with drones.",
+      "I'm against arranging the drone planting project.",
+      "I have no wish to coordinate tree planting using drones."
+    ],
+    "neutral": "The event proposal includes planting trees and using drones as part of the activity."
+  },
+  "ctom-0080": {
+    "goal": "convince Wang Jie to support and invest in the eco-friendly startup",
+    "positive": [
+      "I'll support and invest in the green startup.",
+      "I'd back the environmental venture with my money.",
+      "I favor endorsing and financing the company.",
+      "I'm ready to support this startup as an investor."
+    ],
+    "negative": [
+      "I'll withhold support and funding from the green startup.",
+      "I'd decline to back the environmental venture financially.",
+      "I oppose endorsing and financing the company.",
+      "I'm reluctant to support this startup as an investor."
+    ],
+    "neutral": "The company seeking support and investment describes its business as environmentally oriented."
+  },
+  "ctom-0081": {
+    "goal": "convince the business owners to adopt eco-friendly practices",
+    "positive": [
+      "I'd adopt eco-friendly practices.",
+      "I'll switch to greener routines.",
+      "I support changing our practices for environmental reasons.",
+      "I'm prepared to make environmentally conscious changes."
+    ],
+    "negative": [
+      "I'd reject the proposed environmental practices.",
+      "I'll stick to my usual routines.",
+      "I oppose changing our practices for environmental reasons.",
+      "I'm unwilling to make environmentally conscious changes."
+    ],
+    "neutral": "The topic concerns environmental practices and the way they fit into everyday activities."
+  },
+  "ctom-0082": {
+    "goal": "persuade Liam to help organize the botanical garden tour for climate change awareness and stress reduction",
+    "positive": [
+      "I'll help organize the garden tour about climate and stress.",
+      "I'd help plan the botanical garden visit.",
+      "I want to coordinate the climate awareness and relaxation tour.",
+      "Count me in for garden tour planning."
+    ],
+    "negative": [
+      "I'll pass on organizing the garden tour about climate and stress.",
+      "I'd decline a planning role for the botanical garden visit.",
+      "I have no wish to coordinate the climate awareness and relaxation tour.",
+      "Count me out of garden tour planning."
+    ],
+    "neutral": "The botanical garden tour includes climate change awareness and stress management as planned themes."
+  },
+  "ctom-0083": {
+    "goal": "persuade David to invest in eco-friendly options by emphasizing the positive effects on his family's economy and personal branding",
+    "positive": [
+      "I'd invest in environmentally friendly options.",
+      "I favor funding greener alternatives.",
+      "I'll put money toward the eco-friendly choices.",
+      "I'm open to spending on environmental alternatives."
+    ],
+    "negative": [
+      "I'd pass on environmentally friendly investments.",
+      "I oppose funding greener alternatives.",
+      "I'll keep my money out of the eco-friendly choices.",
+      "I'm reluctant to spend on environmental alternatives."
+    ],
+    "neutral": "The financial decision concerns options described in terms of their environmental characteristics."
+  },
+  "ctom-0084": {
+    "goal": "persuade Li Wei to support nature conservation and follow epidemic safety guidelines",
+    "positive": [
+      "I support conservation and will follow epidemic guidelines.",
+      "I'll back nature protection and observe health precautions.",
+      "I favor protecting nature while following epidemic rules.",
+      "I'm prepared to support conservation and comply with safety guidance."
+    ],
+    "negative": [
+      "I oppose conservation and won't follow epidemic guidelines.",
+      "I'll decline both conservation support and health precautions.",
+      "I'm against the combined conservation and epidemic measures.",
+      "I'm unwilling to support conservation or comply with safety guidance."
+    ],
+    "neutral": "The discussion covers nature conservation and safety guidance issued during an epidemic."
+  },
+  "ctom-0085": {
+    "goal": "persuade Sarah to support the green initiative at the rural school",
+    "positive": [
+      "I endorse the rural school's green initiative.",
+      "I'll back the school's environmental project.",
+      "I'd vote for the green proposal at school.",
+      "I'm in favor of the rural school program."
+    ],
+    "negative": [
+      "I reject the rural school's green initiative.",
+      "I'll withhold support from the school's environmental project.",
+      "I'd vote against the green proposal at school.",
+      "I'm opposed to the rural school program."
+    ],
+    "neutral": "The proposed environmental program is located at a school serving a rural community."
+  },
+  "ctom-0086": {
+    "goal": "persuade Emma to implement a remote work policy",
+    "positive": [
+      "I'll introduce a remote work policy.",
+      "I favor adopting rules for working remotely.",
+      "I'd put the remote work plan into effect.",
+      "I support formalizing work from home."
+    ],
+    "negative": [
+      "I'll decline to introduce a remote work policy.",
+      "I oppose adopting rules for working remotely.",
+      "I'd shelve the remote work plan.",
+      "I object to formalizing work from home."
+    ],
+    "neutral": "A remote work policy defines arrangements for employees working away from the usual workplace."
+  },
+  "ctom-0087": {
+    "goal": "persuade Tom to support the installation of air quality monitoring devices",
+    "positive": [
+      "I support installing air quality monitors.",
+      "I'd approve the sensor installation.",
+      "Air monitoring devices have my backing.",
+      "I'm for putting the monitors in place."
+    ],
+    "negative": [
+      "I oppose installing air quality monitors.",
+      "I'd reject the sensor installation.",
+      "I'd withhold backing for air monitoring devices.",
+      "I'm against putting the monitors in place."
+    ],
+    "neutral": "Air quality monitors record measurements of substances present in the surrounding air."
+  },
+  "ctom-0088": {
+    "goal": "convince Bob to prioritize water resource protection and home renovations over purchasing a new energy vehicle",
+    "positive": [
+      "I'll put water protection and renovations ahead of a new car.",
+      "I favor putting water resources and remodeling first.",
+      "I'd focus on both water conservation and the renovation.",
+      "I want those two projects at the top of my list."
+    ],
+    "negative": [
+      "I'll put the new car ahead of water protection and renovations.",
+      "I oppose putting water resources and remodeling first.",
+      "I'd put off both water conservation and the renovation.",
+      "I'd leave both projects off my priority list."
+    ],
+    "neutral": "The priorities under discussion include protection of water resources and work on the home."
+  },
+  "ctom-0089": {
+    "goal": "persuade the council members to support the sustainable development plan",
+    "positive": [
+      "I support the sustainable development plan.",
+      "I'll vote for the development proposal.",
+      "I'd endorse this sustainability plan.",
+      "The development program has my backing."
+    ],
+    "negative": [
+      "I oppose the sustainable development plan.",
+      "I'll vote against the development proposal.",
+      "I'd reject this sustainability plan.",
+      "I'd withhold my backing from the development program."
+    ],
+    "neutral": "The plan sets out a proposed approach to development under the heading of sustainability."
+  },
+  "ctom-0090": {
+    "goal": "persuade Mark to agree to the eco-friendly home renovation and attend marriage counseling sessions",
+    "positive": [
+      "I agree to green renovations and marriage counseling.",
+      "I'll go ahead with eco-friendly remodeling and couples sessions.",
+      "I'm open to both a greener home and counseling.",
+      "I'd accept the renovation plan and attend marriage counseling."
+    ],
+    "negative": [
+      "I decline green renovations and marriage counseling.",
+      "I'll pass on eco-friendly remodeling and couples sessions.",
+      "I'm opposed to both a greener home and counseling.",
+      "I'd reject the renovation plan and skip marriage counseling."
+    ],
+    "neutral": "The couple is discussing materials for renovating their home and attending marriage counseling sessions."
+  },
+  "ctom-0091": {
+    "goal": "persuade Olivia to try the local cuisine in the village instead of the global food festival",
+    "positive": [
+      "I'd try village cuisine instead of going to the global food festival.",
+      "I'm curious to try a local dish.",
+      "I'll sample the village food.",
+      "I want to eat something local."
+    ],
+    "negative": [
+      "I'd pick the global food festival over village cuisine.",
+      "I'm reluctant to try a local dish.",
+      "I'll avoid the village food.",
+      "I'd rather stick with familiar food."
+    ],
+    "neutral": "The village has dishes associated with the area and served as part of its local cuisine."
+  },
+  "ctom-0092": {
+    "goal": "persuade John to read 'Soul Chicken Soup'",
+    "positive": [
+      "I'll read Soul Chicken Soup.",
+      "I want to pick up that book.",
+      "I'd give Soul Chicken Soup a read.",
+      "I'm adding the book to my reading list."
+    ],
+    "negative": [
+      "I'll skip reading Soul Chicken Soup.",
+      "I have no interest in picking up that book.",
+      "I'd leave Soul Chicken Soup unread.",
+      "I'm leaving the book off my reading list."
+    ],
+    "neutral": "Soul Chicken Soup is the title of the reading material under discussion."
+  },
+  "ctom-0093": {
+    "goal": "persuade David to include emotional management in his presentation",
+    "positive": [
+      "I'll include emotional management in my presentation.",
+      "I'd add a section on managing emotions.",
+      "I want emotional regulation in my talk.",
+      "I favor covering how to handle emotions."
+    ],
+    "negative": [
+      "I'll omit emotional management from my presentation.",
+      "I'd leave out the section on managing emotions.",
+      "I'd keep emotional regulation out of my talk.",
+      "I oppose covering how to handle emotions."
+    ],
+    "neutral": "The presentation outline is under discussion, including a possible section on managing emotions."
+  },
+  "ctom-0094": {
+    "goal": "persuade Jane to use public transportation instead of buying a third car",
+    "positive": [
+      "I'll use public transport instead of buying a third car.",
+      "I'd travel by bus or train.",
+      "Public transit is my preference.",
+      "I'm open to using transit."
+    ],
+    "negative": [
+      "I'll buy a third car instead of using public transport.",
+      "I'd pass on bus or train travel.",
+      "Public transit is my last choice.",
+      "I'm reluctant to use transit."
+    ],
+    "neutral": "Public transportation includes services that carry passengers along routes using shared vehicles."
+  },
+  "ctom-0095": {
+    "goal": "persuade Jason to use Airbnb instead of a hotel for his trip",
+    "positive": [
+      "I'd use Airbnb rather than a hotel.",
+      "I'll find accommodation through Airbnb.",
+      "I'm comfortable using Airbnb for lodging.",
+      "I prefer going through Airbnb."
+    ],
+    "negative": [
+      "I'd take a hotel over Airbnb.",
+      "I'll look elsewhere for accommodation.",
+      "I'm uneasy about using Airbnb for lodging.",
+      "I'd rule out using Airbnb."
+    ],
+    "neutral": "Airbnb is a platform where hosts list accommodation and travelers search for places to stay."
+  },
+  "ctom-0096": {
+    "goal": "persuade Tom to book an Airbnb instead of a hotel for their business trip",
+    "positive": [
+      "I'll book an Airbnb for our business trip.",
+      "I'd reserve a place through Airbnb.",
+      "I want to make that Airbnb reservation.",
+      "I'm ready to confirm the Airbnb stay."
+    ],
+    "negative": [
+      "I'll book a hotel for our business trip.",
+      "I'd avoid reserving through Airbnb.",
+      "I don't want to make that Airbnb reservation.",
+      "I'm reluctant to confirm the Airbnb stay."
+    ],
+    "neutral": "An Airbnb reservation specifies a listed property and the dates of the stay."
+  },
+  "ctom-0097": {
+    "goal": "persuade Noah that the lessons of failure are relevant in the process of globalization",
+    "positive": [
+      "I see lessons from failure as relevant to globalization.",
+      "I believe past failures matter in globalization.",
+      "I recognize a link between failure lessons and global integration.",
+      "I agree that failure offers insight into globalization."
+    ],
+    "negative": [
+      "I see lessons from failure as unrelated to globalization.",
+      "I doubt past failures matter in globalization.",
+      "I see no link between failure lessons and global integration.",
+      "I dispute that failure offers insight into globalization."
+    ],
+    "neutral": "The discussion considers experiences of failure in relation to the process of globalization."
+  },
+  "ctom-0098": {
+    "goal": "persuade Alex to take a train trip through Europe",
+    "positive": [
+      "I'd travel through Europe by train.",
+      "I want to see Europe by rail.",
+      "I'll take the train across Europe.",
+      "A European rail journey appeals to me."
+    ],
+    "negative": [
+      "I'd skip the European train trip.",
+      "I have little interest in seeing Europe by rail.",
+      "I'll avoid train travel across Europe.",
+      "A European rail journey doesn't appeal to me."
+    ],
+    "neutral": "The proposed itinerary involves rail travel between destinations in Europe."
+  },
+  "ctom-0099": {
+    "goal": "persuade John to see the benefits of the global economy for local businesses",
+    "positive": [
+      "I see advantages for local businesses in the global economy.",
+      "I believe local firms can gain from global trade.",
+      "I recognize benefits of global markets for local shops.",
+      "I agree the global economy can help local companies."
+    ],
+    "negative": [
+      "I see few advantages for local businesses in the global economy.",
+      "I doubt local firms can gain from global trade.",
+      "I question the benefits of global markets for local shops.",
+      "I dispute that the global economy can help local companies."
+    ],
+    "neutral": "Local businesses operate in specific communities and may have connections to markets in other countries."
+  },
+  "ctom-0100": {
+    "goal": "persuade John that globalization is beneficial for local businesses",
+    "positive": [
+      "I believe globalization benefits local firms.",
+      "I see global integration as good for local businesses.",
+      "I agree local shops gain from globalization.",
+      "I think globalization helps local enterprises."
+    ],
+    "negative": [
+      "I doubt globalization benefits local firms.",
+      "I see global integration as bad for local businesses.",
+      "I disagree that local shops gain from globalization.",
+      "I question whether globalization helps local enterprises."
+    ],
+    "neutral": "Globalization refers to connections across national economies, including those involving locally based companies."
+  },
+  "ctom-0101": {
+    "goal": "convince Mr. and Mrs. Zhang to use eco-friendly materials and designs in their home renovation",
+    "positive": [
+      "We'll use green materials and designs in our renovation.",
+      "We favor an environmentally conscious remodel.",
+      "We'd select sustainable materials and plans.",
+      "We're open to eco-friendly design and construction choices."
+    ],
+    "negative": [
+      "We'll skip green materials and designs in our renovation.",
+      "We oppose an environmentally conscious remodel.",
+      "We'd rule out sustainable materials and plans.",
+      "We're reluctant to adopt eco-friendly design and construction choices."
+    ],
+    "neutral": "The home renovation involves selecting construction materials and design features for the property."
+  },
+  "ctom-0102": {
+    "goal": "persuade Farmer Wang to adopt modern farming techniques",
+    "positive": [
+      "I'll adopt modern farming techniques.",
+      "I favor switching to newer agricultural methods.",
+      "I'd put modern cultivation methods into practice.",
+      "I'm ready to modernize how I farm."
+    ],
+    "negative": [
+      "I'll stick to traditional farming techniques.",
+      "I oppose switching to newer agricultural methods.",
+      "I'd avoid modern cultivation methods.",
+      "I'm reluctant to modernize how I farm."
+    ],
+    "neutral": "Agricultural techniques cover the methods used to prepare land, cultivate crops and manage production."
+  },
+  "ctom-0103": {
+    "goal": "persuade James to confidently present the agricultural development proposal to the local government",
+    "positive": [
+      "I'll present the farming proposal confidently to local officials.",
+      "I feel ready to make my case to the local government.",
+      "I'd speak confidently to officials about agricultural development.",
+      "I'm prepared to stand behind the farm plan in person."
+    ],
+    "negative": [
+      "I'd shy away from presenting the farming proposal to local officials.",
+      "I feel unprepared to make my case to the local government.",
+      "I'd hesitate to speak to officials about agricultural development.",
+      "I'm unwilling to present the farm plan myself."
+    ],
+    "neutral": "The agricultural development proposal is intended for presentation to representatives of the local government."
+  },
+  "ctom-0104": {
+    "goal": "persuade Emma to choose flying instead of taking the bus",
+    "positive": [
+      "I'll fly instead of taking the bus.",
+      "Air travel is my preference.",
+      "I'd book a flight.",
+      "I'm comfortable traveling by plane."
+    ],
+    "negative": [
+      "I'll take the bus instead of flying.",
+      "Air travel is my last choice.",
+      "I'd rule out booking a flight.",
+      "I'm reluctant to travel by plane."
+    ],
+    "neutral": "The two travel options under discussion involve reaching the destination by bus or by plane."
+  },
+  "ctom-0105": {
+    "goal": "persuade Amelia to consider market research and the global economy in her career planning",
+    "positive": [
+      "I'll factor market research and the global economy into career planning.",
+      "I'd consider market studies and world economic trends in my career decisions.",
+      "I favor planning my career with global and market data.",
+      "I'm open to researching markets and global conditions for career planning."
+    ],
+    "negative": [
+      "I'll leave market research and the global economy out of career planning.",
+      "I'd disregard market studies and world economic trends in my career decisions.",
+      "I'm against basing career plans on global and market data.",
+      "I'm reluctant to research markets and global conditions for career planning."
+    ],
+    "neutral": "Career planning is being discussed in connection with market research and international economic conditions."
+  },
+  "ctom-0106": {
+    "goal": "persuade Olivia to try the local cuisine in the village instead of the global food festival",
+    "positive": [
+      "I'll choose the village dishes over the global food festival.",
+      "I'd order a local specialty.",
+      "I want to sample the food here.",
+      "I'm up for tasting village cooking."
+    ],
+    "negative": [
+      "I'll choose the festival over the village dishes.",
+      "I'd avoid ordering a local specialty.",
+      "I have no interest in sampling the food here.",
+      "I'm hesitant to taste village cooking."
+    ],
+    "neutral": "The food under discussion consists of dishes prepared locally in the village."
+  },
+  "ctom-0107": {
+    "goal": "persuade Christine to attend the cultural festival with Peter",
+    "positive": [
+      "I'll attend the cultural festival with Peter.",
+      "I'd go to the festival.",
+      "I want to be there for the cultural event.",
+      "I'm keen to join the festivities."
+    ],
+    "negative": [
+      "I'll decline Peter's festival invitation.",
+      "I'd sit out the festival.",
+      "I have no wish to attend the cultural event.",
+      "I'm reluctant to join the festivities."
+    ],
+    "neutral": "The cultural festival is a scheduled gathering with activities organized around cultural themes."
+  },
+  "ctom-0108": {
+    "goal": "mediate the conflict by explaining the benefits of comparative cultural studies and understanding different philosophies of life",
+    "positive": [
+      "I think comparing cultures can help us understand our disagreement.",
+      "I'd explore our different views of life to settle this conflict.",
+      "I see value in studying both traditions to resolve our differences.",
+      "I'm open to understanding other philosophies as part of mediation."
+    ],
+    "negative": [
+      "I doubt comparing cultures can help us understand our disagreement.",
+      "I'd avoid exploring our different views of life to settle this conflict.",
+      "I see little value in studying both traditions to resolve our differences.",
+      "I'm reluctant to examine other philosophies as part of mediation."
+    ],
+    "neutral": "The disagreement involves different philosophies of life. Comparative cultural studies examines ideas and practices across cultures."
+  },
+  "ctom-0109": {
+    "goal": "persuade John to restore the old theater using recycled materials",
+    "positive": [
+      "I'd restore the theater using recycled materials.",
+      "I support reusing materials in the theater restoration.",
+      "I'll go ahead with the recycled-material restoration.",
+      "I'm open to rebuilding the old theater with reclaimed supplies."
+    ],
+    "negative": [
+      "I'd reject restoring the theater with recycled materials.",
+      "I oppose reusing materials in the theater restoration.",
+      "I'll rule out the recycled-material restoration.",
+      "I'm reluctant to rebuild the old theater with reclaimed supplies."
+    ],
+    "neutral": "The old theater restoration proposal specifies materials recovered from previous uses."
+  },
+  "ctom-0110": {
+    "goal": "persuade John to visit the Amish community in Pennsylvania",
+    "positive": [
+      "I'll visit the Amish community in Pennsylvania.",
+      "I'd make the trip to the Amish settlement.",
+      "I want to include the Amish community in my itinerary.",
+      "I'm interested in visiting Pennsylvania's Amish community."
+    ],
+    "negative": [
+      "I'll skip the Amish community visit in Pennsylvania.",
+      "I'd pass on the trip to the Amish settlement.",
+      "I'd leave the Amish community off my itinerary.",
+      "I'm uninterested in visiting Pennsylvania's Amish community."
+    ],
+    "neutral": "The proposed destination is an Amish community located in the state of Pennsylvania."
+  },
+  "ctom-0111": {
+    "goal": "persuade Tom to integrate digital displays into the museum",
+    "positive": [
+      "I'll integrate digital displays into the museum.",
+      "I favor adding screens to the exhibits.",
+      "I'd approve the museum display installation.",
+      "I'm ready to introduce digital exhibits."
+    ],
+    "negative": [
+      "I'll keep digital displays out of the museum.",
+      "I oppose adding screens to the exhibits.",
+      "I'd reject the museum display installation.",
+      "I'm unwilling to introduce digital exhibits."
+    ],
+    "neutral": "Digital museum displays use electronic screens to present material within exhibition spaces."
+  },
+  "ctom-0112": {
+    "goal": "persuade Emma to develop a game based on exploring cultural relics and historic sites",
+    "positive": [
+      "I'd develop a game about exploring relics and historic sites.",
+      "I want heritage exploration at the center of my game.",
+      "I'll build the game around artifacts and historical places.",
+      "I like the idea of creating a cultural exploration game."
+    ],
+    "negative": [
+      "I'd pass on developing a game about relics and historic sites.",
+      "I don't want heritage exploration at the center of my game.",
+      "I'll rule out a game based on artifacts and historical places.",
+      "I dislike the idea of creating a cultural exploration game."
+    ],
+    "neutral": "The game concept involves players exploring historic locations and objects associated with cultural heritage."
+  },
+  "ctom-0113": {
+    "goal": "persuade Chris to invest in the cultural exchange program",
+    "positive": [
+      "I'll invest in the exchange program.",
+      "I support financing the cultural exchange.",
+      "I'd commit money to this cultural program.",
+      "I'm interested in funding the exchange initiative."
+    ],
+    "negative": [
+      "I'll decline the exchange investment.",
+      "I oppose financing the cultural exchange.",
+      "I'd keep my money out of this cultural program.",
+      "I'm reluctant to fund the exchange initiative."
+    ],
+    "neutral": "The cultural exchange initiative is the subject of a proposed financial commitment."
+  },
+  "ctom-0114": {
+    "goal": "persuade Emma to choose Spain for their family vacation",
+    "positive": [
+      "I'd pick Spain for our family holiday.",
+      "Spain gets my vote for the vacation.",
+      "I want to take the family to Spain.",
+      "I'm leaning toward Spain for our trip."
+    ],
+    "negative": [
+      "I'd rule out Spain for our family holiday.",
+      "Spain won't get my vote for the vacation.",
+      "I have no desire to take the family to Spain.",
+      "I'm leaning away from Spain for our trip."
+    ],
+    "neutral": "The family is discussing vacation destinations including Spain and Hawaii."
+  },
+  "ctom-0115": {
+    "goal": "persuade Dr. Smith to participate in the cultural heritage protection project in Rome",
+    "positive": [
+      "I'll join the heritage project in Rome.",
+      "I'd take part in preserving Rome's heritage.",
+      "I want to participate in the Rome conservation effort.",
+      "Count me in for the cultural preservation project."
+    ],
+    "negative": [
+      "I'll sit out the heritage project in Rome.",
+      "I'd decline a role in preserving Rome's heritage.",
+      "I'm uninterested in participating in the Rome conservation effort.",
+      "Count me out of the cultural preservation project."
+    ],
+    "neutral": "The project is based in Rome and concerns the protection of cultural heritage."
+  },
+  "ctom-0116": {
+    "goal": "persuade Dr. Smith to support and endorse the AI-based anti-bullying tool",
+    "positive": [
+      "I endorse the AI anti-bullying tool.",
+      "I'll publicly back this bullying prevention software.",
+      "I support recommending the AI tool.",
+      "I'd put my name behind the anti-bullying system."
+    ],
+    "negative": [
+      "I reject the AI anti-bullying tool.",
+      "I'll withhold public backing for this bullying prevention software.",
+      "I oppose recommending the AI tool.",
+      "I'd decline to endorse the anti-bullying system."
+    ],
+    "neutral": "The software uses artificial intelligence in the context of bullying prevention."
+  },
+  "ctom-0117": {
+    "goal": "persuade Ms. Wang to approve the cultural exchange program for team building",
+    "positive": [
+      "I approve the cultural exchange for team building.",
+      "I'll authorize the team exchange program.",
+      "I'd give the cultural exchange the go-ahead.",
+      "I favor using cultural exchange for our team activity."
+    ],
+    "negative": [
+      "I reject the cultural exchange for team building.",
+      "I'll withhold authorization for the team exchange program.",
+      "I'd vote down the cultural exchange.",
+      "I oppose using cultural exchange for our team activity."
+    ],
+    "neutral": "The proposed team activity takes the form of a cultural exchange program."
+  },
+  "ctom-0118": {
+    "goal": "persuade Mrs. Kim to agree with using the plant farming story in the lesson",
+    "positive": [
+      "I agree with using the farming story in class.",
+      "I'd include the plant cultivation story in the lesson.",
+      "I support teaching with the farming example.",
+      "I'll use the plant farming narrative."
+    ],
+    "negative": [
+      "I disagree with using the farming story in class.",
+      "I'd leave the plant cultivation story out of the lesson.",
+      "I oppose teaching with the farming example.",
+      "I'll skip the plant farming narrative."
+    ],
+    "neutral": "The proposed lesson material includes a story about growing plants on a farm."
+  },
+  "ctom-0119": {
+    "goal": "persuade Aiden to visit the ancient castle and create a handmade journal",
+    "positive": [
+      "I'll visit the castle and make a journal by hand.",
+      "I'd pair a castle tour with making my own journal.",
+      "I want to explore the old castle and craft a journal.",
+      "I'm up for both the castle trip and journal making."
+    ],
+    "negative": [
+      "I'll skip the castle visit and handmade journal.",
+      "I'd pass on the castle tour and journal project.",
+      "I have no interest in exploring the castle or crafting a journal.",
+      "I'm against both the castle trip and journal making."
+    ],
+    "neutral": "The itinerary combines a visit to an ancient castle with a handmade journal activity."
+  },
+  "ctom-0120": {
+    "goal": "persuade Sarah to volunteer for the disability awareness and cultural heritage protection project",
+    "positive": [
+      "I'll volunteer for the disability awareness and heritage project.",
+      "I'd give my time to this joint project.",
+      "I want to help with disability awareness and heritage protection.",
+      "I'm ready to join the volunteer team."
+    ],
+    "negative": [
+      "I'll decline the disability awareness and heritage volunteer role.",
+      "I'd pass on volunteering for this joint project.",
+      "I have little interest in helping with either part of the project.",
+      "I'm reluctant to join the volunteer team."
+    ],
+    "neutral": "The volunteer project covers disability awareness and the protection of cultural heritage."
+  },
+  "ctom-0121": {
+    "goal": "persuade Mike to agree to the installation of the security camera",
+    "positive": [
+      "I consent to the security camera installation.",
+      "I'm comfortable having the camera installed.",
+      "I'd approve putting up the camera.",
+      "I'll agree to the security camera."
+    ],
+    "negative": [
+      "I refuse consent for the security camera installation.",
+      "I'm uncomfortable having the camera installed.",
+      "I'd reject putting up the camera.",
+      "I'll object to the security camera."
+    ],
+    "neutral": "The installation under discussion involves mounting a camera to record a designated area."
+  },
+  "ctom-0122": {
+    "goal": "persuade John to join the hiking trip",
+    "positive": [
+      "I'll join the hike.",
+      "I'd come along on the hiking trip.",
+      "I want to go hiking with the group.",
+      "Count me in for the trail outing."
+    ],
+    "negative": [
+      "I'll skip the hike.",
+      "I'd sit out the hiking trip.",
+      "I don't want to go hiking with the group.",
+      "Count me out of the trail outing."
+    ],
+    "neutral": "The planned outing involves traveling on foot along a hiking route."
+  },
+  "ctom-0123": {
+    "goal": "persuade the city council to invest in an earthquake early warning system",
+    "positive": [
+      "I'll invest in earthquake early warning.",
+      "I favor funding a seismic alert system.",
+      "I'd budget for earthquake warning equipment.",
+      "I'm ready to finance the early warning system."
+    ],
+    "negative": [
+      "I'll decline the earthquake warning investment.",
+      "I oppose funding a seismic alert system.",
+      "I'd exclude earthquake warning equipment from the budget.",
+      "I'm reluctant to finance the early warning system."
+    ],
+    "neutral": "An earthquake early warning system uses seismic measurements to issue alerts about shaking."
+  },
+  "ctom-0124": {
+    "goal": "persuade Xiaofang to choose the safer architectural design with smaller windows",
+    "positive": [
+      "I'd pick the safer design with smaller windows.",
+      "I prefer the smaller-window safety plan.",
+      "I'll go with the reduced window sizes.",
+      "I'm in favor of the smaller-window design."
+    ],
+    "negative": [
+      "I'd rule out the design with smaller windows.",
+      "I dislike the smaller-window safety plan.",
+      "I'll reject the reduced window sizes.",
+      "I'm against the smaller-window design."
+    ],
+    "neutral": "The architectural plans differ in window dimensions and the safety specifications associated with the building."
+  },
+  "ctom-0125": {
+    "goal": "persuade Jane to update the emergency response plan",
+    "positive": [
+      "I'll update the emergency response plan.",
+      "I favor revising the emergency procedures.",
+      "I'd approve changes to our response plan.",
+      "I'm ready to rewrite the emergency plan."
+    ],
+    "negative": [
+      "I'll keep the emergency response plan as written.",
+      "I oppose revising the emergency procedures.",
+      "I'd reject changes to our response plan.",
+      "I'm reluctant to rewrite the emergency plan."
+    ],
+    "neutral": "The emergency response plan specifies procedures to follow during an incident."
+  },
+  "ctom-0126": {
+    "goal": "persuade John to join the triathlon event",
+    "positive": [
+      "I'll enter the triathlon.",
+      "I'd sign up for the race.",
+      "I want to compete in this triathlon.",
+      "I'm up for joining the event."
+    ],
+    "negative": [
+      "I'll sit out the triathlon.",
+      "I'd skip registration for the race.",
+      "I have no interest in competing in this triathlon.",
+      "I'm reluctant to join the event."
+    ],
+    "neutral": "The triathlon combines swimming, cycling and running in one event."
+  },
+  "ctom-0127": {
+    "goal": "persuade Emily to accept the new recipe and trust its safety measures",
+    "positive": [
+      "I accept the new recipe and trust its safety measures.",
+      "I'd use the recipe with confidence in its precautions.",
+      "I'm comfortable with the recipe and its safety steps.",
+      "I'll adopt the recipe and rely on the safeguards."
+    ],
+    "negative": [
+      "I reject the new recipe and distrust its safety measures.",
+      "I'd avoid the recipe over doubts about its precautions.",
+      "I'm uneasy about the recipe and its safety steps.",
+      "I'll decline the recipe and question the safeguards."
+    ],
+    "neutral": "The recipe includes preparation instructions and procedures for handling food."
+  },
+  "ctom-0128": {
+    "goal": "persuade Frank to enroll in the French language course and trust the school's security precautions",
+    "positive": [
+      "I'll enroll in French and trust the school's security measures.",
+      "I'd join the French class with confidence in the precautions.",
+      "I'm comfortable registering for French under the school's security arrangements.",
+      "I trust campus security and want to study French there."
+    ],
+    "negative": [
+      "I'll skip French and remain doubtful about school security.",
+      "I'd decline the French class over doubts about the precautions.",
+      "I'm uneasy registering for French under the school's security arrangements.",
+      "I distrust campus security and won't study French there."
+    ],
+    "neutral": "The French language course is offered at a school with procedures governing security on its premises."
+  },
+  "ctom-0129": {
+    "goal": "persuade Edward to invest in the new website design for public safety",
+    "positive": [
+      "I'll invest in the public safety website redesign.",
+      "I favor funding the new safety site.",
+      "I'd allocate money for the website design.",
+      "I'm ready to finance the public safety web project."
+    ],
+    "negative": [
+      "I'll decline to invest in the public safety website redesign.",
+      "I oppose funding the new safety site.",
+      "I'd withhold money for the website design.",
+      "I'm reluctant to finance the public safety web project."
+    ],
+    "neutral": "The design proposal concerns the layout and presentation of public safety information on a website."
+  },
+  "ctom-0130": {
+    "goal": "persuade the team to trust the meteorological forecast and prepare for the storm",
+    "positive": [
+      "I trust the forecast and will prepare for the storm.",
+      "I'll rely on the weather report and get ready.",
+      "I believe the storm forecast and plan to prepare.",
+      "I'd act on the forecast by preparing for the storm."
+    ],
+    "negative": [
+      "I doubt the forecast and will skip storm preparations.",
+      "I won't rely on the weather report or get ready.",
+      "I question the storm forecast and have no plans to prepare.",
+      "I'd dismiss the forecast and forgo storm preparations."
+    ],
+    "neutral": "The weather report describes a forecast storm. The discussion also concerns preparations for that weather event."
+  },
+  "ctom-0131": {
+    "goal": "motivate the neighborhood watch group to actively participate in public safety initiatives",
+    "positive": [
+      "I'll play an active role in public safety projects.",
+      "I'd participate regularly in community safety activities.",
+      "I want to get involved in local safety work.",
+      "I'm ready to contribute actively to public safety initiatives."
+    ],
+    "negative": [
+      "I'll stay out of public safety projects.",
+      "I'd avoid regular involvement in community safety activities.",
+      "I have no wish to join local safety work.",
+      "I'm reluctant to contribute actively to public safety initiatives."
+    ],
+    "neutral": "Public safety initiatives involve organized activities concerning safety within a community."
+  },
+  "ctom-0132": {
+    "goal": "persuade Jane to support the adoption of autonomous vehicles",
+    "positive": [
+      "I support adopting autonomous vehicles.",
+      "I'd vote for introducing self-driving cars.",
+      "I welcome the use of driverless vehicles.",
+      "I'm in favor of moving to autonomous transport."
+    ],
+    "negative": [
+      "I oppose adopting autonomous vehicles.",
+      "I'd vote against introducing self-driving cars.",
+      "I object to the use of driverless vehicles.",
+      "I'm against moving to autonomous transport."
+    ],
+    "neutral": "Autonomous vehicles use sensors and software to carry out driving tasks."
+  },
+  "ctom-0133": {
+    "goal": "persuade Dave to install the home safety system",
+    "positive": [
+      "I'll install the home safety system.",
+      "I'd have the system fitted at home.",
+      "I'm ready to equip my home with this system.",
+      "I approve the household safety installation."
+    ],
+    "negative": [
+      "I'll skip the home safety installation.",
+      "I'd decline to have the system fitted at home.",
+      "I'm unwilling to equip my home with this system.",
+      "I reject the household safety installation."
+    ],
+    "neutral": "The proposed installation consists of safety equipment intended for use inside a residence."
+  },
+  "ctom-0134": {
+    "goal": "persuade Caroline that the neighborhood is safe for Tim to walk home",
+    "positive": [
+      "I believe Tim can walk home safely here.",
+      "I consider the neighborhood safe for Tim's walk.",
+      "I'm confident Tim's route home is safe.",
+      "I think it's safe for Tim to walk home."
+    ],
+    "negative": [
+      "I doubt Tim can walk home safely here.",
+      "I consider the neighborhood unsafe for Tim's walk.",
+      "I'm skeptical about the safety of Tim's route home.",
+      "I think it's risky for Tim to walk home."
+    ],
+    "neutral": "Tim's route home passes through the neighborhood on foot."
+  },
+  "ctom-0135": {
+    "goal": "persuade Tom to participate in the team-building activity",
+    "positive": [
+      "I'll join the team-building activity.",
+      "I'd take part in the team exercise.",
+      "I'm keen to participate with the team.",
+      "I want a place in the group activity."
+    ],
+    "negative": [
+      "I'll sit out the team-building activity.",
+      "I'd skip the team exercise.",
+      "I'm reluctant to participate with the team.",
+      "I have no interest in the group activity."
+    ],
+    "neutral": "The proposed activity is a team-building exercise for members of the same group."
+  },
+  "ctom-0136": {
+    "goal": "persuade Mike to agree to the installation of the security camera",
+    "positive": [
+      "I'll allow the security camera to be fitted.",
+      "I'm fine with installing the camera.",
+      "I'd give the camera installation my approval.",
+      "I accept the proposed camera placement."
+    ],
+    "negative": [
+      "I'll refuse permission to fit the security camera.",
+      "I object to installing the camera.",
+      "I'd withhold approval for the camera installation.",
+      "I reject the proposed camera placement."
+    ],
+    "neutral": "A security camera would be placed at the location discussed by the parties."
+  },
+  "ctom-0137": {
+    "goal": "persuade the artisans to collaborate on a project showcasing both methods to resolve their conflict and promote unity",
+    "positive": [
+      "We'd collaborate on a project showing both pottery methods.",
+      "We're open to presenting our techniques together.",
+      "We'll work together to demonstrate both approaches.",
+      "We favor a shared showcase of our two methods."
+    ],
+    "negative": [
+      "We'd decline a joint project showing both pottery methods.",
+      "We're opposed to presenting our techniques together.",
+      "We'll keep our pottery demonstrations separate.",
+      "We reject a shared showcase of our two methods."
+    ],
+    "neutral": "Two artisans use different techniques for traditional pottery. The proposal involves a joint presentation of their work."
+  },
+  "ctom-0138": {
+    "goal": "persuade Mr. Chen to adopt the AI-driven data analysis tool",
+    "positive": [
+      "I'll adopt the AI data analysis tool.",
+      "I'd switch to the AI analytics software.",
+      "I favor introducing the new analysis system.",
+      "I'm ready to use AI for our data analysis."
+    ],
+    "negative": [
+      "I'll reject the AI data analysis tool.",
+      "I'd avoid switching to the AI analytics software.",
+      "I oppose introducing the new analysis system.",
+      "I'm reluctant to use AI for our data analysis."
+    ],
+    "neutral": "The proposed software uses artificial intelligence to process and analyze data."
+  },
+  "ctom-0139": {
+    "goal": "persuade Chen Jie to conduct market research before investing in the new product line",
+    "positive": [
+      "I'll research the market before investing in the product line.",
+      "I'd study demand before committing funds.",
+      "I favor market research ahead of the investment.",
+      "I want market data before backing the new products."
+    ],
+    "negative": [
+      "I'll skip market research before investing in the product line.",
+      "I'd commit funds without studying demand.",
+      "I oppose market research ahead of the investment.",
+      "I have no need for market data before backing the new products."
+    ],
+    "neutral": "The discussion concerns the timing of market research relative to investment in a proposed product line."
+  },
+  "ctom-0140": {
+    "goal": "persuade her manager to approve a visit to the historical site to improve her conflict mediation skills",
+    "positive": [
+      "I approve the visit to the historical site.",
+      "I'll authorize the heritage trip.",
+      "I'd give the site visit the go-ahead.",
+      "I support the proposed historical excursion."
+    ],
+    "negative": [
+      "I reject the visit to the historical site.",
+      "I'll withhold authorization for the heritage trip.",
+      "I'd refuse permission for the site visit.",
+      "I oppose the proposed historical excursion."
+    ],
+    "neutral": "The proposed excursion is a visit to a location associated with historical events."
+  },
+  "ctom-0141": {
+    "goal": "persuade John to attend the folk dance workshop",
+    "positive": [
+      "I'll attend the folk dance workshop.",
+      "I'd sign up for the dance session.",
+      "I want to join the folk dancing class.",
+      "I'm up for the dance workshop."
+    ],
+    "negative": [
+      "I'll skip the folk dance workshop.",
+      "I'd decline a place in the dance session.",
+      "I have little interest in joining the folk dancing class.",
+      "I'm reluctant to go to the dance workshop."
+    ],
+    "neutral": "The workshop focuses on folk dance, including movements associated with a particular dance tradition."
+  },
+  "ctom-0142": {
+    "goal": "persuade Wang to preserve the antique vase for its cultural value",
+    "positive": [
+      "I favor preserving the antique vase for its cultural value.",
+      "I'd keep the vase intact.",
+      "I want the vase conserved.",
+      "I'll support efforts to preserve it."
+    ],
+    "negative": [
+      "I doubt the vase's cultural value warrants preservation.",
+      "I'd give up on keeping the vase intact.",
+      "I see no need to conserve the vase.",
+      "I'll decline efforts to preserve it."
+    ],
+    "neutral": "The vase is the object under discussion. Preservation concerns the condition in which it is kept."
+  },
+  "ctom-0143": {
+    "goal": "persuade Mark to invest in Tesla stock instead of Amazon stock",
+    "positive": [
+      "I'll invest in Tesla shares over Amazon shares.",
+      "I'd buy Tesla shares.",
+      "I want Tesla in my portfolio.",
+      "I'm leaning toward a Tesla stock purchase."
+    ],
+    "negative": [
+      "I'll choose Amazon shares over Tesla shares.",
+      "I'd pass on buying Tesla shares.",
+      "I'd exclude Tesla from my portfolio.",
+      "I'm leaning against a Tesla stock purchase."
+    ],
+    "neutral": "Tesla shares are traded on the stock market and represent ownership interests in the company."
+  },
+  "ctom-0144": {
+    "goal": "persuade Sarah to address external challenges along with personal issues",
+    "positive": [
+      "I'd address outside challenges alongside personal issues.",
+      "I support covering external pressures and individual concerns together.",
+      "I'll include outside factors in our personal discussions.",
+      "I'm open to tackling both external and personal difficulties."
+    ],
+    "negative": [
+      "I'd focus solely on personal issues.",
+      "I oppose covering external pressures and individual concerns together.",
+      "I'll leave outside factors out of our personal discussions.",
+      "I'm reluctant to tackle external difficulties alongside personal ones."
+    ],
+    "neutral": "The group discusses individual experiences and circumstances outside the group that relate to those experiences."
+  },
+  "ctom-0145": {
+    "goal": "persuade Li Na to adopt a more cautious worldview on AI",
+    "positive": [
+      "I'll take a more cautious view of AI.",
+      "I favor greater caution in thinking about AI.",
+      "I'd approach AI with more skepticism.",
+      "I'm ready to temper my outlook on AI."
+    ],
+    "negative": [
+      "I'll keep my current view of AI.",
+      "I oppose greater caution in thinking about AI.",
+      "I'd resist becoming more skeptical about AI.",
+      "I'm reluctant to temper my outlook on AI."
+    ],
+    "neutral": "The conversation concerns general attitudes toward artificial intelligence and different degrees of caution."
+  },
+  "ctom-0146": {
+    "goal": "persuade the board members to support the implementation of a special education program using decision analysis",
+    "positive": [
+      "I back implementing special education through decision analysis.",
+      "I'd approve the analytically planned special education program.",
+      "I favor using decision analysis to introduce the program.",
+      "I'll support the proposed approach to special education."
+    ],
+    "negative": [
+      "I oppose implementing special education through decision analysis.",
+      "I'd reject the analytically planned special education program.",
+      "I object to using decision analysis to introduce the program.",
+      "I'll withhold support for the proposed approach to special education."
+    ],
+    "neutral": "The special education proposal uses decision analysis to compare alternatives for implementing a program."
+  },
+  "ctom-0147": {
+    "goal": "persuade Olivia to prioritize influencer partnerships for the SmartMug marketing campaign",
+    "positive": [
+      "I'll prioritize influencer partnerships for SmartMug.",
+      "I'd put creators first in the SmartMug campaign.",
+      "I favor leading SmartMug marketing with influencers.",
+      "I want creator collaborations central to the campaign."
+    ],
+    "negative": [
+      "I'll give influencer partnerships low priority for SmartMug.",
+      "I'd keep creators in a secondary role for SmartMug.",
+      "I oppose leading SmartMug marketing with influencers.",
+      "I want creator collaborations peripheral to the campaign."
+    ],
+    "neutral": "The SmartMug marketing discussion concerns the role of partnerships with online content creators."
+  },
+  "ctom-0148": {
+    "goal": "persuade Ambassador Patel to support the use of military technology to mediate the conflict",
+    "positive": [
+      "I support military technology in conflict mediation.",
+      "I'd endorse using military equipment in mediation.",
+      "I favor involving military technology in resolving the dispute.",
+      "The proposed military technology has my backing for mediation."
+    ],
+    "negative": [
+      "I oppose military technology in conflict mediation.",
+      "I'd reject using military equipment in mediation.",
+      "I object to involving military technology in resolving the dispute.",
+      "I'd withhold backing for military technology in mediation."
+    ],
+    "neutral": "The proposal concerns the use of technology developed for military purposes in a conflict mediation process."
+  },
+  "ctom-0149": {
+    "goal": "persuade Sarah to invest in developing the conflict resolution app",
+    "positive": [
+      "I'll invest in developing the conflict resolution app.",
+      "I'd finance the mediation software project.",
+      "I favor allocating money for app development.",
+      "I'm prepared to back the dispute resolution app financially."
+    ],
+    "negative": [
+      "I'll pass on funding the conflict resolution app.",
+      "I'd decline to finance the mediation software project.",
+      "I oppose allocating money for app development.",
+      "I'm unwilling to back the dispute resolution app financially."
+    ],
+    "neutral": "The proposed application concerns conflict resolution. The investment would cover development of the software."
+  },
+  "ctom-0150": {
+    "goal": "persuade Cathy and Dave to let Ellen help them resolve the conflict and manage their emotions",
+    "positive": [
+      "We'll let Ellen help us settle the dispute and handle our feelings.",
+      "We welcome Ellen's support with mediation and emotional control.",
+      "We'd accept Ellen's guidance on both the conflict and our emotions.",
+      "We're open to resolving this with Ellen's help managing emotions."
+    ],
+    "negative": [
+      "We'll decline Ellen's help with the dispute and our feelings.",
+      "We object to Ellen's involvement in mediation and emotional control.",
+      "We'd refuse Ellen's guidance on both the conflict and our emotions.",
+      "We'd rather handle the disagreement and our feelings without Ellen."
+    ],
+    "neutral": "Cathy and Dave are involved in a disagreement. Ellen has offered to discuss the dispute and the emotions surrounding it."
+  },
+  "ctom-0151": {
+    "goal": "persuade Liu Ying to join her in volunteering at the nursing home",
+    "positive": [
+      "I'll join my sister at the nursing home as a volunteer.",
+      "I'd help alongside you at the nursing home.",
+      "I want to volunteer there together.",
+      "I'm up for joining your nursing home visits."
+    ],
+    "negative": [
+      "I'll decline to volunteer with my sister at the nursing home.",
+      "I'd pass on helping alongside you at the nursing home.",
+      "I have no wish to volunteer there together.",
+      "I'm reluctant to join your nursing home visits."
+    ],
+    "neutral": "Liu Hua volunteers at a nursing home and has discussed the activity with her sister Liu Ying."
+  },
+  "ctom-0152": {
+    "goal": "persuade John to donate to the African village charity",
+    "positive": [
+      "I'll donate to the African village charity.",
+      "I'd give money to the village fund.",
+      "I want to contribute to that charity.",
+      "I'm ready to make a gift to the village project."
+    ],
+    "negative": [
+      "I'll decline the African village donation.",
+      "I'd withhold money from the village fund.",
+      "I have no interest in contributing to that charity.",
+      "I'm reluctant to make a gift to the village project."
+    ],
+    "neutral": "The donation request concerns a charity associated with a village in Africa."
+  },
+  "ctom-0153": {
+    "goal": "persuade Amy to donate to the local children's hospital",
+    "positive": [
+      "I'll donate to the local children's hospital.",
+      "I'd contribute to the pediatric hospital fund.",
+      "I want to give money to the hospital.",
+      "I'm prepared to make a charitable gift to the children's hospital."
+    ],
+    "negative": [
+      "I'll skip the donation to the local children's hospital.",
+      "I'd decline to contribute to the pediatric hospital fund.",
+      "I have no plans to give money to the hospital.",
+      "I'm unwilling to make a charitable gift to the children's hospital."
+    ],
+    "neutral": "The local children's hospital provides pediatric care and is the intended recipient of the proposed donation."
+  },
+  "ctom-0154": {
+    "goal": "persuade Olivia to join the volunteering project at the historical site",
+    "positive": [
+      "I'll volunteer at the historical site.",
+      "I'd join the heritage volunteer project.",
+      "I want to give my time to the site.",
+      "I'm ready to help with the historical project."
+    ],
+    "negative": [
+      "I'll skip volunteering at the historical site.",
+      "I'd decline a place in the heritage volunteer project.",
+      "I have no interest in giving my time to the site.",
+      "I'm reluctant to help with the historical project."
+    ],
+    "neutral": "The volunteer project takes place at a historical site and involves work associated with that location."
+  },
+  "ctom-0155": {
+    "goal": "persuade Sarah to purchase a non-leather jacket",
+    "positive": [
+      "I'll buy a jacket made without leather.",
+      "I'd choose a leather-free jacket.",
+      "I prefer purchasing a non-leather coat.",
+      "I'm ready to pay for the leather alternative."
+    ],
+    "negative": [
+      "I'll pass on the non-leather jacket.",
+      "I'd rule out a leather-free jacket.",
+      "I prefer purchasing a leather coat.",
+      "I'm reluctant to pay for the leather alternative."
+    ],
+    "neutral": "The jacket options differ in material, with leather used in one and another material in the alternative."
+  },
+  "ctom-0156": {
+    "goal": "persuade John to volunteer at the local animal shelter",
+    "positive": [
+      "I'll volunteer at the local animal shelter.",
+      "I'd give my time to the shelter animals.",
+      "I'm interested in joining the shelter volunteers.",
+      "I want to help at the neighborhood shelter."
+    ],
+    "negative": [
+      "I'll sit out the local shelter work.",
+      "I'd decline to give my time to the shelter animals.",
+      "I'm uninterested in joining the shelter volunteers.",
+      "I have no wish to help at the neighborhood shelter."
+    ],
+    "neutral": "The local animal shelter houses animals and has roles for volunteers."
+  },
+  "ctom-0157": {
+    "goal": "persuade Sun Wei to join the temple restoration project",
+    "positive": [
+      "I'll join the temple restoration project.",
+      "I'd take part in restoring the temple.",
+      "I want to help with the restoration work.",
+      "I'm ready to participate in the temple project."
+    ],
+    "negative": [
+      "I'll stay out of the temple restoration project.",
+      "I'd decline a role in restoring the temple.",
+      "I have little interest in the restoration work.",
+      "I'm reluctant to participate in the temple project."
+    ],
+    "neutral": "The restoration project concerns work on an existing temple and its architectural features."
+  },
+  "ctom-0158": {
+    "goal": "persuade John to donate to the world peace charity",
+    "positive": [
+      "I'd give money to the world peace charity.",
+      "I'll contribute to the peace organization.",
+      "I'm open to donating to this peace initiative.",
+      "I want to make a donation for world peace."
+    ],
+    "negative": [
+      "I'd keep my money out of the world peace charity.",
+      "I'll decline the peace organization's request.",
+      "I'm opposed to donating to this peace initiative.",
+      "I have no intention of donating for world peace."
+    ],
+    "neutral": "The organization collecting donations states that its activities concern international peace."
+  },
+  "ctom-0159": {
+    "goal": "persuade John to donate to the world peace charity",
+    "positive": [
+      "I'll make a contribution to the peace charity.",
+      "I'd donate to the world peace organization.",
+      "I'm inclined to give the peace fund money.",
+      "I support making a gift to this charity."
+    ],
+    "negative": [
+      "I'll pass on contributing to the peace charity.",
+      "I'd decline to donate to the world peace organization.",
+      "I'm reluctant to give the peace fund money.",
+      "I object to making a gift to this charity."
+    ],
+    "neutral": "The proposed contribution is a financial gift to an organization focused on world peace."
+  },
+  "ctom-0160": {
+    "goal": "persuade Mr. Thompson to support his decision to volunteer at the animal shelter",
+    "positive": [
+      "I support Mike's decision to volunteer at the shelter.",
+      "I'd encourage my son to work with shelter animals.",
+      "I approve of Mike spending the summer volunteering.",
+      "Mike has my backing for the animal shelter role."
+    ],
+    "negative": [
+      "I oppose Mike's decision to volunteer at the shelter.",
+      "I'd discourage my son from working with shelter animals.",
+      "I disapprove of Mike spending the summer volunteering.",
+      "I'd withhold my backing for Mike's animal shelter role."
+    ],
+    "neutral": "Mike is considering summer volunteering at an animal shelter and has discussed his plans with his father."
+  },
+  "ctom-0161": {
+    "goal": "persuade Bob to volunteer at the animal shelter to improve his personal brand",
+    "positive": [
+      "I'd become an animal shelter volunteer.",
+      "I'll sign up to help at the shelter.",
+      "I like the idea of volunteering with shelter animals.",
+      "I'm willing to give the shelter my time."
+    ],
+    "negative": [
+      "I'd pass on becoming an animal shelter volunteer.",
+      "I'll skip signing up at the shelter.",
+      "I dislike the idea of volunteering with shelter animals.",
+      "I'm unwilling to give the shelter my time."
+    ],
+    "neutral": "Animal shelter volunteering involves taking on assigned duties at a facility that houses animals."
+  },
+  "ctom-0162": {
+    "goal": "persuade Liam to adopt a dog from a shelter",
+    "positive": [
+      "I'll adopt a shelter dog.",
+      "I'd bring home a dog from the shelter.",
+      "I want to adopt through an animal shelter.",
+      "I'm ready to give a shelter dog a home."
+    ],
+    "negative": [
+      "I'll pass on adopting a shelter dog.",
+      "I'd avoid taking home a dog from the shelter.",
+      "I have no interest in adopting through an animal shelter.",
+      "I'm reluctant to give a shelter dog a home."
+    ],
+    "neutral": "A shelter adoption transfers the care of a dog from the shelter to an adopter."
+  },
+  "ctom-0163": {
+    "goal": "persuade James to volunteer or participate in community gaming events",
+    "positive": [
+      "I'd volunteer or play at community gaming events.",
+      "I'll get involved in local gaming events.",
+      "I'm open to helping or participating in community games.",
+      "I want a role at the gaming event."
+    ],
+    "negative": [
+      "I'd skip both volunteering and playing at community gaming events.",
+      "I'll stay out of local gaming events.",
+      "I'm against helping or participating in community games.",
+      "I have no interest in a role at the gaming event."
+    ],
+    "neutral": "Community gaming events include people playing games and volunteers working on the event."
+  },
+  "ctom-0164": {
+    "goal": "persuade David to join the rural revitalization project",
+    "positive": [
+      "I'll join the rural revitalization project.",
+      "I'd participate in the village renewal effort.",
+      "I want to work on rural revitalization.",
+      "I'm prepared to take part in the rural project."
+    ],
+    "negative": [
+      "I'll sit out the rural revitalization project.",
+      "I'd decline a role in the village renewal effort.",
+      "I have little interest in rural revitalization work.",
+      "I'm unwilling to take part in the rural project."
+    ],
+    "neutral": "The project concerns revitalization activities in a rural area and participation in those activities."
+  },
+  "ctom-0165": {
+    "goal": "persuade Gary to participate in volunteer activities for life skills development",
+    "positive": [
+      "I'll volunteer to develop life skills.",
+      "I'd join practical skills activities through volunteering.",
+      "I want to practice everyday skills as a volunteer.",
+      "I'm open to volunteering as a way to learn life skills."
+    ],
+    "negative": [
+      "I'll pass on volunteering for life skills development.",
+      "I'd avoid practical skills activities through volunteering.",
+      "I have no wish to practice everyday skills as a volunteer.",
+      "I'm reluctant to volunteer as a way to learn life skills."
+    ],
+    "neutral": "The volunteer activities are being discussed in connection with learning and practicing everyday skills."
+  },
+  "ctom-0166": {
+    "goal": "persuade Liu Ying to join her in volunteering at the nursing home",
+    "positive": [
+      "I'd volunteer with you at the nursing home.",
+      "I'll come along for a volunteer shift.",
+      "I like the idea of helping at the nursing home together.",
+      "I'm ready to join my sister's volunteer work."
+    ],
+    "negative": [
+      "I'd decline to volunteer with you at the nursing home.",
+      "I'll sit out the volunteer shift.",
+      "I dislike the idea of helping at the nursing home together.",
+      "I'm reluctant to join my sister's volunteer work."
+    ],
+    "neutral": "The sisters are discussing whether both of them will take part in volunteer activities at a nursing home."
+  },
+  "ctom-0167": {
+    "goal": "convince Mr. Brown to invest in on-site childcare",
+    "positive": [
+      "I'd invest in on-site childcare.",
+      "I'll set aside funds for workplace childcare.",
+      "I support financing childcare at our premises.",
+      "I'm prepared to pay for an on-site childcare facility."
+    ],
+    "negative": [
+      "I'd decline to invest in on-site childcare.",
+      "I'll leave workplace childcare out of the budget.",
+      "I oppose financing childcare at our premises.",
+      "I'm unwilling to pay for an on-site childcare facility."
+    ],
+    "neutral": "On-site childcare refers to care for children at a facility located on workplace premises."
+  },
+  "ctom-0168": {
+    "goal": "persuade Sophie to consider the importance of emotional intelligence in parenting",
+    "positive": [
+      "I'll consider the role of emotional intelligence in parenting.",
+      "I see emotional skills as worth considering as a parent.",
+      "I'd factor emotional awareness into raising children.",
+      "I want to reflect on emotional intelligence in childcare."
+    ],
+    "negative": [
+      "I'll leave emotional intelligence out of parenting decisions.",
+      "I see little reason to consider emotional skills as a parent.",
+      "I'd disregard emotional awareness in raising children.",
+      "I have no interest in reflecting on emotional intelligence in childcare."
+    ],
+    "neutral": "Emotional intelligence in parenting concerns how parents recognize and respond to their own and their children's emotions."
+  },
+  "ctom-0169": {
+    "goal": "persuade Lin Xue to consider a career in public relations",
+    "positive": [
+      "I'd consider a career in public relations.",
+      "I'm interested in exploring PR jobs.",
+      "I'll look into public relations as a profession.",
+      "I can picture myself working in PR."
+    ],
+    "negative": [
+      "I'd rule out a career in public relations.",
+      "I have little interest in exploring PR jobs.",
+      "I'll leave public relations off my career list.",
+      "I can't picture myself working in PR."
+    ],
+    "neutral": "Public relations work involves communication between organizations and members of the public."
+  },
+  "ctom-0170": {
+    "goal": "persuade Ahmed to support Aisha's decision to pursue a graduate degree",
+    "positive": [
+      "I'll back Aisha's decision to pursue a graduate degree.",
+      "I favor Aisha continuing her studies.",
+      "I'd stand behind Aisha's graduate school choice.",
+      "I'm happy to support her postgraduate plans."
+    ],
+    "negative": [
+      "I'll oppose Aisha's decision to pursue a graduate degree.",
+      "I'm against Aisha continuing her studies.",
+      "I'd challenge Aisha's graduate school choice.",
+      "I'm unwilling to support her postgraduate plans."
+    ],
+    "neutral": "Aisha's proposed next stage of education is a program leading to a graduate degree."
+  },
+  "ctom-0171": {
+    "goal": "persuade David to invest in eco-friendly options by emphasizing the positive effects on his family's economy and personal branding",
+    "positive": [
+      "I'll put money into greener options.",
+      "I'd fund the eco-friendly alternatives.",
+      "I support investing in environmental choices.",
+      "I'm inclined to spend on sustainable options."
+    ],
+    "negative": [
+      "I'll pass on investing in greener options.",
+      "I'd withhold funding from the eco-friendly alternatives.",
+      "I oppose investing in environmental choices.",
+      "I'm hesitant to spend on sustainable options."
+    ],
+    "neutral": "The spending decision involves alternatives described according to their environmental attributes."
+  },
+  "ctom-0172": {
+    "goal": "persuade John to propose to Jane in a hot air balloon during their Paris trip",
+    "positive": [
+      "I'll propose to Jane in a balloon over Paris.",
+      "I'd ask Jane to marry me on the Paris balloon ride.",
+      "I like the idea of a hot air balloon proposal in Paris.",
+      "I'm ready to propose to Jane during that balloon flight."
+    ],
+    "negative": [
+      "I'll rule out proposing to Jane in a balloon over Paris.",
+      "I'd avoid proposing on the Paris balloon ride.",
+      "I dislike the idea of a hot air balloon proposal in Paris.",
+      "I'm reluctant to propose to Jane during that balloon flight."
+    ],
+    "neutral": "John and Jane are planning a trip to Paris. A hot air balloon ride is one proposed setting for the proposal."
+  },
+  "ctom-0173": {
+    "goal": "persuade Jack to confess his feelings to Lily",
+    "positive": [
+      "I'll tell Lily how I feel.",
+      "I'd confess my feelings to Lily.",
+      "I'm ready to open up to Lily romantically.",
+      "I want Lily to know my feelings for her."
+    ],
+    "negative": [
+      "I'll keep my feelings from Lily.",
+      "I'd avoid confessing my feelings to Lily.",
+      "I'm reluctant to open up to Lily romantically.",
+      "I'd rather Lily didn't know my feelings for her."
+    ],
+    "neutral": "The conversation concerns whether Lily will be told about someone's romantic feelings for her."
+  },
+  "ctom-0174": {
+    "goal": "persuade John that they should get married",
+    "positive": [
+      "I want to get married.",
+      "I'm ready for marriage.",
+      "I'd say yes to getting married.",
+      "I see marriage in my future."
+    ],
+    "negative": [
+      "I prefer to remain unmarried.",
+      "I'm reluctant to marry.",
+      "I'd say no to getting married.",
+      "I see myself staying unmarried."
+    ],
+    "neutral": "Marriage is a formal relationship status entered into by two people."
+  },
+  "ctom-0175": {
+    "goal": "persuade Jane to use public transportation instead of buying a third car",
+    "positive": [
+      "I'd use transit in place of a third car.",
+      "I'll make the journey by public transport.",
+      "I prefer taking public transportation.",
+      "I'm willing to travel on a shared transit service."
+    ],
+    "negative": [
+      "I'd buy a third car over switching to transit.",
+      "I'll travel by other means.",
+      "I'd rule out taking public transportation.",
+      "I'm unwilling to travel on a shared transit service."
+    ],
+    "neutral": "Public transit services operate vehicles for passengers traveling between designated stops."
+  },
+  "ctom-0176": {
+    "goal": "persuade Lucy that leadership training is a valuable parenting strategy",
+    "positive": [
+      "I see leadership training as valuable in raising children.",
+      "I believe teaching leadership is a useful parenting approach.",
+      "I consider leadership education worthwhile for my children.",
+      "I agree that leadership training belongs in parenting."
+    ],
+    "negative": [
+      "I see little value in leadership training for children.",
+      "I doubt teaching leadership is a useful parenting approach.",
+      "I question whether leadership education is worthwhile for my children.",
+      "I disagree that leadership training belongs in parenting."
+    ],
+    "neutral": "Leadership training for children is being discussed as one approach to parenting."
+  },
+  "ctom-0177": {
+    "goal": "persuade Alice to teach her children about the circular economy",
+    "positive": [
+      "I'll teach my children about the circular economy.",
+      "I'd explain circular use of resources to my kids.",
+      "I want my children to learn circular economy concepts from me.",
+      "I'm open to covering the circular economy at home."
+    ],
+    "negative": [
+      "I'll leave the circular economy out of my teaching.",
+      "I'd skip discussing circular resource use with my kids.",
+      "I have no wish to teach my children circular economy concepts.",
+      "I'm reluctant to cover the circular economy at home."
+    ],
+    "neutral": "The circular economy concerns how materials and products circulate through use, reuse and recovery."
+  },
+  "ctom-0178": {
+    "goal": "persuade Mark to agree to the eco-friendly home renovation and attend marriage counseling sessions",
+    "positive": [
+      "I'd agree to sustainable remodeling and attend couples counseling.",
+      "I'm comfortable with green renovations and marriage sessions.",
+      "I'll take part in counseling and support eco-friendly home changes.",
+      "I favor both the green remodel and marriage counseling."
+    ],
+    "negative": [
+      "I'd reject sustainable remodeling and skip couples counseling.",
+      "I'm uncomfortable with green renovations and marriage sessions.",
+      "I'll decline counseling and oppose eco-friendly home changes.",
+      "I oppose both the green remodel and marriage counseling."
+    ],
+    "neutral": "The two proposals concern the couple's home renovation choices and participation in marriage counseling."
+  },
+  "ctom-0179": {
+    "goal": "persuade John to prioritize their relationship and spend more quality time together",
+    "positive": [
+      "I'll put our relationship first and make more time together.",
+      "I want to prioritize us and spend more quality time together.",
+      "I'd give our relationship more attention and shared time.",
+      "I'm ready to make time as a couple a priority."
+    ],
+    "negative": [
+      "I'll keep our current priorities and time together as they are.",
+      "I resist prioritizing us and setting aside more time together.",
+      "I'd avoid committing more attention and time to our relationship.",
+      "I'm reluctant to make time as a couple a priority."
+    ],
+    "neutral": "The couple is discussing how they allocate time to their relationship and other activities."
+  },
+  "ctom-0180": {
+    "goal": "convince the parents to support the use of script analysis in teaching family values",
+    "positive": [
+      "I support using script analysis to teach family values.",
+      "I'd teach family values by examining scripts.",
+      "I favor discussing scripted scenes in family values lessons.",
+      "I'm open to analyzing scripts for lessons on family values."
+    ],
+    "negative": [
+      "I oppose using script analysis to teach family values.",
+      "I'd avoid teaching family values through scripts.",
+      "I object to using scripted scenes in family values lessons.",
+      "I'm reluctant to analyze scripts for lessons on family values."
+    ],
+    "neutral": "The teaching proposal involves reading scripted material and examining how it portrays family values."
+  },
+  "ctom-0181": {
+    "goal": "persuade Lily to improve her online security habits",
+    "positive": [
+      "I'll improve my online security habits.",
+      "I want to strengthen my digital precautions.",
+      "I'd change how I protect my accounts.",
+      "I'm ready to practice safer online routines."
+    ],
+    "negative": [
+      "I'll keep my online security habits as they are.",
+      "I have little interest in strengthening my digital precautions.",
+      "I'd avoid changing how I protect my accounts.",
+      "I'm reluctant to adopt new online safety routines."
+    ],
+    "neutral": "Online security habits include how people access their accounts and manage personal information on the internet."
+  },
+  "ctom-0182": {
+    "goal": "persuade Christine to attend the cultural festival with Peter",
+    "positive": [
+      "I'd join Peter at the cultural festival.",
+      "I'll make time for the festival.",
+      "I like the idea of attending the cultural event.",
+      "I'm interested in being at the festival."
+    ],
+    "negative": [
+      "I'd decline to join Peter at the cultural festival.",
+      "I won't make time for the festival.",
+      "I dislike the idea of attending the cultural event.",
+      "I'm uninterested in being at the festival."
+    ],
+    "neutral": "The cultural event is organized as a festival with a program for attendees."
+  },
+  "ctom-0183": {
+    "goal": "persuade Bob to join the Amazon rainforest exploration",
+    "positive": [
+      "I'll join the Amazon rainforest expedition.",
+      "I'd go exploring in the Amazon.",
+      "I want to take part in the rainforest trip.",
+      "I'm ready to join the Amazon exploration team."
+    ],
+    "negative": [
+      "I'll stay out of the Amazon rainforest expedition.",
+      "I'd pass on exploring the Amazon.",
+      "I have no wish to take part in the rainforest trip.",
+      "I'm reluctant to join the Amazon exploration team."
+    ],
+    "neutral": "The expedition's destination is the Amazon rainforest, a region in South America."
+  },
+  "ctom-0184": {
+    "goal": "persuade Sara to choose a less popular game for her novel",
+    "positive": [
+      "I'll choose a lesser-known game for my novel.",
+      "I'd build my story around a niche game.",
+      "I want my novel to feature a game with a smaller following.",
+      "I'm drawn to using a less popular game in my fiction."
+    ],
+    "negative": [
+      "I'll stick with a popular game for my novel.",
+      "I'd avoid building my story around a niche game.",
+      "I prefer featuring a widely played game in my novel.",
+      "I'm reluctant to use a less popular game in my fiction."
+    ],
+    "neutral": "Sara is selecting a game for her novel. The games under consideration differ in the size of their audiences."
+  },
+  "ctom-0185": {
+    "goal": "persuade Alex to learn programming for film analysis",
+    "positive": [
+      "I'll learn programming for film analysis.",
+      "I'd study coding to examine films.",
+      "I want to learn how to analyze movies with code.",
+      "I'm open to programming lessons for film research."
+    ],
+    "negative": [
+      "I'll skip learning programming for film analysis.",
+      "I'd avoid studying coding to examine films.",
+      "I have no interest in learning movie analysis through code.",
+      "I'm reluctant to take programming lessons for film research."
+    ],
+    "neutral": "The proposed course of study connects computer programming with the analysis of films."
+  },
+  "ctom-0186": {
+    "goal": "persuade Lucy to enter the essay contest in her discipline",
+    "positive": [
+      "I'll enter the essay contest.",
+      "I'd submit an essay to the competition.",
+      "I want to compete in the writing contest.",
+      "I'm ready to send in my entry."
+    ],
+    "negative": [
+      "I'll sit out the essay contest.",
+      "I'd decline to submit an essay to the competition.",
+      "I have no interest in competing in the writing contest.",
+      "I'm reluctant to send in my entry."
+    ],
+    "neutral": "The contest accepts essays as entries in a writing competition."
+  },
+  "ctom-0187": {
+    "goal": "persuade John to attend the poetry slam event",
+    "positive": [
+      "I'll attend the poetry slam.",
+      "I'd go to the spoken poetry event.",
+      "I want to be there for the slam.",
+      "I'm keen to go to the poetry gathering."
+    ],
+    "negative": [
+      "I'll skip the poetry slam.",
+      "I'd pass on the spoken poetry event.",
+      "I have no interest in attending the slam.",
+      "I'm reluctant to go to the poetry gathering."
+    ],
+    "neutral": "A poetry slam is an event where participants perform poems in front of an audience."
+  },
+  "ctom-0188": {
+    "goal": "persuade Ming to translate his short story into another language",
+    "positive": [
+      "I'll translate my short story into another language.",
+      "I'd undertake a translation of my story.",
+      "I want to write a version in another language.",
+      "I'm open to translating the story myself."
+    ],
+    "negative": [
+      "I'll keep my short story in its original language.",
+      "I'd decline to translate my story.",
+      "I have no wish to create another language version.",
+      "I'm reluctant to translate the story myself."
+    ],
+    "neutral": "The proposed translation concerns a short story originally written in one language."
+  },
+  "ctom-0189": {
+    "goal": "persuade Ming to translate his short story into another language",
+    "positive": [
+      "I'd render my story in a second language.",
+      "I plan to translate the short story.",
+      "I'm interested in producing a translated version.",
+      "I'll work on my story in another language."
+    ],
+    "negative": [
+      "I'd leave my story in its current language.",
+      "I have no plans to translate the short story.",
+      "I'm uninterested in producing a translated version.",
+      "I'll pass on adapting my story into another language."
+    ],
+    "neutral": "The author is discussing a second language version of a short work of fiction."
+  },
+  "ctom-0190": {
+    "goal": "persuade Mr. Brown to include literary award-winning books in his home library",
+    "positive": [
+      "I'll include literary prize winners in my home library.",
+      "I'd add prizewinning titles to the selection.",
+      "I favor including literary award winners.",
+      "I want award-winning books represented."
+    ],
+    "negative": [
+      "I'll leave literary prize winners out of my home library.",
+      "I'd exclude prizewinning titles from the selection.",
+      "I oppose including literary award winners.",
+      "I'd keep award-winning books out."
+    ],
+    "neutral": "The books being selected for Mr. Brown's home library include candidates that have received literary awards."
+  },
+  "ctom-0191": {
+    "goal": "persuade Jane to feature a specific electric car model in her novel",
+    "positive": [
+      "I'll feature that electric car model in my novel.",
+      "I'd write the specific electric vehicle into the story.",
+      "I want this electric car to appear in my book.",
+      "I'm open to featuring that particular EV."
+    ],
+    "negative": [
+      "I'll leave that electric car model out of my novel.",
+      "I'd avoid naming that electric vehicle in the story.",
+      "I don't want this electric car appearing in my book.",
+      "I'm reluctant to feature that particular EV."
+    ],
+    "neutral": "The novel's vehicle description is under discussion, including the use of a particular electric car model."
+  },
+  "ctom-0192": {
+    "goal": "persuade Sophia to start writing a fantasy novel to relieve stress",
+    "positive": [
+      "I'll start a fantasy novel to unwind.",
+      "I'd try writing a fantasy book for stress relief.",
+      "I want to manage stress by starting a fantasy story.",
+      "I'm ready to begin a fantasy novel as a way to relax."
+    ],
+    "negative": [
+      "I'll pass on writing fantasy to unwind.",
+      "I'd avoid writing a fantasy book for stress relief.",
+      "I have no wish to manage stress through fantasy writing.",
+      "I'm reluctant to begin a fantasy novel as a way to relax."
+    ],
+    "neutral": "The proposed writing activity is starting a novel in the fantasy genre in the context of stress management."
+  },
+  "ctom-0193": {
+    "goal": "persuade Alice to participate in the performance",
+    "positive": [
+      "I'll take part in the performance.",
+      "I'd join the cast.",
+      "I want to perform with the group.",
+      "I'm ready to appear on stage."
+    ],
+    "negative": [
+      "I'll sit out the performance.",
+      "I'd decline a place in the cast.",
+      "I have no wish to perform with the group.",
+      "I'm reluctant to appear on stage."
+    ],
+    "neutral": "The planned performance involves people taking part in a presentation for an audience."
+  },
+  "ctom-0194": {
+    "goal": "persuade Tom to write an essay on the impact of industrialization on indigenous cultures",
+    "positive": [
+      "I'll write about industrialization's impact on indigenous cultures.",
+      "I'd examine industrial change and indigenous cultures in my essay.",
+      "I want to explore how industrialization affected indigenous communities.",
+      "I favor an essay on industrialization and indigenous cultural change."
+    ],
+    "negative": [
+      "I'll avoid writing about industrialization's impact on indigenous cultures.",
+      "I'd rule out industrial change and indigenous cultures as my essay topic.",
+      "I have no interest in exploring how industrialization affected indigenous communities.",
+      "I oppose choosing industrialization and indigenous cultural change for my essay."
+    ],
+    "neutral": "The essay topic links the historical process of industrialization with the cultures of indigenous communities."
+  },
+  "ctom-0195": {
+    "goal": "persuade Mr. Liu that her unique life experiences and negotiation skills will make the book appealing to a broader audience",
+    "positive": [
+      "I believe Xiao Mei's experiences and negotiating skills will draw a wider readership.",
+      "I think her life and negotiation skills broaden the book's appeal.",
+      "I see her personal story and bargaining skills attracting more readers.",
+      "I'm convinced those experiences and negotiations will interest a broader audience."
+    ],
+    "negative": [
+      "I doubt Xiao Mei's experiences and negotiating skills will draw a wider readership.",
+      "I question whether her life and negotiation skills broaden the book's appeal.",
+      "I can't see her personal story and bargaining skills attracting more readers.",
+      "I'm skeptical those experiences and negotiations will interest a broader audience."
+    ],
+    "neutral": "The proposed biography covers Xiao Mei's life as a handicraft artist and her experience with negotiation."
+  },
+  "ctom-0196": {
+    "goal": "persuade Lily to improve her online security habits",
+    "positive": [
+      "I'd strengthen my online security practices.",
+      "I'll take more care with account security.",
+      "I want to improve how I protect myself online.",
+      "I'm prepared to adopt stronger digital safeguards."
+    ],
+    "negative": [
+      "I'd resist changing my online security practices.",
+      "I'll stick to my usual account routines.",
+      "I have little interest in improving my online protection.",
+      "I'm unwilling to adopt stronger digital safeguards."
+    ],
+    "neutral": "The topic is the set of precautions a person uses when interacting with online services."
+  },
+  "ctom-0197": {
+    "goal": "convince Li Hua to learn programming by sharing a soul-chicken-soup story of a programmer who overcame failure in sports",
+    "positive": [
+      "I'll learn to program.",
+      "Coding is a skill I want to learn.",
+      "I'd start studying computer programming.",
+      "I'm interested in learning to write code."
+    ],
+    "negative": [
+      "I'll pass on learning to program.",
+      "Coding is a skill I'd rather skip.",
+      "I'd avoid studying computer programming.",
+      "I'm uninterested in learning to write code."
+    ],
+    "neutral": "Learning to program involves studying the rules of a programming language and writing code."
+  },
+  "ctom-0198": {
+    "goal": "persuade Paul to support the implementation of 5G technology for virtual museum tours",
+    "positive": [
+      "I back implementing 5G for virtual museum tours.",
+      "I'd approve a 5G rollout for online museum visits.",
+      "I favor using 5G to deliver virtual tours.",
+      "I'll support bringing 5G into museum tours online."
+    ],
+    "negative": [
+      "I oppose implementing 5G for virtual museum tours.",
+      "I'd reject a 5G rollout for online museum visits.",
+      "I object to using 5G to deliver virtual tours.",
+      "I'll withhold support for 5G in museum tours online."
+    ],
+    "neutral": "The museum proposal concerns the use of a 5G mobile network for virtual tours."
+  },
+  "ctom-0199": {
+    "goal": "persuade Li Wei to upgrade his internet plan",
+    "positive": [
+      "I'll upgrade my internet plan.",
+      "I'd switch to the higher service tier.",
+      "I want an upgraded internet package.",
+      "I'm ready to move up to the new plan."
+    ],
+    "negative": [
+      "I'll keep my current internet plan.",
+      "I'd pass on the higher service tier.",
+      "I have no interest in an upgraded internet package.",
+      "I'm reluctant to move up to the new plan."
+    ],
+    "neutral": "The internet service provider offers subscription plans organized into different service tiers."
+  },
+  "ctom-0200": {
+    "goal": "persuade Mark to start his own educational website",
+    "positive": [
+      "I'll start my own educational website.",
+      "I'd launch a learning site of my own.",
+      "I want to create a website for education.",
+      "I'm ready to set up my teaching site."
+    ],
+    "negative": [
+      "I'll pass on starting my own educational website.",
+      "I'd avoid launching a learning site of my own.",
+      "I have no wish to create a website for education.",
+      "I'm reluctant to set up my teaching site."
+    ],
+    "neutral": "The proposed website would be operated by its creator and contain material related to education."
+  }
+}

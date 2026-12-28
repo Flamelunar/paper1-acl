@@ -1,9 +1,0 @@
-{
-  "golden_full_token_max": 633,
-  "golden_full_token_mean": 415.828125,
-  "grpo_only_unique_decisions_seen": 198,
-  "sampled_completions": 792,
-  "samples_per_seen_decision": [
-    4
-  ]
-}

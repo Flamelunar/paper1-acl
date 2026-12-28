@@ -1,0 +1,43 @@
+"""CToMPersu, seed 101. Raw data and all seven baseline runs stay read-only."""
+import hashlib, json, random
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+BASE = ROOT/'baselines'
+DIRECT = BASE/'Baseline1_Direct'
+PROJECT = HERE.parent
+RUNS = PROJECT/'runs'
+
+def read(path):
+    return json.loads(path.read_text())
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def save(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=2)+'\n')
+    tmp.replace(path)
+
+def freeze(path, obj):
+    if path.exists() and read(path) != obj:
+        raise ValueError(f'Run inputs changed: {path}. Use another run name.')
+    save(path, obj)
+
+import sys
+sys.path.insert(0,str(BASE))
+from Baseline1_Direct.direct import CFG
+MODEL = CFG['persuader']
+DATA = Path(CFG['dataset']).parents[1]
+def public(s):
+    return {k:s[k] for k in ('background','goal','persuader','persuadee','domain')}
+
+def records(split, full=False):
+    if split not in ('Train','Dev','Eval') or (split == 'Eval' and full):
+        raise ValueError(split)
+    path = DATA/f'CToMPersu_{split}'/('CToMPersu_'+split+('' if full else '_MentalStateOnly')+'.json')
+    if sha(path) != read(DATA/'split101.json')['sha256'][str(path.relative_to(DATA))]:
+        raise ValueError(path)
+    return read(path)

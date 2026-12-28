@@ -1,7 +1,0 @@
-__pycache__/
-*.py[cod]
-.pytest_cache/
-build/
-*.egg-info/
-runs/
-data/processed/*.jsonl
