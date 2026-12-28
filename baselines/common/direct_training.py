@@ -58,12 +58,13 @@ def save(folder, policy, optimizer, step, updates):
                    stage / "state.pt")
         stage.rename(target)
     direct.write(folder / "progress.json", dict(step=step, updates=updates, latest=target.name))
-    for old in checkpoints(folder)[:-2]:
+    for old in checkpoints(folder)[:-3]:
         shutil.rmtree(old)
 
 
 def checkpoints(folder):
-    return sorted(p for p in folder.glob("step-[0-9]*") if p.name[5:].isdigit()
+    return sorted(p for p in folder.glob("step-[0-9]*") if p.name[5:].isdigit() and not p.is_symlink()
+                  and (p/"adapter_config.json").is_file()
                   and (p/"state.pt").is_file() and (p/"adapter_model.safetensors").is_file())
 
 

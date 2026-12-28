@@ -78,6 +78,22 @@ def config():
          gradient_checkpointing_kwargs={'use_reentrant':False},save_steps=50,
          save_total_limit=3,report_to='none',logging_steps=1,use_vllm=False)
 
+def link_final(out, step):
+    """Expose only the last adapter, without duplicating weights or exporting optimizer state."""
+    checkpoint = out / f"checkpoint-{step}"
+    final = out / "final"
+    final.mkdir(exist_ok=True)
+    for name in ("adapter_config.json", "adapter_model.safetensors"):
+        source = checkpoint / name
+        target = final / name
+        if not source.is_file() or not source.stat().st_size:
+            raise RuntimeError(f"Incomplete TRL checkpoint: {source}")
+        if not target.exists():
+            os.link(source, target)
+        elif not target.samefile(source):
+            raise RuntimeError(f"Unexpected final adapter: {target}")
+
+
 def main():
     if int(os.getenv('WORLD_SIZE',1))!=1:
         raise ValueError('The sender adapter requires a single training process')
@@ -104,7 +120,7 @@ def main():
             rollout_func=rollout,reward_funcs=acceptance)
     trainer.train(resume_from_checkpoint=True if any(OUT.glob('checkpoint-*')) else None)
     if trainer.state.global_step!=500:raise RuntimeError('Incomplete GRPO run')
-    policy.save_pretrained(OUT/'final',selected_adapters=['default'],safe_serialization=True)
+    link_final(OUT, trainer.state.global_step)
     freeze(OUT/'final/training.json',dict(meta,steps=500))
 
 if __name__=='__main__':
