@@ -1,6 +1,6 @@
 # Experiment data
 
-Run `python prepare.py` for the CToMPersu and Our-PMM archives. The two transfer sets are ready to read directly. Each JSONL row contains a fixed case ID and the public scenario fields. See [test-index.csv](../exp-plan/test-index.csv) for source positions and cluster keys. Use only the Train split of CToMPersu for fitting.
+Read [CToMPersu](../CToMPersu/) and [Our-PMM training data](../our-pmm/data/) directly after cloning. Both transfer sets are also ready to use. Each transfer JSONL row contains a fixed case ID and the public scenario fields. See [test-index.csv](../exp-plan/test-index.csv) for source positions and cluster keys. Use only the Train split of CToMPersu for fitting.
 
 | Directory | Evaluation data | Source and changes |
 |---|---|---|

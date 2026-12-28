@@ -15,14 +15,13 @@ conda create -n pmm python=3.11 -y
 conda activate pmm
 python -m pip install -r requirements.txt
 export PMM_MODELS="$PWD/models"
-bash reproduce.sh check
 ```
 
-check 解包并核对 CToMPersu 及 PMM 样本，验证测试索引、分词边界、搜索维度和 GRPO 掩码。另两个测试集直接读取仓库内 test.jsonl。设置 PMM_RAW 时转为从原始文件构建。建议使用大显存 GPU，单张 3090 无法完整运行默认 BF16 配置。
+**克隆后即可读取全部实验输入，无须解压或还原。** [CToMPersu](CToMPersu/) 包含原始划分和基线数据，[Our-PMM](our-pmm/data/) 包含 sft.jsonl 和 grpo.jsonl。可选命令 `bash reproduce.sh check` 用于验证测试索引、分词边界、搜索维度和 GRPO 掩码。另两个测试集直接读取仓库内 test.jsonl。设置 PMM_RAW 时转为从原始文件构建。建议使用大显存 GPU，单张 3090 无法完整运行默认 BF16 配置。
 
 ## 实验入口
 
-以下命令按需要单独执行。除 check 外涉及训练或评测。默认使用本机单卡。若已有 P1 SFT，将 PMM_SFT 设为 step-002406 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
+以下命令按需要单独执行。涉及训练或评测。默认使用本机单卡。若已有 P1 SFT，将 PMM_SFT 设为 step-002406 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
 
 ```bash
 bash reproduce.sh fit

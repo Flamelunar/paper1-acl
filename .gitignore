@@ -9,8 +9,6 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
-/CToMPersu/
-/our-pmm/data/
 /our-pmm/runs/
 /weights/
 /results/
