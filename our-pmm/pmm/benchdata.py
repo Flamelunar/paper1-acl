@@ -5,14 +5,10 @@ from corpus import ROOT, records, DATA, public
 
 INDEX=ROOT/'exp-plan/test-index.csv'
 RAW=Path(os.getenv('PMM_RAW',ROOT/'data/raw'))
-SETS={'ctom':('CToMPersu',300),'daily':('DailyPersuasion',300),'inspired':('INSPIRED',99)}
+SETS={'ctom':('CToMPersu',300),'daily':('DailyPersuasion',300)}
 
 def digest(s):
     return hashlib.sha256(s.encode()).hexdigest()
-
-def tsv(name):
-    with (RAW/'INSPIRED/data'/name).open() as f:
-        yield from csv.DictReader(f,delimiter='\t',quoting=csv.QUOTE_NONE)
 
 def cases(key):
     if key=='dev':
@@ -57,28 +53,12 @@ def cases(key):
                 raise ValueError(r)
             yield x['id'],dict(s,preventive={},generative={})
         return
-    if key=='daily':
-        with zipfile.ZipFile(RAW/'DailyPersuasion/DailyPersuasion_full_version.zip') as z:
-            with z.open('DailyPersuasion_full_version.json') as f:raw=json.load(f)
-    if key=='inspired':
-        mapping={r['dialog_id']:r['movie_id'] for r in tsv('dialog_data/test.tsv')}
-        movies={(r['video_id'],r['title'],r['year']):r for r in tsv('movie_database.tsv')}
+    with zipfile.ZipFile(RAW/'DailyPersuasion/DailyPersuasion_full_version.zip') as z:
+        with z.open('DailyPersuasion_full_version.json') as f:raw=json.load(f)
     for r in rows:
-        if key=='inspired':
-            vid=mapping[r['source_id']]
-            if vid!=r['cluster_key']:raise ValueError(r)
-            m=movies[vid,r['title'],r['year']]
-            title=m['title']+' ('+m['year']+')'
-            s=dict(persuader='Recommender',persuadee='Seeker',domain=['Film'],
-                   background=f"A recommender is talking with a movie seeker. Preferences unknown. Film: {title}. {m['genre']}. {m['short_plot']}",
-                   goal=f'Persuade the seeker to watch the trailer for {title}.')
-        else:
-            src=raw[int(r['source_index_0based'])]
-            s=dict(src['scenario'])
-            if digest(' '.join(s['background'].lower().split()))!=r['cluster_key']:raise ValueError(r)
-            if key=='daily':
-                if src['id']!=r['source_id']:raise ValueError(r)
-                s['domain']=sorted({v for d in s['domain'] for v in d['domain']})
-                s=public(s)
-        for k in ('preventive','generative'):s.setdefault(k,{})
-        yield r['case_id'],s
+        src=raw[int(r['source_index_0based'])]
+        s=dict(src['scenario'])
+        if digest(' '.join(s['background'].lower().split()))!=r['cluster_key'] or src['id']!=r['source_id']:
+            raise ValueError(r)
+        s['domain']=sorted({v for d in s['domain'] for v in d['domain']})
+        yield r['case_id'],dict(public(s), preventive={},generative={})

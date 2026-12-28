@@ -79,8 +79,6 @@ def generate(method,rows,out,seed,batch_size):
     save(out/'full_dialogues.json',rows)
 
 def score(rows,out,dataset):
-    if dataset=='inspired':
-        evaluate.SPEC['success']=('Goal: {goal}\nDialogue: {dialogue}\nReturn {"success": true} only for an explicit commitment to watch the specified trailer. Interest or requesting a link alone does not qualify. Otherwise return {"success": false}.')
     engine=direct.Engine()
     engine.load(evaluate.SPEC['model'])
     for t in range(1,5):

@@ -1,6 +1,6 @@
 # Our-PMM · Qwen3.5-9B
 
-世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 和 INSPIRED 上测试。仓库含训练代码、七种基线、测试场景和实验计划。**新版本尚未完成训练与正式评测**。[历史结果](RESULTS.md) 仅对应旧配置，不能作为本版成绩。
+世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 上测试。仓库含训练代码、七种基线、测试场景和实验计划。**新版本尚未完成训练与正式评测**。[历史结果](RESULTS.md) 仅对应旧配置，不能作为本版成绩。
 
 [主实验](exp-plan/01-主实验.md) · [消融](exp-plan/02-消融实验.md) · [分析](exp-plan/03-分析实验.md) · [模型清单](exp-plan/04-模型清单.md) · [数据来源](data/README.md)
 
@@ -10,7 +10,7 @@
 |---|---|
 | [data/CToMPersu](data/CToMPersu/) | 300 条测试场景、基线 SFT 原始 3,000 场索引及 GRPO 500 场 |
 | [data/PMM](data/PMM/) | 世界模型训练集，SFT 11,000 条，GRPO 1,000 条 |
-| [data/DailyPersuasion](data/DailyPersuasion/) 和 [data/INSPIRED](data/INSPIRED/) | 300 和 99 个迁移测试场景 |
+| [data/DailyPersuasion](data/DailyPersuasion/) 和 [data/INSPIRED](data/INSPIRED/) | 仅测试 DailyPersuasion 300 场，INSPIRED 仅存档 |
 | baselines/、our-pmm/、evaluation/ | 七个基线、世界模型、统一评估 |
 | models/ | 基础模型目录，可通过 PMM_MODELS 指向外部位置 |
 | weights/senders/、weights/PMM/q35/ | 各劝说者的适配器、世界模型的 sft 和 sft+grpo 权重 |
@@ -53,12 +53,11 @@ wait
 ```bash
 bash reproduce.sh fit
 bash reproduce.sh main
-bash reproduce.sh ablate
 ```
 
 - fit 为三个劝说者分别训练基线 6、7，只有 P1 可复用 PMM_SFT。各自的检查点位于 weights/senders/{模型名}/。用 TRL GRPOTrainer 训练基线 7，再依次训练世界模型 SFT 与 GRPO。基线 7 的标准入口为 baselines/Baseline7_SFT_GRPO/official.py，旧版 train.py 与 benchmark.py 仅供历史对照。
-- main 每组独立生成三次。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、各自的 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 results/q35/eval 下，汇总到 main.csv。
-- ablate 补齐 P1 和 P3 的三候选自选、Base WM、SFT WM，复用 main 的 Direct 和完整 PMM 单次结果。两个可选 GRPO 重训分支单独执行，见消融文档。
+- main 仅运行 seed 101，两个数据集各 300 场，共 48 项、14,400 场，单次分数不报标准差。同一配置按 Direct、CoT、ToMAP、Strategic、MA²P、各自的 SFT 和 SFT + TRL GRPO、Our-PMM 的顺序测试。输出在 results/q35/eval 下，汇总到 main.csv。
+- ablate 固定 P1，在两个数据集上补齐三候选自选、Base WM、SFT WM，复用 main 的 Direct 和完整 PMM 单次结果。两个可选 GRPO 重训分支单独执行，见消融文档。
 
 仅执行世界模型相关步骤时，可以在仓库根目录分别运行以下命令。单独调用时默认使用仓库 models 目录。可用 PMM_WORLD_MODEL、PMM_PERSUADER、PMM_PERSUADEE、PMM_JUDGE 指定绝对路径。
 
@@ -68,7 +67,7 @@ bash our-pmm/run.sh fit grpo --run q35
 bash our-pmm/run.sh inference grpo --run q35 --dataset ctom --seed 101
 ```
 
-inference 支持 ctom、daily、inspired、dev，以及 --width 1 到 4、--depth 1 到 4。模拟内容不进入真实对话。真实对话、分支记录和逐轮判定保存在各运行目录。请保留这些文件用于复核。
+inference 支持 ctom、daily、dev，以及 --width 1 到 4、--depth 1 到 4。模拟内容不进入真实对话。真实对话、分支记录和逐轮判定保存在各运行目录。请保留这些文件用于复核。
 
 ## 正式训练的权重保留规则
 

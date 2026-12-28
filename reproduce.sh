@@ -26,22 +26,19 @@ case "${1:-check}" in
    for sender in Qwen2.5-7B-Instruct Qwen3.5-9B Olmo-3-7B-Instruct; do
      export PMM_PERSUADER="$PMM_MODELS/$sender"
      methods=(direct cot tomap strategic ma2p sft grpo)
-     for ds in ctom daily inspired; do
-       for seed in 101 202 303; do
-         for method in "${methods[@]}" pmm; do
-           evaluate_case --method "$method" --dataset "$ds" --seed "$seed"
-         done
+     for ds in ctom daily; do
+       for method in "${methods[@]}" pmm; do
+         evaluate_case --method "$method" --dataset "$ds" --seed 101
        done
      done
    done
    python summarize35.py ;;
  ablate)
-   for sender in Qwen2.5-7B-Instruct Olmo-3-7B-Instruct; do
-     export PMM_PERSUADER="$PMM_MODELS/$sender"
-     for stage in self base sft; do evaluate_case "$stage"; done
+   for ds in ctom daily; do
+     for stage in self base sft; do evaluate_case "$stage" --dataset "$ds" --seed 101; done
    done ;;
  no-analysis|no-anchor)
    wm fit grpo --variant "$1" --sft-run q35 --run "$1"
-   evaluate_case grpo --run "$1" ;;
+   for ds in ctom daily; do evaluate_case grpo --run "$1" --dataset "$ds" --seed 101; done ;;
  *) echo "Choose check, fit, main, ablate, no-analysis or no-anchor" >&2; exit 2 ;;
 esac

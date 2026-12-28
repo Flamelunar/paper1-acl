@@ -29,12 +29,12 @@ def check():
     assert len(set(grpo)) == 500 and not set(ids).intersection(grpo)
     assert len({key(raw[i]["scenario"]) for i in ids}) == 3000
     index = list(csv.DictReader((DATA.parent / "exp-plan/test-index.csv").open()))
-    assert len(index) == len({r["case_id"] for r in index}) == 699
+    assert len(index) == len({r["case_id"] for r in index}) == 600
     counts = list(csv.DictReader((DATA / "domain-counts.csv").open()))
     assert len({r["domain"] for r in counts}) == len(counts) == 35
     original = read(CT / "CToMPersu_Eval/CToMPersu_Eval_MentalStateOnly.json")
     full = read(CT / "CToMPersu_Full/CToMPersu_MentalStateOnly.json")
-    for name, prefix, size in [("CToMPersu","ctom",300),("DailyPersuasion","daily",300),("INSPIRED","film",99)]:
+    for name, prefix, size in [("CToMPersu","ctom",300),("DailyPersuasion","daily",300)]:
         folder = DATA/name
         src = folder/"test.jsonl"
         assert hashlib.sha256(src.read_bytes()).hexdigest() == (folder/"SHA256SUMS").read_text().split()[0]
@@ -43,14 +43,10 @@ def check():
         assert len(rows) == len(cases) == size
         for x, r in zip(cases, rows, strict=True):
             assert x["id"] == r["case_id"]
-            if prefix != "film":
-                assert key(x["scenario"]) == r["cluster_key"]
-                assert r["stratum"] in x["scenario"]["domain"]
+            assert key(x["scenario"]) == r["cluster_key"]
+            assert r["stratum"] in x["scenario"]["domain"]
             if prefix == "ctom":
                 assert x["scenario"] == original[int(r["source_index_0based"])]["scenario"]
-        if prefix == "film":
-            assert len({r["cluster_key"] for r in rows}) == 82
-            continue
         backgrounds = {key(x["scenario"]) for x in cases}
         assert len(backgrounds) == 300
         if prefix == "daily":
@@ -65,7 +61,7 @@ def check():
         assert Counter(quota.values()) == {8:15, 9:20}
         for label, freq in [("stratum",quota),("all",tags)]:
             assert freq == {r["domain"]:int(r[prefix+"_"+label]) for r in counts}
-    print("PASS: 300/300/99, 35 strata, original sender 3000 disjoint from GRPO 500")
+    print("PASS: 300/300, 35 strata, original sender 3000 disjoint from GRPO 500")
 
 
 if __name__ == "__main__":
