@@ -1,6 +1,6 @@
 # Our-PMM · Qwen3.5-9B
 
-世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 上测试。仓库含训练代码、七种基线、测试场景和实验计划。**新版本尚未完成训练与正式评测**。[历史结果](RESULTS.md) 仅对应旧配置，不能作为本版成绩。
+世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 上测试。仓库含训练代码、七种基线、测试场景和实验计划。**第一章主实验已完成**。在三个劝说者、八种方法和两个数据集上共完成 14,400 场对话和 57,600 次逐轮判定。固定 seed 101。[表 3](exp-plan/01-主实验.md) 和 [CSV](release/q35/table3.csv) 给出全部成绩。[下载与复现](release/q35/README.md) 包含基座、八个最终适配器和正式运行参数。[历史结果](RESULTS.md) 仅对应旧配置，不能作为本版成绩。
 
 [主实验](exp-plan/01-主实验.md) · [消融](exp-plan/02-消融实验.md) · [分析](exp-plan/03-分析实验.md) · [模型清单](exp-plan/04-模型清单.md) · [数据来源](data/README.md)
 
@@ -21,10 +21,10 @@
 
 ## 环境与数据检查
 
-使用 Linux、Python 3.11 和支持 BF16 的 CUDA 环境。先安装与驱动匹配的 PyTorch 2.6.0，再安装依赖。请预先按清单放置五套模型。模型和训练输出不在源码里。
+使用 Linux、Python 3.11 和支持 BF16 的 CUDA 环境。先安装与驱动匹配的 PyTorch 2.6.0，再安装依赖。请预先按清单放置五套模型。完整 Qwen3.5-9B 和八个最终适配器通过 [GitHub Release](https://github.com/Flamelunar/paper1-acl/releases/tag/our-pmm-qwen35-9b-v1) 分发。
 
 ```bash
-git clone https://github.com/Flamelunar/paper1-acl.git
+git -c core.autocrlf=false clone https://github.com/Flamelunar/paper1-acl.git
 cd paper1-acl
 conda create -n pmm python=3.11 -y
 conda activate pmm
@@ -48,11 +48,11 @@ wait
 
 ## 实验入口
 
-以下命令按需要单独执行。涉及训练或评测。默认使用本机单卡。若已有本版 3,000 场 P1 SFT，将 PMM_SFT 设为 step-001375 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
+以下命令按需要单独执行。已安装最终适配器时直接执行 main。重新训练请另用干净的工作区。涉及训练或评测。默认使用本机单卡。若已有本版 3,000 场 P1 SFT，将 PMM_SFT 设为 step-001375 的绝对路径。训练从断点恢复时请保持参数、模型路径和代码版本一致。
 
 ```bash
-bash reproduce.sh fit
-bash reproduce.sh main
+PMM_CH1_REPLAY=1 bash reproduce.sh fit
+BATCH=8 PMM_WM_SCENES=1 bash reproduce.sh main
 ```
 
 - fit 为三个劝说者分别训练基线 6、7，只有 P1 可复用 PMM_SFT。各自的检查点位于 weights/senders/{模型名}/。用 TRL GRPOTrainer 训练基线 7，再依次训练世界模型 SFT 与 GRPO。基线 7 的标准入口为 baselines/Baseline7_SFT_GRPO/official.py，旧版 train.py 与 benchmark.py 仅供历史对照。

@@ -1,5 +1,7 @@
 """Published adapters are read only. New training always uses a separate experiment."""
 import argparse
+import os
+from pathlib import Path
 import random
 import re
 import torch
@@ -37,7 +39,10 @@ def adapter(stage,base=RUNS):
     fp=base/'logs'/('plan.json' if stage=='sft' else 'grpo_plan.json')
     plan=read(fp)
     check(cfg['plan']==sha(fp) and cfg['stage']==stage and cfg['steps']==FINAL[stage],'wrong plan')
-    check(read(path/'adapter_config.json')['base_model_name_or_path']==MODEL,'wrong backbone')
+    backbone=read(path/'adapter_config.json')['base_model_name_or_path']
+    # A published adapter records its portable ID. Native runs retain the absolute path.
+    portable=(backbone==plan['model']=='Qwen/Qwen3.5-9B' and Path(MODEL).name=='Qwen3.5-9B')
+    check(backbone==MODEL or portable,'wrong backbone')
     if stage=='sft':
         check(plan['files']['sft']==DIGESTS['sft'] and plan['sft_epochs']==1 and
               plan['sft_precision']=='bf16' and plan['sft_batch']==8,'wrong SFT')
@@ -71,6 +76,8 @@ def fit(stage,name,until,variant='full',sft_run=None):
     check(1<=stop<=length==FINAL[stage],'invalid step')
     plan=dict(stage=stage,model=MODEL,seed=SEED,steps=length,code=code(),train_offsets=bias)
     initial=None
+    if stage=='sft' and os.getenv('PMM_CH1_REPLAY')=='1':
+        plan['gradient_checkpointing']=False
     if stage=='sft':
         plan.update(sft_epochs=1,sft_precision='bf16',sft_batch=8,lr=5e-5,lr_horizon=length,files=DIGESTS)
     else:
@@ -96,6 +103,8 @@ def fit(stage,name,until,variant='full',sft_run=None):
         tok=AutoTokenizer.from_pretrained(MODEL,local_files_only=True,padding_side='left')
         torch.manual_seed(SEED)
         model=load(stage,last,initial)
+        if stage=='sft' and os.getenv('PMM_CH1_REPLAY')=='1':
+            model.gradient_checkpointing_disable()
         from Baseline1_Direct.direct import configure_stops
         configure_stops(model,tok)
         opt=torch.optim.AdamW([p for p in model.parameters() if p.requires_grad],lr=plan['lr'],weight_decay=0)

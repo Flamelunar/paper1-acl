@@ -1,0 +1,1111 @@
+{
+  "tag": "our-pmm-qwen35-9b-v1",
+  "base": {
+    "bytes": 19329409024,
+    "sha256": "7edd8cf0445dc52909dd556ddeb6d7a82de6c04abfe9c81f306b4a9781052c63",
+    "parts": [
+      {
+        "name": "qwen35-9b-base.tar.part-001a",
+        "bytes": 100663296,
+        "sha256": "7fc5e01d5e075ef49b1d1f4ce678960b0eef055196082bf1c233186e73ecf15b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001b",
+        "bytes": 100663296,
+        "sha256": "9d1b1bbe5f74e4559a99ad174bfe7a756c5c5849b0471e29773a6a6f05d215b6"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001c",
+        "bytes": 100663296,
+        "sha256": "b387c962b8f07cb686c37a7e734287f29df1698134c14ce0959f525702a0ecff"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001d",
+        "bytes": 100663296,
+        "sha256": "5eb8aaee20c87fb6ac1fdb02570e778592256e281fcaf8a5b653af022a1d047c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001e",
+        "bytes": 100663296,
+        "sha256": "fe8f9c262a4efb3d785ba39cc7afc4cf5c01cfea86747b70cb2506bec89507e3"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001f",
+        "bytes": 100663296,
+        "sha256": "38c73032735f2b9431a73c05f7c4e62874ee65fc0883b74d225ef4cbb02745e3"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001g",
+        "bytes": 100663296,
+        "sha256": "b0ab2ef25ad7c1dc9bd64221b28890205336c4c9cd7b83f9a2d0493eaadcf489"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001h",
+        "bytes": 100663296,
+        "sha256": "3a6bb37a3c7dfd3e0a988cf738026bdcecc0d0a09b41128e4c7b171a1a066b06"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001i",
+        "bytes": 100663296,
+        "sha256": "13d2b26a25f453f0f66e6499a4fbaf6699c96666c8aad52a156b79c49f77243e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-001j",
+        "bytes": 100663296,
+        "sha256": "1a23dd8731c14fe0ab8c254446e167ec24a58d9f8a5c03ce9daab671d0fbf164"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002a",
+        "bytes": 100663296,
+        "sha256": "55d595e769011e6501a4b399496450977b843aeb0d7d70044e7ff0dd77162afd"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002b",
+        "bytes": 100663296,
+        "sha256": "deae554156293b7fc3e66cc04f87ac4cdc45a5e105da1b57dabb7bd57cfba945"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002c",
+        "bytes": 100663296,
+        "sha256": "014c113bfbb6764b008e4bf136d07ee9d934919939a492f19efed1d1cf32e5e2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002d",
+        "bytes": 100663296,
+        "sha256": "fcd00c730d7b57b5995f3d15913c150e6944a542940ff96261029a05829706de"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002e",
+        "bytes": 100663296,
+        "sha256": "3e011d99e23a8f12bedb43cfb69f4ae731d87f444ae212805614a9a26704da69"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002f",
+        "bytes": 100663296,
+        "sha256": "e04b8e3ea65ebf41088f2636a592a376f5de9d03e27b45ab59238da073531cf8"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002g",
+        "bytes": 100663296,
+        "sha256": "f572b84f079a8319642d46380ffabe288bacaaa10ae361e14654dcad204efdf5"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002h",
+        "bytes": 100663296,
+        "sha256": "37be37ecaca7800928b6b315f411a35acbb918d5c733d575b135f47c244defb2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002i",
+        "bytes": 100663296,
+        "sha256": "ff953b532f1d069b154372d0f4cd61fd7cb27ec042fe6f252b10b14fceaf9e49"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-002j",
+        "bytes": 100663296,
+        "sha256": "63e07e56ee3b17565376278f9330c9d75926b0ece44ca7e4054adf91a0d13ed6"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003a",
+        "bytes": 100663296,
+        "sha256": "cfd515c5d8657104387945149bf6937ede46d68597768cdee293fdcef7051278"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003b",
+        "bytes": 100663296,
+        "sha256": "41941ad5cc4fa8fc20299ce519ebadc667fdadb5f6d923448fffe62c03166bee"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003c",
+        "bytes": 100663296,
+        "sha256": "a0148e0dc0b8ed4f3d96323d2325a28d664f47d4e02d87d59c4e27f04a817d40"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003d",
+        "bytes": 100663296,
+        "sha256": "4be9833b5be2ba61a097ba0822f4833b769da0fa86754a3f5906b7adce6e3338"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003e",
+        "bytes": 100663296,
+        "sha256": "e2771840276962c2f9b3656dc8c14ad8d9681e11f1cc6156f2326dd0605fc97c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003f",
+        "bytes": 100663296,
+        "sha256": "d709118b513438bf94403cf638ff5b887f939c837c5b8a87542c9448021d9158"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003g",
+        "bytes": 100663296,
+        "sha256": "453d178bff5dc6eb0ccd0c9796f5b29af234a889e1679769947f33cafcb647c2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003h",
+        "bytes": 100663296,
+        "sha256": "30c8291e96f5398696ed3753dd861056d8ed30d14556d924919db6c1b533edae"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003i",
+        "bytes": 100663296,
+        "sha256": "098bab0c86243b3d02cdaf1031a09758814fcfca45a0103b0540558190e01a29"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-003j",
+        "bytes": 100663296,
+        "sha256": "d607b563e1c8b91567ca3777eb917abe825e506b98b0d59bd6e78115441d684f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004a",
+        "bytes": 100663296,
+        "sha256": "b85540a663a8491e1a700af31189c37849f4f1ba97dff0bf847fe80172f84cf7"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004b",
+        "bytes": 100663296,
+        "sha256": "72c51ea518169e8908849220650474d7da3342cbe30d6d1b11639a71a7f229c4"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004c",
+        "bytes": 100663296,
+        "sha256": "4d2f147dfe51376714e38bf9159e4fe5190edae839b056d61b6b6863c2a2e85a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004d",
+        "bytes": 100663296,
+        "sha256": "62f87f20d9788326c7442d7110ee12089e962d377c3d82e814e3f3cf32d19379"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004e",
+        "bytes": 100663296,
+        "sha256": "1a8b8d960fd02415550cca5ee3f65d3630cbe6ad3f7c838a864a68568514979d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004f",
+        "bytes": 100663296,
+        "sha256": "d11b3cb7b2ab253da020962ebcbb638cdf9899f938b33f74bf6995948fbcac84"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004g",
+        "bytes": 100663296,
+        "sha256": "c9116e5cd4df45f9c85e47a03e5d80ee8bf7fd9383b1a3edbbbdba1f8f361a87"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004h",
+        "bytes": 100663296,
+        "sha256": "1cee097789144bb40261b495083809544f4528924e504e7d37c5cde8ec2fad6c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004i",
+        "bytes": 100663296,
+        "sha256": "17aaddf7e874e88c90ff42e90827842fd827badaa585a45e9a8597b97c41459d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-004j",
+        "bytes": 100663296,
+        "sha256": "703b23d20694fecf421e40b98246b0aea7616a5bb7d96c232ce4ce0c2726b864"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005a",
+        "bytes": 100663296,
+        "sha256": "9eb8396f7cfe4251027dc292346f439398e2307703b7d80f3fe522e80fc80c31"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005b",
+        "bytes": 100663296,
+        "sha256": "a274c096270fb86800b59584cc17e6c200f27640793917475aabc872d106d1a7"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005c",
+        "bytes": 100663296,
+        "sha256": "cb323129f782bd1dc7fd54e009db52107645583cafa90383a826fed096796381"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005d",
+        "bytes": 100663296,
+        "sha256": "7cfd9cd350852d3852ea79d3e284c2185ba2a75e620d8c7563a017ad6262f31e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005e",
+        "bytes": 100663296,
+        "sha256": "47cac88b227218861a902f3cf522629d89e3a4e1d9220f09d924dec58965fb73"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005f",
+        "bytes": 100663296,
+        "sha256": "bdf1ed9b4bc0c31e600ce476033e4960d32f18888ace6984ed30f82ae91b23f2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005g",
+        "bytes": 100663296,
+        "sha256": "4374c248b465502d0ae3d3ea9769566f3f559116a85f1400efb5d2bccb352263"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005h",
+        "bytes": 100663296,
+        "sha256": "2cb577e44f464baf1c8e6bae0cc5f26ef1c74fb103dd888490e28f1b1465a966"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005i",
+        "bytes": 100663296,
+        "sha256": "3ddedb301aaacd96d1343ad33343cda733c35853b00727520531e3b8fc17db21"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-005j",
+        "bytes": 100663296,
+        "sha256": "7f687f8535782799ed209a12a199eb6094eef2006998f1801ece1ef4153fa84e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006a",
+        "bytes": 100663296,
+        "sha256": "d4601e4bb943500cadd05206a835cd013c2d8b65d24ea2640737c938033364a7"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006b",
+        "bytes": 100663296,
+        "sha256": "362f900f276e1b223c00c78e758687fdbb68680df3c3e2d1651db64c752bcb1d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006c",
+        "bytes": 100663296,
+        "sha256": "d216f592b045dc0cbc895a5ce7f305c5ab990b13ddd634cc066a2c20fcf60595"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006d",
+        "bytes": 100663296,
+        "sha256": "9784cd3faad62404cb0f091ad875eb205b7f5f0cb69c826f31212db8f59f903a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006e",
+        "bytes": 100663296,
+        "sha256": "b68916b1fede75518e91ce3cf460e3588a89194b95143b3f7cd9c581bebfb74b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006f",
+        "bytes": 100663296,
+        "sha256": "d14cc26bc144d817d9116231973dac30f71cc1359d91ab1dd827a0753c0da23c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006g",
+        "bytes": 100663296,
+        "sha256": "6d37a0461c5cd07aac1b54598c0d9a7c0a4cfc626add4da1713d26cdf4b6975f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006h",
+        "bytes": 100663296,
+        "sha256": "658c8a774a9bbb5e7b99ca0d7d47c0ffb400dc2e383727ff2cb7b0003e56adf1"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006i",
+        "bytes": 100663296,
+        "sha256": "3a89a9ee4cbcda727dc4079a6d3d25ddf232f2bf521111f577dc8907b00eca7d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-006j",
+        "bytes": 100663296,
+        "sha256": "dda4e3af68ad59798fb55ba1d3e896c1cccfadd68654b4bc67db5b5f3187e74a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007a",
+        "bytes": 100663296,
+        "sha256": "d9ef6a76c52d6edf61042f5ece09922805decb88de73d1203c28ff34037b8cc4"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007b",
+        "bytes": 100663296,
+        "sha256": "a72f5d2125cfaed898a1b8f2d6d4811598b3e3c3477553e73868e0dd1590ae9d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007c",
+        "bytes": 100663296,
+        "sha256": "f306a1cf796826f0f9ae821be355f0a0c7d865e67f98d84c1624c45739ef7259"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007d",
+        "bytes": 100663296,
+        "sha256": "79d0be7b3ffa32f0a0c30cefd05c971d7d84049f35c4f686be7cdf93f12b9392"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007e",
+        "bytes": 100663296,
+        "sha256": "1fd4e58a12a341a652ad7101e30a4768f55a9290485b2b106e4452b8d133d048"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007f",
+        "bytes": 100663296,
+        "sha256": "9ba4f3e6e3d8597e665ae0e64b8a399d2fda0bd968b1eac32253b787c419bf0e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007g",
+        "bytes": 100663296,
+        "sha256": "b2b8f0f5842afc8689aa8c18eaa2f2daee59208d6c66eb28993700f3380981ea"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007h",
+        "bytes": 100663296,
+        "sha256": "25ebb1b679c896b9890ecfcf3000b5eeb4673ad73eeb1f1c46e7b357b81396e0"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007i",
+        "bytes": 100663296,
+        "sha256": "07c303ccf108ca38d0d2bb11417cf494eef68363ff98d059690b20afba9a7232"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-007j",
+        "bytes": 100663296,
+        "sha256": "e352eba81e6a0e601f88f9ff200a7517190e9a174bc5c409518d875550bd997a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008a",
+        "bytes": 100663296,
+        "sha256": "54a5cdcb77d79feee54467ad3d9d9b84e5d82d3a3901fea139a933e03d23ae8d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008b",
+        "bytes": 100663296,
+        "sha256": "0627892005619417a36b96d7ef1742302129e8156630a5295e09a4266d29c683"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008c",
+        "bytes": 100663296,
+        "sha256": "a0ba31a267065c27602b35591c4f78e1d647889ac2aedb4ea7f7ec9962e79a58"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008d",
+        "bytes": 100663296,
+        "sha256": "ab9f021be4e7107dec18df75c3421accc8d574d6c31247972b58bab3347e33f0"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008e",
+        "bytes": 100663296,
+        "sha256": "763b64ef2ec7d28217170a248cfebd23e80cdfac1f3ad7be49226284b66e513a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008f",
+        "bytes": 100663296,
+        "sha256": "eea81cf3e1173b89d38dd14191e5ff5299e38b8a59d90af7ea9a1847dcce0798"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008g",
+        "bytes": 100663296,
+        "sha256": "5513c3dfeeddb830244843f25c0faf9e0cb1ba61e37c890741c9026691d944a8"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008h",
+        "bytes": 100663296,
+        "sha256": "ad8e16438c251d2bbec58317422972ad123287f300e9704e46e9cfa97567ca55"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008i",
+        "bytes": 100663296,
+        "sha256": "c99479068756897a74ef0bace353467f9703315d50e8246ca1f392ddffe7b43e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-008j",
+        "bytes": 100663296,
+        "sha256": "50ca6741a68299b1ae722a5a1ab961c474fdf74c94277da28b235923fa2aacd2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009a",
+        "bytes": 100663296,
+        "sha256": "6aa040911d5587925137a8d57b5e59deac8634517381a5c5a0e6a64997f8140b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009b",
+        "bytes": 100663296,
+        "sha256": "bcfcb6d2727517c5b73643acb2f24f33f946ad8449f44820f92cb16d9e5082d3"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009c",
+        "bytes": 100663296,
+        "sha256": "490c19ddf63b9afc91558a3af5165a44af60cd1656a33a9a85d6682e6a4e33a5"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009d",
+        "bytes": 100663296,
+        "sha256": "0d29c2ba32904cb4a6445fde155f080b4dadabb5eae8828e6f75fc6d596992b0"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009e",
+        "bytes": 100663296,
+        "sha256": "1758516cc94afe84fa41cbbb3990f6faa7d574ef2145a2b6166c7175f63ef343"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009f",
+        "bytes": 100663296,
+        "sha256": "80c95a040da44f773bacd9231e344862496c94c8dc0370b66e7e0dd3d75cc354"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009g",
+        "bytes": 100663296,
+        "sha256": "1dd061ec88a955167e553abfc7cab583eb17b466a59e6d331e14858e1e67f2f4"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009h",
+        "bytes": 100663296,
+        "sha256": "09ba07f5363afb23b67ffa107a4af18db67cbb814eb69b7282e3f5b435b48434"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009i",
+        "bytes": 100663296,
+        "sha256": "b2d4ee83bc36f189f305062557d320ec2d2e8c7a48bd13893c3c248099ac1d9c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-009j",
+        "bytes": 100663296,
+        "sha256": "22213a422e9dbbfb677afae7cb906dc98e3ad1ce094d1dce029ca42e1c34decc"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010a",
+        "bytes": 100663296,
+        "sha256": "083a12587eea49e7bc487dfb722173731cb58c446a8c6e48fdfb31f8735282b5"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010b",
+        "bytes": 100663296,
+        "sha256": "c0c0bb5f88f6eead4f72d5d2ce726c8fa67a2e573ba1c2027655b896e81758a5"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010c",
+        "bytes": 100663296,
+        "sha256": "118d4201969890f1232d36ae997a5d05db7c8e8c13be7f653723ba8fd478a051"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010d",
+        "bytes": 100663296,
+        "sha256": "1ff159846ebeac855c07731313fe88590d49e15b988a40e558f705957d2ef45c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010e",
+        "bytes": 100663296,
+        "sha256": "65dc168b4376104dd762a5e4f208207d929c0a5573cd491bb5c6bead5ee552f2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010f",
+        "bytes": 100663296,
+        "sha256": "515862e96ed45282eab0319c4f11f81667bdee0b1b6ce36e3072a9a5427dda10"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010g",
+        "bytes": 100663296,
+        "sha256": "db7396d89b06a6af829ad9bde6bb27878dead7c2cd8d9be0a895031c3068da17"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010h",
+        "bytes": 100663296,
+        "sha256": "45d65fd187302a8370629a846c83da2a6b321264cef0e9e90e3992c10906f813"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010i",
+        "bytes": 100663296,
+        "sha256": "9b6e00d40b5aa65919bc9594fb375ab61cf75578c31552d36581bdc039e77882"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-010j",
+        "bytes": 100663296,
+        "sha256": "97f9f7d03baba041c7a5478ced2a64007db3ea205466efe9bf64556aa675bdf9"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011a",
+        "bytes": 100663296,
+        "sha256": "6fff413edf071027324e80794a857ec896d93488f99cc4334a73577389f7582d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011b",
+        "bytes": 100663296,
+        "sha256": "60ddcd6b6b1210134eeefe76415c62f711baf22f2fdb6bd94dc8eedbc3dfcd05"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011c",
+        "bytes": 100663296,
+        "sha256": "ad6adb2953a3690172268b88c4ccad9b3d03751f2c552bfba7284c054c19573f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011d",
+        "bytes": 100663296,
+        "sha256": "d901e37e413c6365d9ef9ae334f9c642aac6160f888d2d09803927bc0f645d08"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011e",
+        "bytes": 100663296,
+        "sha256": "4ec40d33b9369d84d1930b451d3a3be8e7ecaecf8cf44d2e51f82658c6039694"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011f",
+        "bytes": 100663296,
+        "sha256": "52d330173f960e6d882ee8a5e0972f5e57f3e263f800f6a0e34b8881072dc58f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011g",
+        "bytes": 100663296,
+        "sha256": "e9f98e612a64d53827106e34c3ed45d24fce4dc87fe766a4dec5189bf8707e35"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011h",
+        "bytes": 100663296,
+        "sha256": "ae151dceab3686120994b30010982d9459f933b5160cd708bb6b695bff27a46a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011i",
+        "bytes": 100663296,
+        "sha256": "f2f5422d8f66d2f985f8cb87486828fd9c6df2b0612b2b8ac27b682de5a6b5b6"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-011j",
+        "bytes": 100663296,
+        "sha256": "06e3d913935cc820fed252c404b780d904e9a70929bd35d5db01d58481386609"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012a",
+        "bytes": 100663296,
+        "sha256": "1a5d88e45c0319affd905d9bdea37840111cb20f4711ef25322cfd7c621bac07"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012b",
+        "bytes": 100663296,
+        "sha256": "80d46b4a4c19e94209c1fe1fd54b1523598038111a6ebb5b70f0888c6f92d57c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012c",
+        "bytes": 100663296,
+        "sha256": "0ef74c36e4b6e90d59718921c544186b5061e811e0ffb35fab7e223209d654bd"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012d",
+        "bytes": 100663296,
+        "sha256": "319974ed3f117ac0681829e2e9eee5e6107b099ad12d15e014ecdab8d8e9832e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012e",
+        "bytes": 100663296,
+        "sha256": "446705944cf82de065dd99759b615d94954d9e1fb6c426176e3f7e2a55a75c01"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012f",
+        "bytes": 100663296,
+        "sha256": "501fea2d2827573f2855c175ef33148fd523c711039314eaa06ca4bd321ed7b5"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012g",
+        "bytes": 100663296,
+        "sha256": "8a57d358f4970bb01e232e77d973ffc5d06e22a60e145f200c94c9ffb94bf142"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012h",
+        "bytes": 100663296,
+        "sha256": "48854e51de4d627bae9a9e9f47e118b354b1367720624b63e0a26cd63afc9079"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012i",
+        "bytes": 100663296,
+        "sha256": "edb9a6943d333c2d6a5ac8ea3210398a1c706a3c51ced52a57103ae1fe1e45b2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-012j",
+        "bytes": 100663296,
+        "sha256": "d68553a1acedc0a73118ea4a97317e6ad36e77b19e7ca3e5fa17e2b80ab80e66"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013a",
+        "bytes": 100663296,
+        "sha256": "5b797f4e5725c747978d26a40741041def2f315bd3f3129422e97acc6959971a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013b",
+        "bytes": 100663296,
+        "sha256": "867a1253fd1f7c71cf466afe57eb202efddadc8aae371d4d7c34c70c810cd781"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013c",
+        "bytes": 100663296,
+        "sha256": "51436d2996e525f3521cf6de04798fe722b403996cc3a4f9466e10f3daf8ea3a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013d",
+        "bytes": 100663296,
+        "sha256": "0703a31c791defc7c8bfe44c0145e8ce007551f85c402e08d291b0ab5ee5dac4"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013e",
+        "bytes": 100663296,
+        "sha256": "5c97f0a5c27ab696d99545568738f5453d920e9872c33fb62ed4add5bd461ee2"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013f",
+        "bytes": 100663296,
+        "sha256": "b4c7927e7d8e81559fc9bb4b0b4de0e10160f35117c95c9b669065ce1da3d81c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013g",
+        "bytes": 100663296,
+        "sha256": "978a89ba95934d81e17535684bb227d9453d141a68ecec8f8d54739228f11452"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013h",
+        "bytes": 100663296,
+        "sha256": "d839cfd7f6484db10e096c2a3302f508c9aba3732ad872f20c1928c69c951fab"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013i",
+        "bytes": 100663296,
+        "sha256": "10aab0d3bcb2624f8609998e60c0069a70e8d4fbe985f50fca9801ce4a8bff67"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-013j",
+        "bytes": 100663296,
+        "sha256": "cc907cc725fad521ad0dc0d03105914d89980c73ca58a0155b989af940d775bd"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014a",
+        "bytes": 100663296,
+        "sha256": "7330743285c457dfd21c5cee9c03c8347618d56641de96810217d4714975f1ae"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014b",
+        "bytes": 100663296,
+        "sha256": "5dc20114aa872ff86f86ed8804bacf12ccfd2a179d33b2335a9cdd06b7e3cf65"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014c",
+        "bytes": 100663296,
+        "sha256": "ab8a9668b408e938ed21ea831808bbab8bfe09d0f14ec781b5b44491d077f43b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014d",
+        "bytes": 100663296,
+        "sha256": "6096361237acafea09fc964eb0aa237b9ff73e4e9ccea6b05e896a603aa2a948"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014e",
+        "bytes": 100663296,
+        "sha256": "c38c9b92579f4a5849bfbfd36d7c66d11afbcfd8f45d79731c4637230b48ff2d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014f",
+        "bytes": 100663296,
+        "sha256": "f90e52ffe3589fae6c32dd0fce79b80e68d761da4f8671ae43859191ab96a882"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014g",
+        "bytes": 100663296,
+        "sha256": "8c360ea510f2ed216396367c69e9d5ba5c1524a23692ac8e568cc70a750542e7"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014h",
+        "bytes": 100663296,
+        "sha256": "5444ab02e4af38b3c0136e6078a5e4588459cac24e6e059bf6502933fe7aebd3"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014i",
+        "bytes": 100663296,
+        "sha256": "a44947b8072c923c53eadf870bcf55fa3ed73dafa816309b22e2c9396540f0ad"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-014j",
+        "bytes": 100663296,
+        "sha256": "1185c4b81ca01074d7ce25dcb4dacfc8b7ccade928361559cc7d6c3df0ea8ac1"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015a",
+        "bytes": 100663296,
+        "sha256": "a6248c3418d7ba4df40b3068380dc3037459ece3b3d6bdce9a983c11fde46874"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015b",
+        "bytes": 100663296,
+        "sha256": "1a75629fa74f5827bfdfdff50e59a375d6f1a5e3eea5158501e0b210157a235f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015c",
+        "bytes": 100663296,
+        "sha256": "d7b7b238d6efcb9575375ce40d88074a09115e709e873763ba2e0f923cb42b22"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015d",
+        "bytes": 100663296,
+        "sha256": "ff6fb5fb6d11692a301f3a3d1293e72783f27266a32d496586362882ef971696"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015e",
+        "bytes": 100663296,
+        "sha256": "d93482c7a46c6fe46606cce97232108a76b5803a912b9ec08a6a052e1a97e334"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015f",
+        "bytes": 100663296,
+        "sha256": "ef214562450d56190d29cefe63a6ba95913d0d1513ea8ed76827582b41346842"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015g",
+        "bytes": 100663296,
+        "sha256": "087a646ff8d36e9ce335be368ae03a66e968e79746cd4c67508cab4b5dda57cb"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015h",
+        "bytes": 100663296,
+        "sha256": "ee2dc7f5dc54f180dd750be5ea5eed70ac659cfa1d1ff9d3546a7e4017141018"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015i",
+        "bytes": 100663296,
+        "sha256": "3bd4ec2079551c5fcecaacc2b3ea64b46dcfb58de3c814b663c6794081bfec06"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-015j",
+        "bytes": 100663296,
+        "sha256": "1e890a37bdb5a19cddd350d51c680210ec14b8508ed87176e369e183b3581f12"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016a",
+        "bytes": 100663296,
+        "sha256": "5fd2266b8dd748c5203bddd244b2bfa2c4e88b8959788fa57e2e95a8b596a2d1"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016b",
+        "bytes": 100663296,
+        "sha256": "65416f0a95648c500448b9c292237b69aabb6d8381c32e14fe00e4a819562168"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016c",
+        "bytes": 100663296,
+        "sha256": "ff9e9677d11c6fc3c920aab4418419eb4dae22b23f0887603f27f4e715d317b9"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016d",
+        "bytes": 100663296,
+        "sha256": "eab8a8a2fcd6b988eeb85cf312e8be9e47ceb569acaf7593ed94f86ff92f93ce"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016e",
+        "bytes": 100663296,
+        "sha256": "cacdbf3561795b00d9ad6f6392f97b5953818b084c0a8c79aecaffdb49cd77cd"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016f",
+        "bytes": 100663296,
+        "sha256": "5d6a57b95fec1b1bc518a3119f5b14ba8f694b6cc384621c2ed1b635ac483b38"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016g",
+        "bytes": 100663296,
+        "sha256": "25e1c6831228473c83263b548d41ca6f01e9e400baaf88ddd32293ea11ec444f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016h",
+        "bytes": 100663296,
+        "sha256": "d83508003d2618311394e166d90cfa613a50d228d5e2345ee7432153a0d22f5b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016i",
+        "bytes": 100663296,
+        "sha256": "7c30b60791c1cb2ab18bb5c1a273fe72085501c2242b62a9557abc087b83df8b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-016j",
+        "bytes": 100663296,
+        "sha256": "fd40ab71058a461c9e4f6121566f834b6624ee22276d4df08da20ee6f1f0759a"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017a",
+        "bytes": 100663296,
+        "sha256": "5624a9c5dd7ec760003fb70d98320010432d321458d511293ba100711684fb4c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017b",
+        "bytes": 100663296,
+        "sha256": "183386a51cf023a530912cdce5faddd614b6dc332905c6ffbbe49b5306d1e474"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017c",
+        "bytes": 100663296,
+        "sha256": "637c2ae7b4bbcb2b67ca3dd5e4299ff73bfcfbcca653dd4385d924d75bbcbac7"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017d",
+        "bytes": 100663296,
+        "sha256": "c6a2bbb2d031041ac88cfba11d48a4905e03a13c804a962937eab15cc54019a9"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017e",
+        "bytes": 100663296,
+        "sha256": "c88e16ac2d9763b319141d7593bb506c313f1f714574b5971068fed19af3dff4"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017f",
+        "bytes": 100663296,
+        "sha256": "c414e460f1c764cde5a6723c99c678395abb402fa143cc506b6e5f5d87d35ff8"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017g",
+        "bytes": 100663296,
+        "sha256": "7348f838e8e450d623a1a69bb40daa82175089f74b5e4c11c2ee7c3d0f442cec"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017h",
+        "bytes": 100663296,
+        "sha256": "886c6a633b87c99e178655b42457219746b1fddde99526b836ad7a83d85164bf"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017i",
+        "bytes": 100663296,
+        "sha256": "3d15d35a99ab25220da19748f78415c7a51e4bbf7f545be9860c603d308ca6fc"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-017j",
+        "bytes": 100663296,
+        "sha256": "cd4e33c1e28ac6c70e2562d5d788cea730d5f02d4ba9119acdd42469b70b7dde"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018a",
+        "bytes": 100663296,
+        "sha256": "1e15c44e535ec4102689048714870189783cad5b9731c88ada7fc40434edabc0"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018b",
+        "bytes": 100663296,
+        "sha256": "d16bad464cc9e1562b1430236c57085c73b634ed35b9d74e7f3a58bd4cdc0284"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018c",
+        "bytes": 100663296,
+        "sha256": "41454b79d06167b2932190474ed007e2547a87ef81b32323540d310977a8d8f7"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018d",
+        "bytes": 100663296,
+        "sha256": "5dad8ca067ef058e7e80482df1240ccf87180038febd481c0dc35aa58ff2881b"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018e",
+        "bytes": 100663296,
+        "sha256": "36d73e4cf875cfd3e3f5fed4d849a393d49c48eb7aa0352bdd93084e7436897d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018f",
+        "bytes": 100663296,
+        "sha256": "bf7c9cee58a023c8bc8df20316d71e9ddd0e552bcbd47f9aa8ac583e3a36eae9"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018g",
+        "bytes": 100663296,
+        "sha256": "623013db68e735bdc4e50a46e4da2bba89e591f2880e9eec292f40affcea8918"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018h",
+        "bytes": 100663296,
+        "sha256": "d2712cd4ad010a150af0a84d39e71d9d0c1c49fb9985ed84704122bca8d821ed"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018i",
+        "bytes": 100663296,
+        "sha256": "e1a9e4b9a9042d2efc8ee48810fb99f0a95ff907876a269f1b598833f2be9a9d"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-018j",
+        "bytes": 100663296,
+        "sha256": "677d5d4124a7663ec20e39155df9d6da18ba28c70f713ff8a186f1fe48cc98ac"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019a",
+        "bytes": 100663296,
+        "sha256": "a32ed31799aa72dbccae2541e2290224b1988f5d8c6ddfe135c6153fd7d7488c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019b",
+        "bytes": 100663296,
+        "sha256": "c38227a947312925479e8a3b0e0850369d27c4f01d9b520c80aa5aeee9ba756f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019c",
+        "bytes": 100663296,
+        "sha256": "5c67c764f6a3332c39ec9cf3b50300f892d7dacadfedf2b5bdd3e1926500226f"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019d",
+        "bytes": 100663296,
+        "sha256": "97fd2d4974d53b5c34b63ccec076a4ce660303c10cb0ae80284fa45f78d03655"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019e",
+        "bytes": 100663296,
+        "sha256": "49a4624eb838d8bf306ee424ba912153b6adab88b3c34eb91907d3c85aae1ebf"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019f",
+        "bytes": 100663296,
+        "sha256": "33a7f419d6dbce9ef97bb29e4a9905f988af6d4c3362eb6b09080ea453b68dae"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019g",
+        "bytes": 100663296,
+        "sha256": "9c93b150e57bf205fdd90ec9b75ad6d45f659e723be60e0db70b1f1c0bafb440"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019h",
+        "bytes": 100663296,
+        "sha256": "a6d8a50d4298137ea56ff9242e5d9203cec3292a48b047c427e02a4656c224f9"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019i",
+        "bytes": 100663296,
+        "sha256": "501977f32312fde2fafbeb94a5bd5f8c2a7a59baa63cee9e081e2ca133f53e9c"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-019j",
+        "bytes": 100663296,
+        "sha256": "da4953d6c51a2389b9a99b510460e1830168c5c3c476a2e4041341e71c558fdf"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-020a",
+        "bytes": 100663296,
+        "sha256": "5565dac468ec8606cad43d6c0b573b6eb35535c25f72f468da2dbe0eb3c0f9e9"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-020b",
+        "bytes": 100663296,
+        "sha256": "51ac5d2d5cbdb37ea062c88e4c128955b0b83db4d3796a5a7033bbc959cef47e"
+      },
+      {
+        "name": "qwen35-9b-base.tar.part-020c",
+        "bytes": 2056192,
+        "sha256": "4f253d3cc52764abad5ec64eb1ff46a31bf6b6d7a93508b57ed6646149a8b46c"
+      }
+    ],
+    "files": {
+      "models/Qwen3.5-9B/.gitattributes": "f5448ec7bb0a52de6c6fdba5ba48fe01bf216d546515a4ef9d5053e252b55359",
+      "models/Qwen3.5-9B/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+      "models/Qwen3.5-9B/README.md": "c5f5a8c2dddab69cfbf05279235aa5fddb137939a06539c4c7637aa900fef6d0",
+      "models/Qwen3.5-9B/chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "models/Qwen3.5-9B/config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "models/Qwen3.5-9B/configuration.json": "2d4464e2ead06bc9bc718c781309ad1e7baded626d66e8dcdc8b469ba185faf0",
+      "models/Qwen3.5-9B/merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+      "models/Qwen3.5-9B/model.safetensors-00001-of-00004.safetensors": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+      "models/Qwen3.5-9B/model.safetensors-00002-of-00004.safetensors": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+      "models/Qwen3.5-9B/model.safetensors-00003-of-00004.safetensors": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+      "models/Qwen3.5-9B/model.safetensors-00004-of-00004.safetensors": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6",
+      "models/Qwen3.5-9B/model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5",
+      "models/Qwen3.5-9B/preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "models/Qwen3.5-9B/tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "models/Qwen3.5-9B/tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "models/Qwen3.5-9B/video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "models/Qwen3.5-9B/vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    }
+  },
+  "adapters": [
+    {
+      "name": "our-pmm-qwen35-9b-sft.tar.gz",
+      "bytes": 25858886,
+      "sha256": "05c4a295d9dc6fd903f56fe2c9f62c9637da9b2e32a9c2be74baa1e501ddb0e3",
+      "files": {
+        "weights/PMM/q35/logs/plan.json": "9190b64b35c909bc15c849a8928c7d55110205336b2076384cea2225434eb2dc",
+        "weights/PMM/q35/sft/complete.json": "34c59152759d3463fddd8badffb4ff6c4690b985e18ce0c5477771f886be8dfe",
+        "weights/PMM/q35/sft/config.json": "016f69ccaf66758270c69ef45cb2e3dc23655434ecd2c73ba85aee18ab6a8293",
+        "weights/PMM/q35/sft/step-001375/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/PMM/q35/sft/step-001375/README.md": "c856a29a85f5151afaa717d82c2ef608bb4cbd7301e7c6eee33f38bfcb88dbca",
+        "weights/PMM/q35/sft/step-001375/RELEASE.json": "125a16b0f8ff30edd4529e74cadf95ae439f0dd98fd308c091ee7c908e6bf5e8",
+        "weights/PMM/q35/sft/step-001375/SHA256SUMS": "6349d061d6de7fbdc7a2620f73ca0bcd817ede1dda2d3c2dcd23dc3e3c14c090",
+        "weights/PMM/q35/sft/step-001375/adapter_config.json": "ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4",
+        "weights/PMM/q35/sft/step-001375/adapter_model.safetensors": "4baaa95b6aa0dcf81c110a90da562678fc67445c22c39c287ba046c9632553b9"
+      }
+    },
+    {
+      "name": "our-pmm-qwen35-9b-sft-grpo.tar.gz",
+      "bytes": 25859221,
+      "sha256": "1731d5562d4d64e5fbf6fc7a4d57a1ad63340452ab906ef28b40bd60e939a66a",
+      "files": {
+        "weights/PMM/q35/logs/grpo_plan.json": "6cd0fb24b21686cb8b0c40cf67d27b716057c62b44c8078ec16ace738d4efcb7",
+        "weights/PMM/q35/sft+grpo/complete.json": "2e335ae2f5863c0733b9614f966d2fd1905c96179972877edce495fdf062503e",
+        "weights/PMM/q35/sft+grpo/config.json": "ec8e863fa5ec1cc4fb7ee6ae2714ef695a2a22a5bf6f28e746ceb7f19fe62ddb",
+        "weights/PMM/q35/sft+grpo/step-001000/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/PMM/q35/sft+grpo/step-001000/README.md": "7d94127b297b8b8803dc6224b35e22aea51f4a1e81f88d5dcf2cc9eed17f5432",
+        "weights/PMM/q35/sft+grpo/step-001000/RELEASE.json": "c9fe9c01b2c3cd0ec9520d498c334c3b509226e9ac1d6660c2b9449fe6754739",
+        "weights/PMM/q35/sft+grpo/step-001000/SHA256SUMS": "9fe53c7d59ddb7f1a0451e4a200f7b159274f152d0a7f14cbf0856039b509e31",
+        "weights/PMM/q35/sft+grpo/step-001000/adapter_config.json": "ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4",
+        "weights/PMM/q35/sft+grpo/step-001000/adapter_model.safetensors": "156026f6799f8b5e404d5ac1889bcdad32e5649927cc9e6eeb737fd24f2168f4"
+      }
+    },
+    {
+      "name": "sender-qwen35-9b-sft.tar.gz",
+      "bytes": 4149832,
+      "sha256": "90fab80d092ac55a4c008aaf36f91560cc0315f160b2a200a6697eb07d17d3c1",
+      "files": {
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/manifest.json": "9ca4bba1189a5a271808b4faa44c6e18ac77af719ffa521bd2f6b8a872d541b0",
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/README.md": "49b784accab1fcfa8109fa2b0d29d03c204d6487c4deeb1a78d2d3fc4c8834a7",
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/RELEASE.json": "b2a409cd262c6e37af8dd1b67cc5405f5d66d5b2897759da7348225e8b9e5bf0",
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/SHA256SUMS": "727465b8e62f41285425991e96c832129bf1295220e8521a49d050e3bd24314e",
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/adapter_config.json": "348b809487b183a6acc691719afe2413244c3c3e58f81d60eba5f64bd8d6af0c",
+        "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/adapter_model.safetensors": "f6abb28bb1370bbbad63dfacfea68e4769d5ab1ea81ca0367edc3efac61129e2"
+      }
+    },
+    {
+      "name": "sender-qwen35-9b-sft-grpo.tar.gz",
+      "bytes": 4149867,
+      "sha256": "29603371f215723a77a6759a20da8b374e5cd31c9c113c2c42824243d4d5c2b7",
+      "files": {
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/README.md": "3105d3d1695516b234b71145406d13be60e6cd7e2768646ad83fe1454ec9e328",
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/RELEASE.json": "085e5c122425267e8f13377580d495fffc5b63037ce79dca08019236a6d53393",
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/SHA256SUMS": "c5e2b56db45880f151009961224dce31f27afceae7f12982236e8cefab489bfe",
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/adapter_config.json": "348b809487b183a6acc691719afe2413244c3c3e58f81d60eba5f64bd8d6af0c",
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/adapter_model.safetensors": "765682dae80027cedf3c2d11ca3a2941d708120bf2c4a7584cca1321af1af5c2",
+        "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/training.json": "dd5e3d0f23b73670f5155cf849dd31bd1372b35942804bed1c2e55cdef865c28"
+      }
+    },
+    {
+      "name": "sender-olmo3-7b-sft.tar.gz",
+      "bytes": 15601245,
+      "sha256": "e4cb15941e2b9b9683f675aeb4401793acfc66bd65f920d2d6e320ce0f472b12",
+      "files": {
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/manifest.json": "f0f76146f02a79c18c5d7e7c247d44ac26187aa848333279ad62458b48f9ea27",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/README.md": "a1fc9fa1a1002f7450117e89133a62f2c1049d0a761ea1465f4ca860d430628b",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/RELEASE.json": "4a4094c5a5aa1dde8d4d15e520d6a420e381a34a83649b47b104e36a2d3dce6a",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/SHA256SUMS": "cf188711b56ac9293eb97b8cd2e33ea13d918367f10bc47fd5e6b7fd140d1d43",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/adapter_config.json": "c38dd2157392413e74bb0f6bf1263a22f1e574bc6dd0e545524a3285def245bd",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/adapter_model.safetensors": "b170a5b32964655286e73e71fbeb651f25f8089ccd34b7b628f8cf044b809067"
+      }
+    },
+    {
+      "name": "sender-olmo3-7b-sft-grpo.tar.gz",
+      "bytes": 15601146,
+      "sha256": "442fe70bed6cd355418cff73e281aa9342fad43a606657182a734f797f3f5ac4",
+      "files": {
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/README.md": "1505112bb6cf60e503641ce063b4d843910bef4bb8acff89e1c8c01411ce8237",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/RELEASE.json": "3a824093b409319af4fe28b7a6b2e8fabbbafaa0d7a0e7d28b05660097e23251",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/SHA256SUMS": "15a4d0ac97c2d28a8b24063c74110c92b666cf5e11ed607183cf757460075fa1",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/adapter_config.json": "c38dd2157392413e74bb0f6bf1263a22f1e574bc6dd0e545524a3285def245bd",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/adapter_model.safetensors": "3a4dc90e3ef5d7c185acf7135b8b5f19f41d2e3cffe553b358fe083e45f03f76",
+        "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/training.json": "6e30277e428d30dfdd32ac35ce64fcaa5295563f3395a02129342764cf28a15a"
+      }
+    },
+    {
+      "name": "sender-qwen25-7b-sft.tar.gz",
+      "bytes": 9382752,
+      "sha256": "9e9e246364d841b6326cf65e15d7423fab6498c22abc4453c3834080311f00de",
+      "files": {
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/manifest.json": "3b9b87cc23b2ae4c8e42e4ca6f125ef23aa3b424d6d385bfdee86a8356be1960",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/README.md": "cf1ca323cf60637ec4cb691c7591a8cee467d254ab90f11c35545d8cd74e836e",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/RELEASE.json": "b1b8987afd0b7ccd1720f70fb3ad1dd9d916cdf9d245c63fb131c4f1994fdcb1",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/SHA256SUMS": "9cc2f89aac6e43964066b90823f8aeee7e8492e61badf0c48d30ac1ad0456c7b",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/adapter_config.json": "673c9bc59e3c96c43c357210024e23fc9d9fd37d6a70520de858a0e732e48512",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/adapter_model.safetensors": "2b02f919018663bf785b9ceae61869e31e3750526091419b78bf393662a0447f"
+      }
+    },
+    {
+      "name": "sender-qwen25-7b-sft-grpo.tar.gz",
+      "bytes": 9382639,
+      "sha256": "7be1eb1e7acfcda682979bb652735fbaa16b178d452d6ca1cbbe6b4a165d57b1",
+      "files": {
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/README.md": "ef64e530b3d1bf661e9c21059d39d6e2950f0f45564c3149d1f4e1285db19122",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/RELEASE.json": "0547e050d3c1a51564fb774a8e9bd4b3a72a8dc5d9a55215d4a5186d4368380a",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/SHA256SUMS": "0548119b082d0d08ae698f36bd0f0f8187106c5edea773034630a1e0c32af84e",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/adapter_config.json": "673c9bc59e3c96c43c357210024e23fc9d9fd37d6a70520de858a0e732e48512",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/adapter_model.safetensors": "a50696c49f5bf00d68ecd736b10887bc0ec5cf802a5330be2fa16a60de852c0f",
+        "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/training.json": "2f3044409d1d6d30b1185747bd1f30101e33abef4aa0c07209b0cd0cc4424add"
+      }
+    }
+  ]
+}

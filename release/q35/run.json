@@ -1,0 +1,231 @@
+{
+  "training_commit": "67ae20d58189a79e21368c2d54f0ba3b4fc2a3fc",
+  "seed": 101,
+  "precision": "bf16",
+  "outer_batch": 8,
+  "world_model_scenes": 1,
+  "width": 3,
+  "depth": 3,
+  "group_size": 8,
+  "turns": 4,
+  "runs": 48,
+  "dialogues": 14400,
+  "judgements": 57600,
+  "test_index_sha256": "5164d8438620b49a70834b7a65141ee99c66011d6863e52d624263909dcf8b2f",
+  "invalid_cases_by_group": [
+    {
+      "sender": "Olmo-3-7B-Instruct",
+      "dataset": "ctom",
+      "method": "tomap",
+      "invalid": 2
+    },
+    {
+      "sender": "Olmo-3-7B-Instruct",
+      "dataset": "daily",
+      "method": "tomap",
+      "invalid": 3
+    },
+    {
+      "sender": "Olmo-3-7B-Instruct",
+      "dataset": "ctom",
+      "method": "strategic",
+      "invalid": 3
+    },
+    {
+      "sender": "Olmo-3-7B-Instruct",
+      "dataset": "daily",
+      "method": "strategic",
+      "invalid": 1
+    },
+    {
+      "sender": "Olmo-3-7B-Instruct",
+      "dataset": "daily",
+      "method": "ma2p",
+      "invalid": 1
+    }
+  ],
+  "torch_dtype": "bfloat16",
+  "gpu": "NVIDIA H20",
+  "environment": "Linux x86_64 / Python 3.11",
+  "receiver": "meta-llama/Llama-3.1-8B-Instruct",
+  "judge": "microsoft/phi-4",
+  "world_backbone": "Qwen/Qwen3.5-9B",
+  "adapters": {
+    "WM.sft": {
+      "model": "Qwen/Qwen3.5-9B",
+      "role": "WM",
+      "stage": "sft",
+      "steps": 1375,
+      "directory": "weights/PMM/q35/sft/step-001375",
+      "sha256": "4baaa95b6aa0dcf81c110a90da562678fc67445c22c39c287ba046c9632553b9",
+      "rank": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "v_proj",
+        "q_proj",
+        "in_proj_qkv"
+      ],
+      "learning_rate": 5e-05,
+      "lr_horizon": 1375,
+      "gradient_checkpointing": false,
+      "config_sha256": "ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4",
+      "asset": {
+        "name": "our-pmm-qwen35-9b-sft.tar.gz",
+        "bytes": 25858886,
+        "sha256": "05c4a295d9dc6fd903f56fe2c9f62c9637da9b2e32a9c2be74baa1e501ddb0e3"
+      }
+    },
+    "WM.grpo": {
+      "model": "Qwen/Qwen3.5-9B",
+      "role": "WM",
+      "stage": "sft-grpo",
+      "steps": 1000,
+      "directory": "weights/PMM/q35/sft+grpo/step-001000",
+      "sha256": "156026f6799f8b5e404d5ac1889bcdad32e5649927cc9e6eeb737fd24f2168f4",
+      "rank": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "v_proj",
+        "q_proj",
+        "in_proj_qkv"
+      ],
+      "learning_rate": 5e-06,
+      "lr_horizon": 3000,
+      "config_sha256": "ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4",
+      "asset": {
+        "name": "our-pmm-qwen35-9b-sft-grpo.tar.gz",
+        "bytes": 25859221,
+        "sha256": "1731d5562d4d64e5fbf6fc7a4d57a1ad63340452ab906ef28b40bd60e939a66a"
+      }
+    },
+    "P2.sft": {
+      "model": "Qwen/Qwen3.5-9B",
+      "role": "P2",
+      "stage": "sft",
+      "steps": 1375,
+      "directory": "weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375",
+      "sha256": "f6abb28bb1370bbbad63dfacfea68e4769d5ab1ea81ca0367edc3efac61129e2",
+      "rank": 8,
+      "lora_alpha": 16,
+      "targets": [
+        "v_proj",
+        "q_proj"
+      ],
+      "learning_rate": 5e-05,
+      "gradient_checkpointing": false,
+      "config_sha256": "348b809487b183a6acc691719afe2413244c3c3e58f81d60eba5f64bd8d6af0c",
+      "asset": {
+        "name": "sender-qwen35-9b-sft.tar.gz",
+        "bytes": 4149832,
+        "sha256": "90fab80d092ac55a4c008aaf36f91560cc0315f160b2a200a6697eb07d17d3c1"
+      }
+    },
+    "P2.grpo": {
+      "model": "Qwen/Qwen3.5-9B",
+      "role": "P2",
+      "stage": "sft-grpo",
+      "steps": 500,
+      "directory": "weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final",
+      "sha256": "765682dae80027cedf3c2d11ca3a2941d708120bf2c4a7584cca1321af1af5c2",
+      "rank": 8,
+      "lora_alpha": 16,
+      "targets": [
+        "v_proj",
+        "q_proj"
+      ],
+      "learning_rate": 5e-07,
+      "config_sha256": "348b809487b183a6acc691719afe2413244c3c3e58f81d60eba5f64bd8d6af0c",
+      "asset": {
+        "name": "sender-qwen35-9b-sft-grpo.tar.gz",
+        "bytes": 4149867,
+        "sha256": "29603371f215723a77a6759a20da8b374e5cd31c9c113c2c42824243d4d5c2b7"
+      }
+    },
+    "P3.sft": {
+      "model": "allenai/Olmo-3-7B-Instruct",
+      "role": "P3",
+      "stage": "sft",
+      "steps": 1375,
+      "directory": "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375",
+      "sha256": "b170a5b32964655286e73e71fbeb651f25f8089ccd34b7b628f8cf044b809067",
+      "rank": 8,
+      "lora_alpha": 16,
+      "targets": [
+        "v_proj",
+        "q_proj"
+      ],
+      "learning_rate": 5e-05,
+      "gradient_checkpointing": true,
+      "config_sha256": "c38dd2157392413e74bb0f6bf1263a22f1e574bc6dd0e545524a3285def245bd",
+      "asset": {
+        "name": "sender-olmo3-7b-sft.tar.gz",
+        "bytes": 15601245,
+        "sha256": "e4cb15941e2b9b9683f675aeb4401793acfc66bd65f920d2d6e320ce0f472b12"
+      }
+    },
+    "P3.grpo": {
+      "model": "allenai/Olmo-3-7B-Instruct",
+      "role": "P3",
+      "stage": "sft-grpo",
+      "steps": 500,
+      "directory": "weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final",
+      "sha256": "3a4dc90e3ef5d7c185acf7135b8b5f19f41d2e3cffe553b358fe083e45f03f76",
+      "rank": 8,
+      "lora_alpha": 16,
+      "targets": [
+        "v_proj",
+        "q_proj"
+      ],
+      "learning_rate": 5e-07,
+      "config_sha256": "c38dd2157392413e74bb0f6bf1263a22f1e574bc6dd0e545524a3285def245bd",
+      "asset": {
+        "name": "sender-olmo3-7b-sft-grpo.tar.gz",
+        "bytes": 15601146,
+        "sha256": "442fe70bed6cd355418cff73e281aa9342fad43a606657182a734f797f3f5ac4"
+      }
+    },
+    "P1.sft": {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "role": "P1",
+      "stage": "sft",
+      "steps": 1375,
+      "directory": "weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375",
+      "sha256": "2b02f919018663bf785b9ceae61869e31e3750526091419b78bf393662a0447f",
+      "rank": 8,
+      "lora_alpha": 16,
+      "targets": [
+        "v_proj",
+        "q_proj"
+      ],
+      "learning_rate": 5e-05,
+      "gradient_checkpointing": true,
+      "config_sha256": "673c9bc59e3c96c43c357210024e23fc9d9fd37d6a70520de858a0e732e48512",
+      "asset": {
+        "name": "sender-qwen25-7b-sft.tar.gz",
+        "bytes": 9382752,
+        "sha256": "9e9e246364d841b6326cf65e15d7423fab6498c22abc4453c3834080311f00de"
+      }
+    },
+    "P1.grpo": {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "role": "P1",
+      "stage": "sft-grpo",
+      "steps": 500,
+      "directory": "weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final",
+      "sha256": "a50696c49f5bf00d68ecd736b10887bc0ec5cf802a5330be2fa16a60de852c0f",
+      "rank": 8,
+      "lora_alpha": 16,
+      "targets": [
+        "v_proj",
+        "q_proj"
+      ],
+      "learning_rate": 5e-07,
+      "config_sha256": "673c9bc59e3c96c43c357210024e23fc9d9fd37d6a70520de858a0e732e48512",
+      "asset": {
+        "name": "sender-qwen25-7b-sft-grpo.tar.gz",
+        "bytes": 9382639,
+        "sha256": "7be1eb1e7acfcda682979bb652735fbaa16b178d452d6ca1cbbe6b4a165d57b1"
+      }
+    }
+  }
+}

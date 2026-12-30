@@ -144,6 +144,8 @@ def run(base, mode, step_fn, prepare=None):
                 split=direct.digest(Path(CFG["dataset"]).parents[1]/"split101.json"))
     if mode == "sft":
         spec["sft_indices"] = direct.digest(files[-1])
+        if SENDER == "Qwen3.5-9B" and os.getenv("PMM_CH1_REPLAY") == "1":
+            spec["gradient_checkpointing"] = False
     with core.gpu_lock(folder):
         data = prepare(datasets["Train"]) if prepare else datasets["Train"]
         total = (len(data) + size - 1) // size
@@ -172,6 +174,8 @@ def run(base, mode, step_fn, prepare=None):
         torch.manual_seed(101)
         if mode == "sft":
             policy, tok, receiver = load_sft(last)
+            if spec.get("gradient_checkpointing") is False:
+                policy.gradient_checkpointing_disable()
         else:
             policy, tok, receiver = core.load_models(last or initial)
             policy.load_adapter(str(initial), "sft_ref", is_trainable=False)
