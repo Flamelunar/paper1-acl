@@ -1,0 +1,12 @@
+{
+  "sender": "Qwen2.5-7B-Instruct",
+  "trainer": "TRL-GRPO",
+  "group": 8,
+  "scenarios": 500,
+  "precision": "bf16",
+  "sft": "2b02f919018663bf785b9ceae61869e31e3750526091419b78bf393662a0447f",
+  "reward": "any_private_yes",
+  "code": "7e1da1932c4117cf42b8a373f60c6e6443497d85323b03d91932d28591a0193c",
+  "receiver": "meta-llama/Llama-3.1-8B-Instruct",
+  "steps": 500
+}

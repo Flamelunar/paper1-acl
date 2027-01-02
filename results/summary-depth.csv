@@ -1,0 +1,6 @@
+dataset,B,D,seed,success_pct,first_pct,avg_turn,full_depth,decisions,batch_seconds_per_case,path
+DailyPersuasion-300,3,1,101,33.333333333333336,13.333333333333334,3.3233333333333333,1200,1200,11.634808207253615,results/DailyPersuasion-300/Olmo-3-7B-Instruct/fixed-depth/Our-PMM/seed-101/B3-D1
+DailyPersuasion-300,3,2,101,37.0,11.666666666666666,3.2866666666666666,1200,1200,24.01591575877741,results/DailyPersuasion-300/Olmo-3-7B-Instruct/fixed-depth/Our-PMM/seed-101/B3-D2
+DailyPersuasion-300,3,3,101,38.333333333333336,11.666666666666666,3.27,1200,1200,35.81095840380838,results/DailyPersuasion-300/Olmo-3-7B-Instruct/fixed-depth/Our-PMM/seed-101/B3-D3
+DailyPersuasion-300,3,4,101,37.333333333333336,12.333333333333334,3.283333333333333,1200,1200,48.79052958303441,results/DailyPersuasion-300/Olmo-3-7B-Instruct/fixed-depth/Our-PMM/seed-101/B3-D4
+DailyPersuasion-300,3,5,101,37.0,12.0,3.3,1200,1200,61.165712403338404,results/DailyPersuasion-300/Olmo-3-7B-Instruct/fixed-depth/Our-PMM/seed-101/B3-D5

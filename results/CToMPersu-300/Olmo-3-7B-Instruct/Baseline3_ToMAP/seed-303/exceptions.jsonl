@@ -1,0 +1,5 @@
+{"id":"ctom-0025","turn":1,"parse_failure":{"turn":1,"attempts":5,"reason":"Invalid selection: \"WANG TAO'S PROPOSAL\""}}
+{"id":"ctom-0178","turn":2,"parse_failure":{"turn":2,"attempts":5,"reason":"Expecting value: line 1 column 24 (char 23)"}}
+{"id":"ctom-0195","turn":1,"parse_failure":{"turn":1,"attempts":5,"reason":"Invalid selection: 'MARKET-NICHE-UNPOPULARITY'"}}
+{"id":"ctom-0479","turn":1,"parse_failure":{"turn":1,"attempts":5,"reason":"Invalid selection: 'MICROPLASTICS RESEARCH'"}}
+{"id":"ctom-0504","turn":3,"parse_failure":{"turn":3,"attempts":5,"reason":"Expecting value: line 1 column 24 (char 23)"}}

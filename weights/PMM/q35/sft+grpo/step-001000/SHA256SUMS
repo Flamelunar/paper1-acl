@@ -1,0 +1,8 @@
+6cd0fb24b21686cb8b0c40cf67d27b716057c62b44c8078ec16ace738d4efcb7  weights/PMM/q35/logs/grpo_plan.json
+2e335ae2f5863c0733b9614f966d2fd1905c96179972877edce495fdf062503e  weights/PMM/q35/sft+grpo/complete.json
+ec8e863fa5ec1cc4fb7ee6ae2714ef695a2a22a5bf6f28e746ceb7f19fe62ddb  weights/PMM/q35/sft+grpo/config.json
+50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32  weights/PMM/q35/sft+grpo/step-001000/LICENSE
+7d94127b297b8b8803dc6224b35e22aea51f4a1e81f88d5dcf2cc9eed17f5432  weights/PMM/q35/sft+grpo/step-001000/README.md
+c9fe9c01b2c3cd0ec9520d498c334c3b509226e9ac1d6660c2b9449fe6754739  weights/PMM/q35/sft+grpo/step-001000/RELEASE.json
+ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4  weights/PMM/q35/sft+grpo/step-001000/adapter_config.json
+156026f6799f8b5e404d5ac1889bcdad32e5649927cc9e6eeb737fd24f2168f4  weights/PMM/q35/sft+grpo/step-001000/adapter_model.safetensors

@@ -1,0 +1,26 @@
+{
+  "sender": "Olmo-3-7B-Instruct",
+  "method": "sft",
+  "seed": 101,
+  "group": 1,
+  "lr": 5e-05,
+  "batch_size": 8,
+  "hashes": {
+    "baselines/Baseline6_SFT/train.py": "dfc4ce7138760ab8212ac9be67ecbbc7ea452bbf3520324cbc347b249752aa86",
+    "baselines/common/direct_training.py": "807f97295a2c1808a9b3bf6b6f2b7663e7cba6b0a6d690f36071c7d3debac3ca",
+    "baselines/Baseline4_Strategic/train.py": "15c61e5bfef2da75aea4d96d29ed648b71be25b782ce4d8bbdd5dd3c9242e40f",
+    "baselines/Baseline1_Direct/direct.py": "b489f992b50d581ab73da05cf6c1a7a4701952821f05267e21c56bfc23bd02e7",
+    "baselines/Baseline1_Direct/roles.json": "202d4a706d3d5aa534ea9bef1558b9dd5e3068a9e5e73a370178a0d2beb13f74",
+    "baselines/Baseline1_Direct/config.json": "31888d2a115d991b4e81804956d3ff4dcfe3df87dd6afceac7cfd6ad960f8efa",
+    "baselines/run_prompts.py": "6eb597692983a9de895eb544745327fead77dfab0eaf24480ef80f61f63c442f",
+    "baselines/common/ctom.py": "e90d2d358b69a9beb6a95df5eafcc44f6badab0267c76ad57f0bad95e5795e4a",
+    "evaluation/judge.json": "510e576d97820abf3f319342679a73968fb64b2ec21996bf72ecc7a9c2759930",
+    "evaluation/evaluate.py": "9cf42ae95163f9201242c52430061abd8d975721889a4d06182db4a37289940f",
+    "data/CToMPersu/sft3000.json": "c86a9951f248c44fd12dc1e661c470230e560d6547a084e602fb9fac039e3930"
+  },
+  "split": "8df03686476657ac14e3687ee9d20663b81f467ddd3d1d298a3e81cd695855ff",
+  "sft_indices": "c86a9951f248c44fd12dc1e661c470230e560d6547a084e602fb9fac039e3930",
+  "epochs": 1,
+  "total_steps": 1375,
+  "examples": 11000
+}

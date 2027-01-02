@@ -1,0 +1,24 @@
+{
+  "model": "allenai/Olmo-3-7B-Instruct",
+  "role": "P3",
+  "stage": "sft",
+  "steps": 1375,
+  "directory": "weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375",
+  "sha256": "b170a5b32964655286e73e71fbeb651f25f8089ccd34b7b628f8cf044b809067",
+  "rank": 8,
+  "lora_alpha": 16,
+  "targets": [
+    "v_proj",
+    "q_proj"
+  ],
+  "learning_rate": 5e-05,
+  "gradient_checkpointing": true,
+  "config_sha256": "c38dd2157392413e74bb0f6bf1263a22f1e574bc6dd0e545524a3285def245bd",
+  "seed": 101,
+  "precision": "bf16",
+  "training_commit": "67ae20d58189a79e21368c2d54f0ba3b4fc2a3fc",
+  "training_inputs": "release/q35/inputs.sha256",
+  "base_model_sha256": "release/q35/models.sha256",
+  "license": "Apache-2.0 (upstream model)",
+  "base_url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct"
+}

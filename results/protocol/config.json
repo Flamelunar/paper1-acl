@@ -1,0 +1,27 @@
+{
+  "commit": "a136b9dba74ee14dc5a94d23cd9b0a68bb3638ef",
+  "first": "67ae20d58189a79e21368c2d54f0ba3b4fc2a3fc",
+  "batch": 8,
+  "wm_scenes": 1,
+  "B": 3,
+  "D": 3,
+  "precision": "bf16",
+  "index": "5164d8438620b49a70834b7a65141ee99c66011d6863e52d624263909dcf8b2f",
+  "seeds": [
+    202,
+    303
+  ],
+  "training": false,
+  "previous_invalid": 10,
+  "first_runs": 48,
+  "weights": {
+    "WM.sft": "4baaa95b6aa0dcf81c110a90da562678fc67445c22c39c287ba046c9632553b9",
+    "WM.grpo": "156026f6799f8b5e404d5ac1889bcdad32e5649927cc9e6eeb737fd24f2168f4",
+    "P2.sft": "f6abb28bb1370bbbad63dfacfea68e4769d5ab1ea81ca0367edc3efac61129e2",
+    "P2.grpo": "765682dae80027cedf3c2d11ca3a2941d708120bf2c4a7584cca1321af1af5c2",
+    "P3.sft": "b170a5b32964655286e73e71fbeb651f25f8089ccd34b7b628f8cf044b809067",
+    "P3.grpo": "3a4dc90e3ef5d7c185acf7135b8b5f19f41d2e3cffe553b358fe083e45f03f76",
+    "P1.sft": "2b02f919018663bf785b9ceae61869e31e3750526091419b78bf393662a0447f",
+    "P1.grpo": "a50696c49f5bf00d68ecd736b10887bc0ec5cf802a5330be2fa16a60de852c0f"
+  }
+}

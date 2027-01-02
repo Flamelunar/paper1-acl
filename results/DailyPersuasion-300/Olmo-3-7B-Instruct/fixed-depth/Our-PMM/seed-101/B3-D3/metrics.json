@@ -1,0 +1,12 @@
+{
+  "n": 300,
+  "seconds": 35.81095840380838,
+  "peak_GiB": 52.778197288513184,
+  "exceptions": 0,
+  "success": 38.333333333333336,
+  "first": 11.666666666666666,
+  "avg_turn": 3.27,
+  "invalid": 0,
+  "full_depth": 1200,
+  "decisions": 1200
+}

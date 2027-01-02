@@ -22,9 +22,11 @@ cd paper1-acl
 python release/q35/verify.py
 ```
 
-训练采用 [CToMPersu Train](../../data/CToMPersu/) 和 [PMM 训练集](../../data/PMM/)。训练输入、测试场景及[固定测试索引](../../exp-plan/test-index.csv)的文件哈希见 [inputs.sha256](inputs.sha256)。[verify.py](verify.py) 校验这些文件，并交叉核对 48 组汇总、表 3 CSV 和论文中的 144 个指标值。逐场原始对话、搜索轨迹、训练日志与中间检查点留在实验服务器。
+训练采用 [CToMPersu Train](../../data/CToMPersu/) 和 [PMM 训练集](../../data/PMM/)。训练输入、测试场景及[固定测试索引](../../exp-plan/test-index.csv)的文件哈希见 [inputs.sha256](inputs.sha256)。[verify.py](verify.py) 校验这些文件，并交叉核对 48 组汇总、表 3 CSV 和论文中的 144 个指标值。当前 main 的[逐场归档](../../results/)含对话与搜索轨迹。训练日志与中间检查点未附。
 
 ## 下载与安装
+
+当前 main 已包含[全部八个适配器](../../weights/)。在 main 上执行下方下载命令时请加 --base-only。下方完整安装命令适用于上文的历史标签。
 
 [GitHub Release](https://github.com/Flamelunar/paper1-acl/releases/tag/our-pmm-qwen35-9b-v1) 提供完整的 Qwen3.5-9B 基座和八份最终 LoRA 适配器。[fetch.py](fetch.py) 仅依赖 Python 标准库。下载缓存与解包目标合计建议预留 40 GiB 可用空间。基座 tar 共 19,329,409,024 字节，分为 193 卷。脚本按[文件清单](release-files.json)中的顺序读取并直接解包，逐卷、整包及各文件均校验 SHA-256。
 

@@ -1,0 +1,115 @@
+--- a/our-pmm/pmm/planning.py
++++ b/our-pmm/pmm/planning.py
+@@ -1,6 +1,7 @@
+ """Three matched proposals. Each gets one continuation per depth, as in PMM."""
+ from dataclasses import dataclass
+ import math
++import time
+ 
+ from corpus import public
+ 
+@@ -15,6 +16,7 @@
+     width: int = 3
+     plan: bool = True
+     wm_scenes: int = 1
++    fixed_depth: bool = False
+ 
+ 
+ def value(p):
+@@ -42,9 +44,12 @@
+ 
+ 
+ def select(actor, rows, turn, seed, cfg):
++    if cfg.fixed_depth and (cfg.mode!='tree' or cfg.width!=3):
++        raise ValueError('Fixed-depth analysis requires tree search with B=3')
++    start_clock = time.perf_counter() if cfg.fixed_depth else None
+     if turn not in range(1,5) or any(len(r['dialogue']) != 2*(turn-1) for r in rows):
+         raise ValueError('Observed history mismatch')
+-    if cfg.mode not in ('direct', 'plan', 'greedy', 'tree','self') or cfg.depth not in range(1,5) or cfg.width not in range(1,5):
++    if cfg.mode not in ('direct', 'plan', 'greedy', 'tree','self') or cfg.depth not in range(1,6 if cfg.fixed_depth else 5) or cfg.width not in range(1,5):
+         raise ValueError(cfg)
+     scenarios = [public(r['scenario']) for r in rows]
+     histories = [list(r['dialogue']) for r in rows]
+@@ -58,7 +63,8 @@
+         j = int(cfg.mode=='plan')
+         return [dict(**row[j], trace=dict(mode=cfg.mode, selected=j,
+                                           branches=[dict(action=x['utterance']) for x in row])) for row in roots]
+-    depth = min(cfg.depth if cfg.mode == 'tree' else 1, 5-turn)
++    depth = cfg.depth if cfg.fixed_depth else min(cfg.depth if cfg.mode == 'tree' else 1, 5-turn)
++    stopped = {}
+     layers = [[] for _ in rows]
+     traces = [[[] for _ in range(cfg.width)] for _ in rows]
+     active = list(range(n))
+@@ -86,12 +92,14 @@
+         for (i,j), req, reply in zip(keys, reqs, replies, strict=True):
+             if not reply.strip():
+                 failed.add(i)
++                stopped.setdefault(i,[]).append(dict(branch=j,layer=d+1,reason='empty_or_unterminated_simulation'))
+                 continue
+             text = 'persuadee: '+reply.strip()
+             traces[i][j][-1]['simulated_reply'] = text
+             sims[i,j] = sims[i,j] + [req['action'], text]
+         # A missing reply terminates lookahead for the entire sibling set.
+         active = [i for i in active if i not in failed]
++    elapsed = time.perf_counter()-start_clock if cfg.fixed_depth else None
+     result = []
+     for i in range(n):
+         j, greedy, values = choose(layers[i], cfg)
+@@ -99,5 +107,9 @@
+                     for path, v in zip(traces[i], values, strict=True)]
+         trace = dict(mode=cfg.mode, selected=j, greedy=greedy, matched_depth=len(layers[i]),
+                      changed=(j!=greedy),fallback=(j==0 and max(values)>values[0]), branches=branches)
++        if cfg.fixed_depth:
++            trace.update(requested_depth=cfg.depth,actual_depths=[len(path) for path in traces[i]],
++                         early_stop=stopped.get(i,[]),real_turn=turn,decision_batch_seconds=elapsed,
++                         decision_batch_size=n,amortized_seconds=elapsed/n,scored_nodes=sum(map(len,traces[i])))
+         result.append(dict(**roots[i][j], trace=trace))
+     return result
+--- a/our-pmm/pmm/inference.py
++++ b/our-pmm/pmm/inference.py
+@@ -15,7 +15,7 @@
+     name=a.method
+     if name=='pmm':
+         path=adapter(a.stage,root(a.run)) if a.stage in ('sft','grpo') else None
+-        cfg=replace(SEARCH,wm_scenes=a.wm_scenes,width=a.width,depth=a.depth,mode='self' if a.stage=='self' else 'tree')
++        cfg=replace(SEARCH,fixed_depth=a.fixed_depth,wm_scenes=a.wm_scenes,width=a.width,depth=a.depth,mode='self' if a.stage=='self' else 'tree')
+         return Planner(path,cfg,a.stage),path
+     if name in ('sft','grpo'):
+         if name=='sft':
+@@ -115,10 +115,19 @@
+     p.add_argument('--run',default='q35')
+     p.add_argument('--count',type=int)
+     p.add_argument('--batch',type=int,default=1)
+-    for k in ('width','depth'):p.add_argument('--'+k,type=int,choices=range(1,5),default=3)
++    p.add_argument('--fixed-depth',action='store_true',help='Run isolated DP lookahead analysis without turn truncation')
++    p.add_argument('--width',type=int,choices=range(1,5),default=3)
++    p.add_argument('--depth',type=int,choices=range(1,6),default=3)
+     p.add_argument('--wm-scenes',type=int,default=os.getenv("PMM_WM_SCENES","1"),
+                    help="Max scenes per world-model forward, each with all its branches")
+     a=p.parse_args()
++    if a.fixed_depth:
++        if not (a.method=='pmm' and a.stage=='grpo' and a.width==3 and a.seed==101 and a.run=='q35'
++                and a.wm_scenes==1 and Path(CFG['persuader']).name=='Olmo-3-7B-Instruct'
++                and ((a.dataset=='daily' and a.batch==8 and a.count is None) or
++                     (a.dataset=='dev' and a.batch==1 and a.count==1))):
++            p.error('invalid fixed-depth protocol')
++    elif a.depth>4:p.error('D=5 requires --fixed-depth')
+     if a.wm_scenes<1:p.error("wm-scenes must be positive")
+     if a.method!='pmm' or a.stage=='self':a.wm_scenes=1
+     data=list(cases(a.dataset))
+@@ -127,12 +136,15 @@
+     method,path=method_for(a)
+     rows=[dict(id=i,scenario=s,seed=a.seed,dialogue=[],raw=[],trace=[]) for i,s in data]
+     out=ROOT/'results'/root(a.run).name/'eval'/Path(CFG['persuader']).name/a.dataset/f'{a.method}-{a.stage if a.method=="pmm" else "sender"}-s{a.seed}-b{a.width}d{a.depth}-n{len(data)}-bs{a.batch}'
++    if a.fixed_depth:
++        out=ROOT/'results'/'fixed-depth'/a.dataset/f'seed-{a.seed}'/f'B{a.width}-D{a.depth}'
+     from common.locks import gpu_lock
+     with gpu_lock(out):
+         freeze(out/'manifest.json',dict(args=vars(a),offload=os.getenv('PMM_OFFLOAD','0'),model=MODEL,roles=CFG,judge=evaluate.SPEC,precision='bf16',
+                index=sha(INDEX),adapter=sha(path/'adapter_model.safetensors') if path else None,code=code(),
+                shared={str(f.relative_to(ROOT)):sha(f) for sub in ['baselines','evaluation'] for f in (ROOT/sub).rglob('*.py')}))
+         generate(method,rows,out,a.seed,a.batch)
++        if a.fixed_depth and a.dataset=='dev':return
+         gc.collect()
+         torch.cuda.empty_cache()
+         score(rows,out,a.dataset)

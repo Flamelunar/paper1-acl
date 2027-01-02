@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "role": "WM",
+  "stage": "sft",
+  "steps": 1375,
+  "directory": "weights/PMM/q35/sft/step-001375",
+  "sha256": "4baaa95b6aa0dcf81c110a90da562678fc67445c22c39c287ba046c9632553b9",
+  "rank": 16,
+  "lora_alpha": 32,
+  "targets": [
+    "v_proj",
+    "q_proj",
+    "in_proj_qkv"
+  ],
+  "learning_rate": 5e-05,
+  "lr_horizon": 1375,
+  "gradient_checkpointing": false,
+  "config_sha256": "ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4",
+  "seed": 101,
+  "precision": "bf16",
+  "training_commit": "67ae20d58189a79e21368c2d54f0ba3b4fc2a3fc",
+  "training_inputs": "release/q35/inputs.sha256",
+  "base_model_sha256": "release/q35/models.sha256",
+  "license": "Apache-2.0 (upstream model)",
+  "base_url": "https://huggingface.co/Qwen/Qwen3.5-9B"
+}

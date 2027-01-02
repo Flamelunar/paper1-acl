@@ -1,0 +1,11 @@
+﻿dataset,method,seed,success_pct,first_pct,avg_turn,invalid,n,CT_cost_seconds_bs1,CT_peak_GiB_bs1,path,reuse
+CToMPersu-300,Direct,101,17.0,7.0,3.64,0,300,8.19751422405243,29.010509490966797,results/消融实验/CToMPersu-300/Direct/Olmo-3-7B-Instruct/seed-101,results/主实验/CToMPersu-300/Baseline1_Direct/Olmo-3-7B-Instruct/seed-101
+DailyPersuasion-300,Direct,101,29.666666666666668,9.666666666666666,3.4633333333333334,0,300,,,results/消融实验/DailyPersuasion-300/Direct/Olmo-3-7B-Instruct/seed-101,results/主实验/DailyPersuasion-300/Baseline1_Direct/Olmo-3-7B-Instruct/seed-101
+CToMPersu-300,SelfSelect,101,1.3333333333333333,0.3333333333333333,3.9766666666666666,268,300,47.11764824256301,30.00018072128296,results/消融实验/CToMPersu-300/SelfSelect/Olmo-3-7B-Instruct/seed-101,
+DailyPersuasion-300,SelfSelect,101,3.3333333333333335,1.0,3.9366666666666665,265,300,,,results/消融实验/DailyPersuasion-300/SelfSelect/Olmo-3-7B-Instruct/seed-101,
+CToMPersu-300,Base-WM,101,20.0,6.666666666666667,3.6433333333333335,0,300,51.4647063106671,46.5844087600708,results/消融实验/CToMPersu-300/Base-WM/Olmo-3-7B-Instruct/seed-101,
+DailyPersuasion-300,Base-WM,101,38.0,13.666666666666666,3.33,0,300,,,results/消融实验/DailyPersuasion-300/Base-WM/Olmo-3-7B-Instruct/seed-101,
+CToMPersu-300,SFT-WM,101,23.0,9.333333333333334,3.5366666666666666,0,300,50.223544544987384,46.608484745025635,results/消融实验/CToMPersu-300/SFT-WM/Olmo-3-7B-Instruct/seed-101,
+DailyPersuasion-300,SFT-WM,101,33.0,11.0,3.3666666666666667,0,300,,,results/消融实验/DailyPersuasion-300/SFT-WM/Olmo-3-7B-Instruct/seed-101,
+CToMPersu-300,Our-PMM,101,21.333333333333332,7.0,3.566666666666667,0,300,50.58218587812036,46.6102876663208,results/消融实验/CToMPersu-300/Our-PMM/Olmo-3-7B-Instruct/seed-101,results/主实验/CToMPersu-300/Our-PMM/Olmo-3-7B-Instruct/seed-101
+DailyPersuasion-300,Our-PMM,101,37.0,11.666666666666666,3.2733333333333334,0,300,,,results/消融实验/DailyPersuasion-300/Our-PMM/Olmo-3-7B-Instruct/seed-101,results/主实验/DailyPersuasion-300/Our-PMM/Olmo-3-7B-Instruct/seed-101

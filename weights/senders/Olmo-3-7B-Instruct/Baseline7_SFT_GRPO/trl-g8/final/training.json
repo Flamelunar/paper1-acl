@@ -1,0 +1,12 @@
+{
+  "sender": "Olmo-3-7B-Instruct",
+  "trainer": "TRL-GRPO",
+  "group": 8,
+  "scenarios": 500,
+  "precision": "bf16",
+  "sft": "b170a5b32964655286e73e71fbeb651f25f8089ccd34b7b628f8cf044b809067",
+  "reward": "any_private_yes",
+  "code": "7e1da1932c4117cf42b8a373f60c6e6443497d85323b03d91932d28591a0193c",
+  "receiver": "meta-llama/Llama-3.1-8B-Instruct",
+  "steps": 500
+}

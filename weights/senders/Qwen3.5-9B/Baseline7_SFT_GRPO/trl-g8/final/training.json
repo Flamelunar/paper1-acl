@@ -1,0 +1,39 @@
+{
+  "sender": "Qwen3.5-9B",
+  "trainer": "TRL-GRPO",
+  "group": 8,
+  "scenarios": 500,
+  "precision": "bf16",
+  "sft": "f6abb28bb1370bbbad63dfacfea68e4769d5ab1ea81ca0367edc3efac61129e2",
+  "reward": "any_private_yes",
+  "code": "1ea58cef493fde0b52fd4a9746e0e46866989d3983e2fbe8844fd47e95de03f9",
+  "receiver": "meta-llama/Llama-3.1-8B-Instruct",
+  "save_policy": {
+    "extra_steps": [
+      10,
+      20,
+      30
+    ],
+    "every": 50,
+    "keep": 3
+  },
+  "empty_sender": {
+    "max_retries": 2,
+    "scope": "single_turn_row",
+    "seed_rule": "attempt*1e9+seed*1e6+step*100+turn*10+row0"
+  },
+  "continuation": {
+    "policy": "p2_final_retry_role_v2",
+    "parent": {
+      "resume_step": 250,
+      "parent_code_sha256": "beff80a344a9833221ba1087a3f70a2d134b146192071bc01b51d81f7ed4f465"
+    },
+    "final_retry": 2,
+    "header": "persuader:",
+    "header_loss_mask": 0,
+    "original_turn_limit": 160,
+    "selection": "first_valid",
+    "scope": "only_failed_row_and_turn"
+  },
+  "steps": 500
+}

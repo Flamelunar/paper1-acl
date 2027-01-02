@@ -1,0 +1,28 @@
+{
+  "id": "ctom-0344",
+  "role": "persuadee",
+  "turn": 4,
+  "seed": 303045168,
+  "experiment_seed": 303,
+  "group": "P3.ctom.cot.303",
+  "batch_start": 168,
+  "batch_size": 8,
+  "position": 173,
+  "previous_guard": 1024,
+  "window": 2048,
+  "eos_at": 1078,
+  "natural_eos": true,
+  "prefix_checked": true,
+  "unchanged_seed": true,
+  "unchanged_parser": true,
+  "no_resampling": true,
+  "note": "Recovered only the original non-terminating fourth-turn receiver call. The same eight inputs, seed and sampling settings were replayed with a longer generation window. The entire original token prefix matched for all eight rows. The published parser and judge were used unchanged.",
+  "parsed_receiver": "persuadee: Dialogue 1:",
+  "raw_sha256": "bf689fd69a0e9049a52eb471a9ec8eb7496cff8d6d1de6c59018b925b53fe48c",
+  "batch_sha256": "c86717f5fea5d451159561145536a2df159eb7d93d2350b98b2529e95d84350f",
+  "audit_sha256": {
+    "1798767668036558761-1024.json": "c89f88f642bb690c98d1dfc855db8f0bc1aa451f4f9c7a4c1efae144b0c4828a",
+    "1798767668036558761-2048.json": "0d236c071301d3c274c26006ce3b01bda8d45ad32a1dfde5957c7e28ce276d9f"
+  },
+  "parser_note": "The model produced multiple dialogue examples. The native role splitter retains only “Dialogue 1:” as the public text. No manual edits, exclusions, retries or score overrides were applied."
+}

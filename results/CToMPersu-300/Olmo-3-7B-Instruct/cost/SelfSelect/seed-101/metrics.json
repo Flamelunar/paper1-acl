@@ -1,0 +1,8 @@
+{
+  "n": 50,
+  "seconds": 47.11764824256301,
+  "peak_GiB": 30.00018072128296,
+  "exceptions": 99,
+  "gpu": "H20-cost-device",
+  "possible_interference": 0
+}

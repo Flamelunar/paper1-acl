@@ -1,0 +1,9 @@
+role,model,stage,sha256,file
+PMM 世界模型,Qwen3.5-9B,SFT,4baaa95b6aa0dcf81c110a90da562678fc67445c22c39c287ba046c9632553b9,weights/PMM/q35/sft/step-001375/adapter_model.safetensors
+PMM 世界模型,Qwen3.5-9B,SFT + GRPO,156026f6799f8b5e404d5ac1889bcdad32e5649927cc9e6eeb737fd24f2168f4,weights/PMM/q35/sft+grpo/step-001000/adapter_model.safetensors
+劝说者,Qwen3.5-9B,SFT,f6abb28bb1370bbbad63dfacfea68e4769d5ab1ea81ca0367edc3efac61129e2,weights/senders/Qwen3.5-9B/Baseline6_SFT/lora/step-001375/adapter_model.safetensors
+劝说者,Qwen3.5-9B,SFT + GRPO,765682dae80027cedf3c2d11ca3a2941d708120bf2c4a7584cca1321af1af5c2,weights/senders/Qwen3.5-9B/Baseline7_SFT_GRPO/trl-g8/final/adapter_model.safetensors
+劝说者,Olmo-3-7B-Instruct,SFT,b170a5b32964655286e73e71fbeb651f25f8089ccd34b7b628f8cf044b809067,weights/senders/Olmo-3-7B-Instruct/Baseline6_SFT/lora/step-001375/adapter_model.safetensors
+劝说者,Olmo-3-7B-Instruct,SFT + GRPO,3a4dc90e3ef5d7c185acf7135b8b5f19f41d2e3cffe553b358fe083e45f03f76,weights/senders/Olmo-3-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/adapter_model.safetensors
+劝说者,Qwen2.5-7B-Instruct,SFT,2b02f919018663bf785b9ceae61869e31e3750526091419b78bf393662a0447f,weights/senders/Qwen2.5-7B-Instruct/Baseline6_SFT/lora/step-001375/adapter_model.safetensors
+劝说者,Qwen2.5-7B-Instruct,SFT + GRPO,a50696c49f5bf00d68ecd736b10887bc0ec5cf802a5330be2fa16a60de852c0f,weights/senders/Qwen2.5-7B-Instruct/Baseline7_SFT_GRPO/trl-g8/final/adapter_model.safetensors

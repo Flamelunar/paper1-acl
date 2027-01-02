@@ -1,6 +1,6 @@
 # Our-PMM · Qwen3.5-9B
 
-世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 上测试。仓库含训练代码、七种基线、测试场景和实验计划。**第一章主实验已完成**。在三个劝说者、八种方法和两个数据集上共完成 14,400 场对话和 57,600 次逐轮判定。固定 seed 101。[表 3](exp-plan/01-主实验.md) 和 [CSV](release/q35/table3.csv) 给出全部成绩。[下载与复现](release/q35/README.md) 包含基座、八个最终适配器和正式运行参数。[历史结果](RESULTS.md) 仅对应旧配置，不能作为本版成绩。
+世界模型在每轮对话中比较候选劝说话术。用 CToMPersu Train 训练，冻结后在 CToMPersu、DailyPersuasion 上测试。仓库含训练代码、七种基线、测试场景和实验计划。[三种子主实验、消融与深度分析](results/)共含 46,500 场独立质量评测，另有 250 场计时。[8 份训练适配器](weights/)已随 main 提供。[首轮表 3](release/q35/table3.csv)仅对应 seed 101 的 14,400 场。[历史结果](RESULTS.md)仅对应旧配置。
 
 [主实验](exp-plan/01-主实验.md) · [消融](exp-plan/02-消融实验.md) · [分析](exp-plan/03-分析实验.md) · [模型清单](exp-plan/04-模型清单.md) · [数据来源](data/README.md)
 

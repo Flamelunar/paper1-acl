@@ -1,0 +1,8 @@
+9190b64b35c909bc15c849a8928c7d55110205336b2076384cea2225434eb2dc  weights/PMM/q35/logs/plan.json
+34c59152759d3463fddd8badffb4ff6c4690b985e18ce0c5477771f886be8dfe  weights/PMM/q35/sft/complete.json
+016f69ccaf66758270c69ef45cb2e3dc23655434ecd2c73ba85aee18ab6a8293  weights/PMM/q35/sft/config.json
+50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32  weights/PMM/q35/sft/step-001375/LICENSE
+c856a29a85f5151afaa717d82c2ef608bb4cbd7301e7c6eee33f38bfcb88dbca  weights/PMM/q35/sft/step-001375/README.md
+125a16b0f8ff30edd4529e74cadf95ae439f0dd98fd308c091ee7c908e6bf5e8  weights/PMM/q35/sft/step-001375/RELEASE.json
+ecd99d898aca020a74ef8d159690438b0038be72dd830eb9528f812ca1a02bc4  weights/PMM/q35/sft/step-001375/adapter_config.json
+4baaa95b6aa0dcf81c110a90da562678fc67445c22c39c287ba046c9632553b9  weights/PMM/q35/sft/step-001375/adapter_model.safetensors
