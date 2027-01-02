@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="506" viewBox="0 0 1200 506" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>PMM 训练流程</title><rect width="1200" height="506" fill="#fff"/>
+<text x="45" y="54" font-size="34" font-weight="700" text-anchor="start" fill="#153250">01   训练世界模型</text>
+<text x="45" y="96" font-size="24" font-weight="400" text-anchor="start" fill="#445B73">Qwen3.5-9B 读取背景、目标、对话历史和一句候选话术，学习预测受方下一步的反应。</text>
+<rect x="45" y="131" width="503" height="276" rx="16" fill="#EFF5FF" stroke="#2459A9" stroke-width="2"/>
+<text x="296" y="177" font-size="29" font-weight="700" text-anchor="middle" fill="#2459A9">SFT   监督微调</text>
+<text x="296" y="222" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">CToMPersu · 3,000 个场景</text>
+<text x="296" y="256" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">11,000 条逐轮样本</text>
+<text x="296" y="301" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">根据标注学习预测受方立场与回复</text>
+<text x="296" y="334" font-size="22" font-weight="400" text-anchor="middle" fill="#445B73">辅助学习信念、意愿和未解决的顾虑</text>
+<text x="296" y="382" font-size="23" font-weight="700" text-anchor="middle" fill="#2459A9">1,375 步  ·  得到 SFT 适配器</text>
+<rect x="652" y="131" width="503" height="276" rx="16" fill="#EBF8F5" stroke="#006C61" stroke-width="2"/>
+<text x="903" y="177" font-size="29" font-weight="700" text-anchor="middle" fill="#006C61">GRPO   组内比较</text>
+<text x="903" y="222" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">另取 500 个场景，每场抽取两轮</text>
+<text x="903" y="256" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">1,000 个对话前缀，每个采样 8 次</text>
+<text x="903" y="301" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">比较立场预测、分析带来的改进和格式</text>
+<text x="903" y="334" font-size="22" font-weight="400" text-anchor="middle" fill="#445B73">以上一步的 SFT 模型为训练起点和参照</text>
+<text x="903" y="382" font-size="23" font-weight="700" text-anchor="middle" fill="#006C61">1,000 步  ·  得到 SFT + GRPO 适配器</text>
+<path d="M550 269H636" stroke="#445B73" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(650 269) rotate(-90)" d="M0 0L-8 -14H8Z" fill="#445B73"/>
+<rect x="45" y="431" width="1110" height="56" rx="16" fill="#153250" stroke="#153250" stroke-width="2"/>
+<text x="600" y="468" font-size="23" font-weight="600" text-anchor="middle" fill="white">冻结训练后的世界模型，供三种劝说者共用。训练只更新世界模型的 LoRA 参数。</text>
+</svg>

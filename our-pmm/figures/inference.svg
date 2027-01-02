@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="844" viewBox="0 0 1200 844" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>PMM 每轮推理与三候选自选消融</title><rect width="1200" height="844" fill="#fff"/>
+<text x="45" y="53" font-size="34" font-weight="700" text-anchor="start" fill="#153250">02   每轮如何选出一句话</text>
+<text x="45" y="96" font-size="24" font-weight="400" text-anchor="start" fill="#445B73">劝说者根据背景、劝说目标和已发生的对话生成三句候选。下方两种方法分别运行。</text>
+<rect x="45" y="126" width="320" height="67" rx="16" fill="#EFF5FF" stroke="#2459A9" stroke-width="2"/>
+<text x="205" y="168" font-size="24" font-weight="700" text-anchor="middle" fill="#2459A9">A   直接拟稿（Direct）</text>
+<rect x="425" y="126" width="320" height="67" rx="16" fill="#EFF5FF" stroke="#2459A9" stroke-width="2"/>
+<text x="585" y="168" font-size="24" font-weight="700" text-anchor="middle" fill="#2459A9">B   先规划再拟稿</text>
+<rect x="805" y="126" width="320" height="67" rx="16" fill="#EFF5FF" stroke="#2459A9" stroke-width="2"/>
+<text x="965" y="168" font-size="24" font-weight="700" text-anchor="middle" fill="#2459A9">C   提出具体建议</text>
+<path d="M205 194V219" stroke="#2459A9" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M585 194V219" stroke="#2459A9" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M965 194V219" stroke="#2459A9" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M205 219H965" stroke="#2459A9" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M345 220V247" stroke="#006C61" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(345 257) rotate(0)" d="M0 0L-8 -14H8Z" fill="#006C61"/>
+<rect x="45" y="258" width="600" height="313" rx="16" fill="#EBF8F5" stroke="#006C61" stroke-width="2"/>
+<text x="345" y="303" font-size="27" font-weight="700" text-anchor="middle" fill="#006C61">完整 PMM  ·  世界模型模拟</text>
+<text x="345" y="354" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">世界模型预测各候选对应的五级立场概率</text>
+<text x="345" y="398" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">需要继续时，模拟受方回复，劝说者再续写</text>
+<text x="345" y="442" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">每句候选只延伸一条路径，最多看三层</text>
+<text x="345" y="486" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">同层比较，按 1、0.5、0.25 加权累加</text>
+<text x="345" y="530" font-size="22" font-weight="600" text-anchor="middle" fill="#006C61">与 Direct 的分差超过 0.05 才换句</text>
+<path d="M345 572V608" stroke="#006C61" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(345 618) rotate(0)" d="M0 0L-8 -14H8Z" fill="#006C61"/>
+<path d="M907 220V247" stroke="#9D4913" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(907 257) rotate(0)" d="M0 0L-8 -14H8Z" fill="#9D4913"/>
+<rect x="690" y="258" width="435" height="313" rx="16" fill="#FFF5EB" stroke="#9D4913" stroke-width="2"/>
+<text x="907" y="303" font-size="27" font-weight="700" text-anchor="middle" fill="#9D4913">消融  ·  劝说者自选</text>
+<text x="907" y="354" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">打乱三句的顺序，隐藏生成方式</text>
+<text x="907" y="398" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">Olmo 只看公开信息和候选</text>
+<text x="907" y="442" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">直接输出序号 0、1 或 2</text>
+<text x="907" y="486" font-size="23" font-weight="400" text-anchor="middle" fill="#153250">跳过世界模型和多步模拟</text>
+<text x="907" y="530" font-size="22" font-weight="600" text-anchor="middle" fill="#9D4913">序号无效时回退到 Direct</text>
+<path d="M907 572V608" stroke="#9D4913" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(907 618) rotate(0)" d="M0 0L-8 -14H8Z" fill="#9D4913"/>
+<rect x="45" y="619" width="1080" height="92" rx="16" fill="#F3F6FA" stroke="#445B73" stroke-width="2"/>
+<text x="585" y="656" font-size="26" font-weight="700" text-anchor="middle" fill="#153250">只发送选中的原句，受方 Llama-3.1-8B-Instruct 作答</text>
+<text x="585" y="692" font-size="22" font-weight="400" text-anchor="middle" fill="#445B73">将本轮问答加入公开历史。模拟内容留在各自的分支中。</text>
+<path d="M1126 665H1164V76H1120" stroke="#2459A9" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(1106 76) rotate(90)" d="M0 0L-8 -14H8Z" fill="#2459A9"/>
+<text x="1086" y="82" font-size="21" font-weight="600" text-anchor="end" fill="#2459A9">下一轮</text>
+<path d="M585 712V742" stroke="#445B73" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(585 752) rotate(0)" d="M0 0L-8 -14H8Z" fill="#445B73"/>
+<text x="605" y="740" font-size="20" font-weight="400" text-anchor="start" fill="#445B73">完成四轮后</text>
+<rect x="45" y="754" width="1080" height="64" rx="16" fill="#153250" stroke="#153250" stroke-width="2"/>
+<text x="585" y="795" font-size="24" font-weight="600" text-anchor="middle" fill="white">Phi-4 离线逐轮判定劝说是否成功，不参与候选选择</text>
+</svg>
